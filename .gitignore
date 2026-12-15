@@ -22,3 +22,12 @@
 *.key
 *credential*
 __pycache__/
+!/scripts/uk.json
+!/scripts/pl.json
+!/scripts/de.json
+!/scripts/es.json
+!/docs/catalog-uk.json
+!/docs/catalog-pl.json
+!/docs/catalog-de.json
+!/docs/catalog-es.json
+!/docs/23d2ab8bfc279a1e492fb486265cfb46.txt

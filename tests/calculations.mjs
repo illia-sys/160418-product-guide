@@ -40,3 +40,24 @@ test("bad values and incomplete input never yield calculated balances", () => {
   }
   assert.match(calc("ledger", ["1","5"]), /Enter a non-negative/);
 });
+
+test("four translated calculator sets use local decimals and preserve direction", () => {
+  const phrases = {
+    uk: ["Перша особа","Друга особа","Бракує","кВт·год"],
+    pl: ["Pierwsza osoba","Druga osoba","Brakuje","kWh"],
+    de: ["Die erste Person","Die zweite Person","Es fehlen","kWh"],
+    es: ["La primera persona","La segunda persona","Faltan","kWh"]
+  };
+  for (const [lang,[a,b,missing,unit]] of Object.entries(phrases)) {
+    const cases = [["split",["240","270"],[a,"15,00 USD"]],["shares",["160","90","40"],[b,"60,00 USD"]],
+      ["ledger",["300","75","220"],[missing,"5,00"]],["energy",["3,5","30"],["1,75",unit]],
+      ["gap",["50","45","10"],[missing,"5"]],["split",["0","0.03"],["0,01","0,02"]],
+      ["shares",["20","30","101"],["100"]],["energy",["1","1.2"],[]],["gap",["50","0","1"],[]]];
+    for (const [key,args,values] of cases) {
+      const out=calc(key,args,lang);
+      for (const part of values) assert.ok(out.includes(part),out);
+      assert.notEqual(out,calc(key,args));
+      assert.doesNotMatch(out,/undefined|NaN|\{\d\}/);
+    }
+  }
+});

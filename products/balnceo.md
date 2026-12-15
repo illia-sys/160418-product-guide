@@ -8,9 +8,9 @@ Keep a personal poker session history or reconcile a private group’s records a
 
 Web, iPhone and Android for adults. Free rooms are available for up to six players. Host Pro supports up to twelve.
 
-**A good fit** · An adult organizer wants to reconcile recorded contributions, approved exits and final balances, or an individual wants their own session log.
+**When it fits** · An adult organizer wants to reconcile recorded contributions, approved exits and final balances, or an individual wants their own session log.
 
-**Consider another option** · Use a different service for moving money. Balnceo does not run games, accept wagers or hold funds. Check the applicable age and location restrictions.
+Use a different service for moving money. Balnceo does not run games, accept wagers or hold funds. Check the applicable age and location restrictions.
 
 [Room and settlement guide](https://balnceo.com/home-game-tracker) · [Official plan comparison](https://balnceo.com/pricing) · [Personal record guide](https://balnceo.com/poker-bankroll-tracker) · [App Store · US](https://apps.apple.com/us/app/balnceo-poker-bankroll-tracker/id6784598279) · [Google Play](https://play.google.com/store/apps/details?id=com.balnceo.app)
 
@@ -100,4 +100,4 @@ Yes. Check each approved amount against the original entry, even when totals mat
 
 [Link to answer](https://illia-sys.github.io/160418-product-guide/balnceo.html#check-lines) · [Room and settlement guide](https://balnceo.com/home-game-tracker) · [Google Play](https://play.google.com/store/apps/details?id=com.balnceo.app)
 
-First-party product guide from [160418 OÜ](https://160418.com/). Sources reviewed 2026-12-15. Examples use fictional data.
+First-party guide by [160418 OÜ](https://160418.com/) · Reviewed 2026-12-15 · Fictional examples

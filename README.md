@@ -1,6 +1,8 @@
 # 160418 product guide
 
-[Open the guide](https://illia-sys.github.io/160418-product-guide/) · [Examples in English](https://illia-sys.github.io/160418-product-guide/examples.html) · [Приклади українською](https://illia-sys.github.io/160418-product-guide/uk.html) · [JSON catalog](https://illia-sys.github.io/160418-product-guide/catalog.json)
+[English](https://illia-sys.github.io/160418-product-guide/) · [Українська](https://illia-sys.github.io/160418-product-guide/uk-index.html) · [Polski](https://illia-sys.github.io/160418-product-guide/pl-index.html) · [Deutsch](https://illia-sys.github.io/160418-product-guide/de-index.html) · [Español](https://illia-sys.github.io/160418-product-guide/es-index.html)
+
+[Worked examples](https://illia-sys.github.io/160418-product-guide/examples.html) · [JSON catalog](https://illia-sys.github.io/160418-product-guide/catalog.json)
 
 How six products work, when to use them and where their limits are. This is a first-party reference from [160418 OÜ](https://160418.com/). Examples use fictional data. Sources reviewed 2026-12-15.
 
@@ -91,6 +93,16 @@ How six products work, when to use them and where their limits are. This is a fi
 - [Do I need to enter health details on the public website?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#public-page)
 - [Does preparing a brief automatically send it to a clinician?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#handoff)
 - [Who reviews an AI-assisted visit summary?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#ai-role)
+
+## Localized guides
+
+Each edition has six product articles, the same 48 questions, six worked examples and five local calculators. The languages below refer to this guide. Check the linked product for actual app languages and availability.
+
+- [English](https://illia-sys.github.io/160418-product-guide/) · [Examples](https://illia-sys.github.io/160418-product-guide/examples.html) · [JSON](https://illia-sys.github.io/160418-product-guide/catalog.json)
+- [Українська](https://illia-sys.github.io/160418-product-guide/uk-index.html) · [Examples](https://illia-sys.github.io/160418-product-guide/uk.html) · [JSON](https://illia-sys.github.io/160418-product-guide/catalog-uk.json)
+- [Polski](https://illia-sys.github.io/160418-product-guide/pl-index.html) · [Examples](https://illia-sys.github.io/160418-product-guide/pl-examples.html) · [JSON](https://illia-sys.github.io/160418-product-guide/catalog-pl.json)
+- [Deutsch](https://illia-sys.github.io/160418-product-guide/de-index.html) · [Examples](https://illia-sys.github.io/160418-product-guide/de-examples.html) · [JSON](https://illia-sys.github.io/160418-product-guide/catalog-de.json)
+- [Español](https://illia-sys.github.io/160418-product-guide/es-index.html) · [Examples](https://illia-sys.github.io/160418-product-guide/es-examples.html) · [JSON](https://illia-sys.github.io/160418-product-guide/catalog-es.json)
 
 ## Reference data
 

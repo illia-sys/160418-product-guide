@@ -8,9 +8,9 @@ A limited iPhone beta for men preparing a focused summary for a conversation wit
 
 Controlled TestFlight beta. Participation and device eligibility must be checked on the official site.
 
-**A good fit** · A beta participant wants to organize information before a clinician reviews it.
+**When it fits** · A beta participant wants to organize information before a clinician reviews it.
 
-**Consider another option** · For diagnosis, treatment decisions, or urgent care, contact an appropriate clinical service. This beta cannot substitute for a clinician.
+For diagnosis, treatment decisions, or urgent care, contact an appropriate clinical service. This beta cannot substitute for a clinician.
 
 [Official beta and limitations](https://mydoktor.ai/) · [Studio portfolio](https://160418.com/)
 
@@ -80,4 +80,4 @@ The beta uses AI to help organize information. The participant checks the prepar
 
 [Link to answer](https://illia-sys.github.io/160418-product-guide/mydoktor.html#ai-role) · [Official beta and limitations](https://mydoktor.ai/)
 
-First-party product guide from [160418 OÜ](https://160418.com/). Sources reviewed 2026-12-15. Examples use fictional data.
+First-party guide by [160418 OÜ](https://160418.com/) · Reviewed 2026-12-15 · Fictional examples

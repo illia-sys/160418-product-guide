@@ -8,9 +8,9 @@ Play short TriPeaks solitaire levels, deliver letters and collect stamps in a se
 
 iPhone and Android. The opening 30 levels are free. A single optional purchase unlocks the full game.
 
-**A good fit** · Someone wants a single-player, untimed card game with a story, offline play and no ads.
+**When it fits** · Someone wants a single-player, untimed card game with a story, offline play and no ads.
 
-**Consider another option** · Choose a different game for competitive multiplayer or if every level must be free. Check the current store listing on your own platform.
+Choose a different game for competitive multiplayer or if every level must be free. Check the current store listing on your own platform.
 
 [Try a move and read the rules](https://160418.com/postcard-bay) · [App Store · US](https://apps.apple.com/us/app/postcard-bay-solitaire/id6826411838) · [Google Play](https://play.google.com/store/apps/details?id=com.postcardbay.solitaire)
 
@@ -90,4 +90,4 @@ The boards are part of a coastal mail route. Completing levels carries the story
 
 [Link to answer](https://illia-sys.github.io/160418-product-guide/postcard-bay.html#story) · [Try a move and read the rules](https://160418.com/postcard-bay) · [App Store · US](https://apps.apple.com/us/app/postcard-bay-solitaire/id6826411838) · [Google Play](https://play.google.com/store/apps/details?id=com.postcardbay.solitaire)
 
-First-party product guide from [160418 OÜ](https://160418.com/). Sources reviewed 2026-12-15. Examples use fictional data.
+First-party guide by [160418 OÜ](https://160418.com/) · Reviewed 2026-12-15 · Fictional examples

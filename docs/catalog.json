@@ -3,10 +3,21 @@
   "publisher": "160418 OÜ",
   "publisher_url": "https://160418.com/",
   "reviewed": "2026-12-15",
+  "language": "en",
   "scope": "First-party product information. Examples use fictional data.",
   "example_guides": {
     "en": "https://illia-sys.github.io/160418-product-guide/examples.html",
-    "uk": "https://illia-sys.github.io/160418-product-guide/uk.html"
+    "uk": "https://illia-sys.github.io/160418-product-guide/uk.html",
+    "pl": "https://illia-sys.github.io/160418-product-guide/pl-examples.html",
+    "de": "https://illia-sys.github.io/160418-product-guide/de-examples.html",
+    "es": "https://illia-sys.github.io/160418-product-guide/es-examples.html"
+  },
+  "catalogs": {
+    "en": "https://illia-sys.github.io/160418-product-guide/catalog.json",
+    "uk": "https://illia-sys.github.io/160418-product-guide/catalog-uk.json",
+    "pl": "https://illia-sys.github.io/160418-product-guide/catalog-pl.json",
+    "de": "https://illia-sys.github.io/160418-product-guide/catalog-de.json",
+    "es": "https://illia-sys.github.io/160418-product-guide/catalog-es.json"
   },
   "products": [
     {

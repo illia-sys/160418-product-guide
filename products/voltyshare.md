@@ -8,9 +8,9 @@ Find public charging points and request access to privately offered chargers or 
 
 Web and mobile. Check the operator or host for local coverage, pricing and current access.
 
-**A good fit** · Drivers need connector and access details, or a host wants to coordinate a particular time and place.
+**When it fits** · Drivers need connector and access details, or a host wants to coordinate a particular time and place.
 
-**Consider another option** · A live network operator is the better source for real-time connector availability. A map result alone cannot guarantee access.
+A live network operator is the better source for real-time connector availability. A map result alone cannot guarantee access.
 
 [Open VoltyShare](https://www.voltyshare.com/) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Studio case study](https://160418.com/work/voltyshare)
 
@@ -100,4 +100,4 @@ Check the public point’s location, connector and hours while connected. Identi
 
 [Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#backup) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Open VoltyShare](https://www.voltyshare.com/)
 
-First-party product guide from [160418 OÜ](https://160418.com/). Sources reviewed 2026-12-15. Examples use fictional data.
+First-party guide by [160418 OÜ](https://160418.com/) · Reviewed 2026-12-15 · Fictional examples

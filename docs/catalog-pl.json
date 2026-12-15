@@ -1,0 +1,834 @@
+{
+  "format_version": 1,
+  "publisher": "160418 OÜ",
+  "publisher_url": "https://160418.com/",
+  "reviewed": "2026-12-15",
+  "language": "pl",
+  "scope": "Informacje od twórcy. Przykłady zawierają fikcyjne dane.",
+  "example_guides": {
+    "en": "https://illia-sys.github.io/160418-product-guide/examples.html",
+    "uk": "https://illia-sys.github.io/160418-product-guide/uk.html",
+    "pl": "https://illia-sys.github.io/160418-product-guide/pl-examples.html",
+    "de": "https://illia-sys.github.io/160418-product-guide/de-examples.html",
+    "es": "https://illia-sys.github.io/160418-product-guide/es-examples.html"
+  },
+  "catalogs": {
+    "en": "https://illia-sys.github.io/160418-product-guide/catalog.json",
+    "uk": "https://illia-sys.github.io/160418-product-guide/catalog-uk.json",
+    "pl": "https://illia-sys.github.io/160418-product-guide/catalog-pl.json",
+    "de": "https://illia-sys.github.io/160418-product-guide/catalog-de.json",
+    "es": "https://illia-sys.github.io/160418-product-guide/catalog-es.json"
+  },
+  "products": [
+    {
+      "slug": "duetnest",
+      "name": "DuetNest",
+      "category": "Wspólna opieka",
+      "summary": "Ustalajcie plan dziecka, wydatki i decyzje między dwoma domami. Każdy dorosły ma własne konto.",
+      "access": "Przeglądarka, iPhone i Android. Podstawy są bezpłatne. Premium dodaje eksport, analizę wydatków i wykrywanie kolizji w kalendarzu.",
+      "good_fit": "Dla rodziców, którzy chcą uzgadniać podział kosztów i śledzić zwroty.",
+      "alternative": "Przy pojedynczym rachunku wystarczy kalkulator. Przelewy wykonujcie osobno. Sprawdźcie wymagany format zestawienia.",
+      "steps": [
+        "Porównaj wpłaty z udziałami w wersji demonstracyjnej.",
+        "Utwórz przestrzeń rodziny, dodaj wydatek i zaproś drugiego rodzica, gdy zechcesz.",
+        "Sprawdźcie paragon i udziały. Zapiszcie rzeczywisty zwrot tylko raz.",
+        "Przed eksportem sprawdź format i ofertę Premium."
+      ],
+      "sources": {
+        "demo": {
+          "title": "Demo wydatków",
+          "url": "https://duetnest.com/demo/expenses",
+          "checked": "2026-12-15"
+        },
+        "balance": {
+          "title": "Przykładowe saldo",
+          "url": "https://duetnest.com/demo/balance",
+          "checked": "2026-12-15"
+        },
+        "guide": {
+          "title": "Wydatki i Premium",
+          "url": "https://duetnest.com/child-expense-tracker",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · USA",
+          "url": "https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=app.duetnest.mobile",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Opis projektu",
+          "url": "https://160418.com/work/duetnest",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "split-costs",
+          "question": "Dlaczego przy wydatkach 510 USD wystarczy oddać 15 USD?",
+          "answer": "Po równo wychodzi 255 USD na osobę. Zwrot wynosi połowę różnicy między wpłatami.",
+          "example": "Ola wydała 85, 65 i 90 USD, a Maks 120 i 150 USD. Po przekazaniu Maksowi 15 USD każde z nich poniesie koszt 255 USD.",
+          "limit": "Jedna waluta i brak wcześniejszych zwrotów.",
+          "evidence": [
+            "demo",
+            "balance",
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#split-costs"
+        },
+        {
+          "id": "different-shares",
+          "question": "Czy szkołę i sport można rozliczać w różnych proporcjach?",
+          "answer": "Tak. Ustaw udział w każdym wydatku i dopiero potem zsumuj kwoty.",
+          "example": "60% z 80 za zajęcia i połowa z 40 za strój dają 68. Jeśli opłacasz zajęcia, a druga osoba strój, odzyskasz 12.",
+          "limit": "Jeden procent dla całej sumy da tu błędny wynik. Udziały ustalają rodzice.",
+          "evidence": [
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#different-shares"
+        },
+        {
+          "id": "partial-repayment",
+          "question": "Jak zapisać częściowy zwrot?",
+          "answer": "Zakup wpisz raz. Zwrot dodaj osobno po przelewie.",
+          "example": "Połowa z 80 to 40. Po zwrocie 25 pozostaje 15. Wydatek nadal wynosi 80.",
+          "limit": "Wpis nie zleca ani nie potwierdza przelewu.",
+          "evidence": [
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#partial-repayment"
+        },
+        {
+          "id": "one-subscription",
+          "question": "Czy oboje rodzice potrzebują Premium?",
+          "answer": "Jedna subskrypcja obejmuje dorosłych w tej samej przestrzeni rodzinnej. Kalendarz i podstawowe wydatki są bezpłatne.",
+          "example": "Zacznij w przeglądarce, zaproś drugiego rodzica, a cenę sprawdź w aplikacji na swoim koncie.",
+          "limit": "Używajcie osobnych kont. Sprawdźcie lokalną cenę i odnowienie.",
+          "evidence": [
+            "guide",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#one-subscription"
+        },
+        {
+          "id": "private-entries",
+          "question": "Jak oddzielić zakupy prywatne od kosztów dziecka?",
+          "answer": "Na iPhonie prywatne wpisy pozostają osobne do chwili udostępnienia wybranego wydatku rodzinie.",
+          "example": "Zachowaj prywatny zakup dla siebie, a skopiuj tylko koszt szkoły.",
+          "limit": "Sprawdź dane na zdjęciu i dostępność funkcji na urządzeniu.",
+          "evidence": [
+            "ios",
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#private-entries"
+        },
+        {
+          "id": "report",
+          "question": "Jak sprawdzić raport przed wysłaniem?",
+          "answer": "W eksporcie Premium porównaj okres, kwoty, zwroty i saldo z uzgodnionymi wpisami.",
+          "example": "Pięć zakupów daje 510. Po zwrocie 15 saldo spada do zera, suma pozostaje 510.",
+          "limit": "Usuń zbędne dane. Ustal, jakiego dokumentu wymaga odbiorca, sąd lub mediator.",
+          "evidence": [
+            "guide",
+            "ios",
+            "balance"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#report"
+        },
+        {
+          "id": "handover",
+          "question": "Jak przesunąć tylko jeden odbiór dziecka?",
+          "answer": "Sprawdź zakres edycji cyklu i przejrzyj propozycję w My Week.",
+          "example": "W ten piątek odbiór o 18:00 po treningu. Za tydzień nadal o 17:00.",
+          "limit": "Upewnij się, że druga osoba zaakceptowała zmianę.",
+          "evidence": [
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#handover"
+        },
+        {
+          "id": "sixty-forty",
+          "question": "Jak podzielić wydatki na dziecko 60/40, gdy płacili oboje rodzice?",
+          "answer": "Pomnóż sumę przez swój udział i odejmij wpłaconą kwotę. Dodatnia różnica pozostaje do oddania.",
+          "example": "60% z 250 USD to 150. Po wpłatach 90 i 160 pierwsza osoba oddaje drugiej 60 USD.",
+          "limit": "Uwzględniaj tylko wspólne wydatki z taką samą proporcją.",
+          "evidence": [
+            "guide",
+            "balance"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#sixty-forty"
+        },
+        {
+          "id": "start-solo",
+          "question": "Czy mogę wypróbować aplikację przed wysłaniem zaproszenia?",
+          "answer": "Otwórz demo wydatków z przykładowymi paragonami i saldem.",
+          "example": "Odszukaj płatnika jednej pozycji i sprawdź wpływ tej kwoty na saldo.",
+          "limit": "Używaj fikcyjnych kwot. Zaproszenie i dołączenie to odrębne kroki.",
+          "evidence": [
+            "demo",
+            "balance",
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#start-solo"
+        },
+        {
+          "id": "two-week-calendar",
+          "question": "Jak sprawdzić kalendarz opieki naprzemiennej tydzień na tydzień?",
+          "answer": "Zaznacz trzy kolejne zmiany domu. Sprawdź godzinę i osobę odbierającą dziecko.",
+          "example": "W piątki 5., 12. i 19. dnia miesiąca o 17:00. Pierwszy i trzeci odbiór przypada temu samemu rodzicowi.",
+          "limit": "Sprawdź osobno ferie. Kalendarz odzwierciedla ustalenia rodziców.",
+          "evidence": [
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#two-week-calendar"
+        },
+        {
+          "id": "total-versus-balance",
+          "question": "Dlaczego zwrot nie obniża sumy wydatków?",
+          "answer": "Suma obejmuje zakupy, saldo pokazuje nierozliczoną część.",
+          "example": "Zajęcia kosztowały 120. Po oddaniu połowy saldo wynosi zero, a koszt nadal 120.",
+          "limit": "Wpisanie zwrotu jako zakupu zawyżyłoby sumę do 180.",
+          "evidence": [
+            "balance",
+            "guide",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html#total-versus-balance"
+        }
+      ],
+      "example_tool": "split",
+      "topic": "Aplikacja dla rodziców po rozstaniu. Wspólny kalendarz i wydatki",
+      "url": "https://illia-sys.github.io/160418-product-guide/pl-duetnest.html"
+    },
+    {
+      "slug": "balnceo",
+      "name": "Balnceo",
+      "category": "Ewidencja sesji",
+      "summary": "Prowadź własną historię wyników lub sprawdź zapisy prywatnej grupy.",
+      "access": "Przeglądarka, iPhone i Android. Bezpłatny pokój do 6 osób, Host Pro do 12.",
+      "good_fit": "Dla dorosłych, którzy chcą porównać zatwierdzone wpisy, wcześniejsze wyjścia i końcowe salda.",
+      "alternative": "Balnceo nie organizuje gier, nie przyjmuje zakładów ani pieniędzy. Sprawdź lokalne ograniczenia wiekowe i terytorialne.",
+      "steps": [
+        "Wybierz dziennik lub wspólny pokój.",
+        "Sprawdź zatwierdzone kwoty każdego uczestnika.",
+        "Wyjaśnij rozbieżności przed zamknięciem. Przelewy rozlicz osobno."
+      ],
+      "sources": {
+        "host": {
+          "title": "Rozliczenie pokoju",
+          "url": "https://balnceo.com/home-game-tracker",
+          "checked": "2026-12-15"
+        },
+        "plans": {
+          "title": "Porównanie planów",
+          "url": "https://balnceo.com/pricing",
+          "checked": "2026-12-15"
+        },
+        "personal": {
+          "title": "Dziennik osobisty",
+          "url": "https://balnceo.com/poker-bankroll-tracker",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · USA",
+          "url": "https://apps.apple.com/us/app/balnceo-poker-bankroll-tracker/id6784598279",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.balnceo.app",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "close",
+          "question": "Jak sprawdzić sumy na koniec sesji?",
+          "answer": "Od łącznych wpłat odejmij wcześniejsze wyjścia i pozostałe kwoty.",
+          "example": "300 − 75 − 225 = 0. Przy stanie końcowym 220 brakuje pięciu jednostek.",
+          "limit": "Nie licz wyjść dwukrotnie. Zerowa różnica nie wyklucza błędów.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#close"
+        },
+        {
+          "id": "room-size",
+          "question": "Czy Individual Pro wystarczy dla ośmiu osób?",
+          "answer": "Free i Individual Pro obejmują do sześciu miejsc. Host Pro przewiduje do dwunastu.",
+          "example": "Dla ośmiu osób sprawdź limit organizatora i uprawnienia współorganizatora.",
+          "limit": "Sprawdź lokalną ofertę. Nie każdemu potrzebne są indywidualne analizy.",
+          "evidence": [
+            "plans",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#room-size"
+        },
+        {
+          "id": "personal-or-room",
+          "question": "Kiedy wystarczy prywatny dziennik?",
+          "answer": "Do własnej historii wyników. Pokój grupowy służy do uzgadniania zapisów wielu osób.",
+          "example": "Zanotuj swoją sesję i jej kontekst. Różnice grupowe sprawdź we wspólnym pokoju.",
+          "limit": "Ustalcie, który zapis jest podstawą porównania.",
+          "evidence": [
+            "personal",
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#personal-or-room"
+        },
+        {
+          "id": "money",
+          "question": "Czy zamknięcie pokoju powoduje przelew?",
+          "answer": "Nie. Podsumowanie pokazuje zobowiązania, a płatności odbywają się poza aplikacją.",
+          "example": "Zamknięta sesja może mieć nieuregulowane saldo.",
+          "limit": "Zestawienie nie jest potwierdzeniem bankowym.",
+          "evidence": [
+            "host",
+            "android",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#money"
+        },
+        {
+          "id": "cash-out-twice",
+          "question": "Dlaczego suma wyjść przewyższa wpłaty?",
+          "answer": "Sprawdź powtórzone wyjścia i pominięte wpłaty.",
+          "example": "Wpłacono 300. Po wcześniejszym wyjściu z 75 wpisanie 300 na koniec daje aż 375.",
+          "limit": "Różnica wymaga sprawdzenia i nie przesądza o winie.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#cash-out-twice"
+        },
+        {
+          "id": "guest-request",
+          "question": "Czy wystarczy link do pokoju?",
+          "answer": "Link pozwala wysłać prośbę o dołączenie. Zatwierdza ją organizator.",
+          "example": "Pięć osób ma zgodę, szósta jeszcze czeka. Sprawdź listę przed podliczeniem.",
+          "limit": "Udostępniaj link wyłącznie zaproszonym dorosłym.",
+          "evidence": [
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#guest-request"
+        },
+        {
+          "id": "per-session",
+          "question": "Jak porównać wpis osobisty z pokojem?",
+          "answer": "Wybierz tę samą sesję, walutę i osobę. Porównaj wpłaty i zwroty.",
+          "example": "Wpłaty 40 i 20 przy zwrocie 55 dają −5. Pominięcie drugiej wpłaty daje +15.",
+          "limit": "Nie dubluj sesji. Dawne wyniki nie przewidują kolejnych.",
+          "evidence": [
+            "personal",
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#per-session"
+        },
+        {
+          "id": "check-lines",
+          "question": "Czy błędne zapisy mogą się bilansować?",
+          "answer": "Tak. Porównaj każdą pozycję z zatwierdzoną kwotą.",
+          "example": "80 i 120 oraz 90 i 110 dają 200, choć obie kwoty różnią się o 10.",
+          "limit": "Popraw wpisy przed zamknięciem. Sugestia przelewu nie przenosi pieniędzy.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html#check-lines"
+        }
+      ],
+      "example_tool": "ledger",
+      "topic": "Dziennik sesji pokerowych i rozliczenia grupy dla dorosłych",
+      "url": "https://illia-sys.github.io/160418-product-guide/pl-balnceo.html"
+    },
+    {
+      "slug": "voltyshare",
+      "name": "VoltyShare",
+      "category": "Ładowanie i parking",
+      "summary": "Znajdź publiczną stację lub poproś o dostęp do prywatnej ładowarki albo miejsca.",
+      "access": "Wersja internetowa i mobilna. Zasięg, ceny i dostęp potwierdza operator lub właściciel.",
+      "good_fit": "Dla kierowców sprawdzających złącza i godziny oraz właścicieli uzgadniających dostęp.",
+      "alternative": "Aktualny stan złącza najlepiej sprawdzić u operatora. Punkt na mapie nie gwarantuje miejsca.",
+      "steps": [
+        "Sprawdź lokalizację, złącze, moc, godziny i koszt.",
+        "Zapytaj operatora lub wyślij prośbę do właściciela.",
+        "Potwierdź godzinę i wjazd przed podróżą. Wybierz też stację zapasową."
+      ],
+      "sources": {
+        "map": {
+          "title": "Otwórz mapę",
+          "url": "https://www.voltyshare.com/",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · Ukraina",
+          "url": "https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Opis projektu",
+          "url": "https://160418.com/work/voltyshare",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "directory",
+          "question": "Czy stacja widoczna na mapie jest wolna?",
+          "answer": "Mapa wskazuje położenie i złącza. Dane mogą być zapisane z wcześniejszej wizyty.",
+          "example": "Wczoraj widniały dwa złącza. Bez bieżącego statusu nie wiadomo, ile jest dostępnych.",
+          "limit": "Sprawdź datę, cenę i stan u operatora.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#directory"
+        },
+        {
+          "id": "request",
+          "question": "Kiedy dostęp do prywatnej ładowarki jest pewny?",
+          "answer": "Poczekaj na potwierdzenie właściciela. Do tego czasu dokładny adres jest ukryty.",
+          "example": "Zamiast 14:00–16:00 gospodarz proponuje 16:30. Uzgodnij nową porę.",
+          "limit": "Prośba to jeszcze nie rezerwacja. Zachowaj adres dla siebie.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#request"
+        },
+        {
+          "id": "power",
+          "question": "Ile energii można pobrać przez dwie godziny?",
+          "answer": "Pomnóż stałą moc w kW przez czas w godzinach. Wynik w kWh dotyczy energii na wejściu.",
+          "example": "7 kW przez dwie godziny daje 14 kWh, a 3,5 kW daje 7 kWh.",
+          "limit": "Straty, przerwy i zmiany mocy wpływają na wynik. Nie określa on zasięgu.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#power"
+        },
+        {
+          "id": "host-listing",
+          "question": "Co podać w ogłoszeniu prywatnym?",
+          "answer": "Opisz parking lub ładowarkę, typ złącza, cenę, godziny i warunki.",
+          "example": "Wyraźnie oznacz miejsce bez ładowania.",
+          "limit": "Instrukcje wjazdu przekaż dopiero po potwierdzeniu. Serwis nie sprzedaje energii.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#host-listing"
+        },
+        {
+          "id": "charging-time",
+          "question": "Ile trwa pobranie 21 kWh przy 7 kW?",
+          "answer": "Podziel energię przez stałą moc. Wynik w godzinach pomnóż przez 60, aby otrzymać minuty.",
+          "example": "21 ÷ 7 to trzy godziny. W 90 minut można pobrać 10,5 kWh przy stałej mocy.",
+          "limit": "Moc znamionowa nie podaje czasu do konkretnego poziomu baterii.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#charging-time"
+        },
+        {
+          "id": "compare-stops",
+          "question": "Jak porównać dwie ładowarki?",
+          "answer": "Sprawdź zgodność złącza, godziny, zasady parkowania i czas postoju.",
+          "example": "7 kW przez dwie godziny i 14 kW przez godzinę to teoretycznie po 14 kWh.",
+          "limit": "Auto może pobierać mniejszą moc.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#compare-stops"
+        },
+        {
+          "id": "fees",
+          "question": "Czy cena parkingu obejmuje ładowanie?",
+          "answer": "Zapytaj, jak rozlicza się postój, dostęp do ładowarki i prąd.",
+          "example": "Dwie godziny po trzy jednostki dają sześć za parking. Pełny koszt pozostaje nieznany.",
+          "limit": "Ceny są przykładowe. Sprawdź dostawcę i jednostkę taryfy.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#fees"
+        },
+        {
+          "id": "backup",
+          "question": "Co sprawdzić przed wjazdem w strefę słabego zasięgu?",
+          "answer": "Sprawdź publiczny punkt, godziny, złącze i alternatywę. Potwierdź dostęp prywatny.",
+          "example": "Przyjazd o 17:40 i zamknięcie o 18:00 dają najwyżej 20 minut.",
+          "limit": "Zapisana mapa może być nieaktualna. Pomijaj prywatne kody we wspólnych notatkach.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html#backup"
+        }
+      ],
+      "example_tool": "energy",
+      "topic": "Mapa stacji ładowania samochodów elektrycznych i prywatnych miejsc parkingowych",
+      "url": "https://illia-sys.github.io/160418-product-guide/pl-voltyshare.html"
+    },
+    {
+      "slug": "aveliva",
+      "name": "Aveliva",
+      "category": "Rezerwacje wizyt",
+      "summary": "Klient wybiera termin przez link. Specjalista zarządza kalendarzem i historią wizyt.",
+      "access": "Ukraińskojęzyczny serwis i katalog. Sprawdź dostępność w profilu usługodawcy.",
+      "good_fit": "Dla samodzielnych specjalistów i salonów planujących kolejne wizyty.",
+      "alternative": "Do własnego grafiku może wystarczyć kalendarz. Obecność w katalogu nie oznacza wolnych terminów.",
+      "steps": [
+        "Skonfiguruj usługi, godziny pracy i link.",
+        "Klient wybiera usługę i czas, podaje telefon i sprawdza potwierdzenie.",
+        "Przejrzyj plan dnia i historię wizyt."
+      ],
+      "sources": {
+        "web": {
+          "title": "Dla specjalistów · ukraiński",
+          "url": "https://aveliva.com/",
+          "checked": "2026-12-15"
+        },
+        "directory": {
+          "title": "Katalog · ukraiński",
+          "url": "https://aveliva.com/discover",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Opis pilotażu",
+          "url": "https://160418.com/work/aveliva",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "booking-link",
+          "question": "Jak umówić wizytę bez wymiany wiadomości?",
+          "answer": "Otwórz link usługodawcy, wybierz usługę, termin i wpisz telefon.",
+          "example": "Zamiast starego zdjęcia grafiku użyj linku z profilu lub kodu QR.",
+          "limit": "Sprawdź, czy rezerwacja się powiodła.",
+          "evidence": [
+            "web",
+            "directory"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#booking-link"
+        },
+        {
+          "id": "fit",
+          "question": "Czy do kolejnej wizyty zmieści się usługa na 45 minut?",
+          "answer": "Uwzględnij przygotowanie i sprzątanie.",
+          "example": "Od 14:10 do 15:00 masz 50 minut. Po 45 minutach usługi i 10 sprzątania skończysz o 15:05.",
+          "limit": "Kalkulator nie rezerwuje czasu w kalendarzu.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#fit"
+        },
+        {
+          "id": "return",
+          "question": "Kiedy przypomnieć klientowi o następnej wizycie?",
+          "answer": "Porównaj historię wizyt i zwykłe odstępy z przyszłymi terminami.",
+          "example": "Najpierw sprawdź, czy klient już się zapisał.",
+          "limit": "Podpowiedź nie stanowi zgody na reklamę. Chroń prywatne notatki.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#return"
+        },
+        {
+          "id": "availability",
+          "question": "Czy można korzystać z serwisu poza pilotażem?",
+          "answer": "Aktualna strona udostępnia rejestrację i katalog. Wcześniejszy opis dotyczy pilotażu w Kijowie.",
+          "example": "Szukaj usługi w swojej okolicy i sprawdź kalendarz.",
+          "limit": "Rejestracja nie gwarantuje dostępności w danym mieście.",
+          "evidence": [
+            "web",
+            "directory",
+            "studio"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#availability"
+        },
+        {
+          "id": "find-barber",
+          "question": "Jak znaleźć wolny termin u barbera?",
+          "answer": "Otwórz profil z katalogu lub bezpośredniego linku i wybierz dokładną usługę.",
+          "example": "Strzyżenie jest dostępne o 15:00. Po dodaniu brody godziny mogą się zmienić.",
+          "limit": "Przed wyjazdem sprawdź potwierdzenie.",
+          "evidence": [
+            "directory",
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#find-barber"
+        },
+        {
+          "id": "service-length",
+          "question": "Jaką przerwę zostawić między klientami?",
+          "answer": "Dodaj czas przygotowania stanowiska, usługi i sprzątania.",
+          "example": "30 minut plus dwa razy po 5 to 40 minut. Trzy takie wizyty zajmą dwie godziny.",
+          "limit": "Sprawdź rzeczywiste czasy i godziny otwarcia.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#service-length"
+        },
+        {
+          "id": "link-check",
+          "question": "Co sprawdzić przed publikacją linku do rezerwacji?",
+          "answer": "Otwórz profil jako klient i sprawdź nazwę, ofertę oraz grafik bez podawania danych.",
+          "example": "Jeśli w sobotę zaczynasz o 10:00, usuń nieaktualną możliwość zapisu na 09:00.",
+          "limit": "Nie publikuj telefonów klientów, widoku kalendarza ani linków administracyjnych.",
+          "evidence": [
+            "web",
+            "directory"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#link-check"
+        },
+        {
+          "id": "next-visit",
+          "question": "Jak zaplanować powrót bez stałej daty?",
+          "answer": "Oszacuj odstęp na podstawie poprzednich wizyt i porównaj z planowanymi.",
+          "example": "Między 1. i 22. dniem miesiąca mijają trzy tygodnie. Przy istniejącym zapisie unikaj ponownego przypomnienia.",
+          "limit": "Dwa terminy dają tylko przybliżenie. Uwzględnij preferencje kontaktu.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html#next-visit"
+        }
+      ],
+      "example_tool": "gap",
+      "topic": "Rezerwacja wizyt online u barbera i w salonie kosmetycznym",
+      "url": "https://illia-sys.github.io/160418-product-guide/pl-aveliva.html"
+    },
+    {
+      "slug": "postcard-bay",
+      "name": "Postcard Bay: Solitaire",
+      "category": "Gra karciana",
+      "summary": "Przechodź krótkie poziomy, dostarczaj listy i zbieraj znaczki w nadmorskim miasteczku.",
+      "access": "iPhone i Android. Pierwsze 30 poziomów za darmo. Jeden opcjonalny zakup odblokowuje grę.",
+      "good_fit": "Dla osób lubiących spokojną grę solo bez internetu.",
+      "alternative": "Jeśli zależy Ci na rywalizacji lub wszystkich poziomach za darmo, wybierz inną grę.",
+      "steps": [
+        "Wypróbuj ruch na stronie i otwórz pierwszy rozdział.",
+        "Wybierz odkrytą kartę o jeden stopień wyższą lub niższą. Teraz licz od niej.",
+        "Kończ plansze, aby poznać historię. Pobierz poziomy przed podróżą."
+      ],
+      "sources": {
+        "play": {
+          "title": "Wypróbuj ruch",
+          "url": "https://160418.com/postcard-bay",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · USA",
+          "url": "https://apps.apple.com/us/app/postcard-bay-solitaire/id6826411838",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.postcardbay.solitaire",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "move",
+          "question": "Co położyć na siódemce?",
+          "answer": "Odkrytą szóstkę albo ósemkę dowolnego koloru.",
+          "example": "Po ósemce możesz zagrać dziewiątkę, po szóstce piątkę lub siódemkę.",
+          "limit": "Liczą się tylko dostępne karty.",
+          "evidence": [
+            "play",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html#move"
+        },
+        {
+          "id": "offline",
+          "question": "Czy można grać w samolocie bez Wi-Fi?",
+          "answer": "Pobrane poziomy działają offline. Zakup i przywrócenie dostępu wymagają połączenia.",
+          "example": "Przed lotem otwórz wybrany rozdział na urządzeniu, które zabierasz.",
+          "limit": "Tryb offline nie odblokowuje płatnych plansz.",
+          "evidence": [
+            "play",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html#offline"
+        },
+        {
+          "id": "purchase",
+          "question": "Czy gra wymaga abonamentu?",
+          "answer": "Pierwsze 30 poziomów jest bezpłatne. Reszta jest dostępna po jednorazowym zakupie. Nie ma reklam.",
+          "example": "Wypróbuj początek i sprawdź cenę przed zakupem.",
+          "limit": "Oferta zależy od platformy. Zakup może nie obowiązywać w innym sklepie.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html#purchase"
+        },
+        {
+          "id": "rules",
+          "question": "Jak grać w pasjansa Trzy Szczyty?",
+          "answer": "Wybieraj sąsiednią wartość bez względu na kolor. Oczyść planszę przed wyczerpaniem talii.",
+          "example": "Po piątce trefl pasuje szóstka kier, potem siódemka karo. Druga siódemka nie pasuje.",
+          "limit": "Zakryte karty są niedostępne.",
+          "evidence": [
+            "play",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html#rules"
+        },
+        {
+          "id": "choice",
+          "question": "Wybrać kartę wyższą czy niższą?",
+          "answer": "Porównaj kolejne widoczne ruchy.",
+          "example": "Na siódemce możesz zacząć ciąg 6–5–4. Po ósemce może zabraknąć siódemki lub dziewiątki.",
+          "limit": "Odkrycie nowych kart może zmienić wybór.",
+          "evidence": [
+            "play"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html#choice"
+        },
+        {
+          "id": "untimed",
+          "question": "Czy można grać bez zegara i reklam?",
+          "answer": "Tak. Liczba kart pozostaje ograniczona.",
+          "example": "Możesz przemyśleć dwie możliwości bez zużycia karty.",
+          "limit": "Brak reklam nie oznacza darmowego dostępu do całej gry.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html#untimed"
+        },
+        {
+          "id": "story",
+          "question": "Co łączy poziomy Postcard Bay?",
+          "answer": "Listy i znaczki prowadzą przez kolejne etapy nadmorskiej trasy pocztowej.",
+          "example": "Po próbnym ruchu na stronie sprawdź pierwszą dostawę w grze.",
+          "limit": "Dostępne rozdziały sprawdź w sklepie urządzenia.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html#story"
+        }
+      ],
+      "example_tool": null,
+      "topic": "Pasjans TriPeaks offline bez reklam i limitu czasu",
+      "url": "https://illia-sys.github.io/160418-product-guide/pl-postcard-bay.html"
+    },
+    {
+      "slug": "mydoktor",
+      "name": "MyDoktor.ai",
+      "category": "Zamknięta beta",
+      "summary": "Mężczyźni uczestniczący w testach mogą przygotować zwięzły opis do rozmowy z lekarzem.",
+      "access": "Ograniczona beta w TestFlight. Sprawdź warunki udziału i zgodność urządzenia na stronie.",
+      "good_fit": "Dla uczestników porządkujących informacje przed konsultacją.",
+      "alternative": "W sprawach diagnozy, leczenia lub pilnej pomocy skorzystaj z właściwej opieki medycznej.",
+      "steps": [
+        "Sprawdź zasady udziału.",
+        "Uporządkuj informacje w prywatnej części aplikacji.",
+        "Przejrzyj opis i zdecyduj, czy go przekazać lekarzowi."
+      ],
+      "sources": {
+        "web": {
+          "title": "Zasady i ograniczenia",
+          "url": "https://mydoktor.ai/",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Produkty studia",
+          "url": "https://160418.com/",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "beta",
+          "question": "Czy każdy może pobrać MyDoktor.ai ze sklepu?",
+          "answer": "Strona opisuje zamkniętą betę na iPhone przez TestFlight.",
+          "example": "Sprawdź dostęp na swoim telefonie. Zaproszenie nie jest automatyczne.",
+          "limit": "Udział potwierdza organizator.",
+          "evidence": [
+            "web",
+            "studio"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-mydoktor.html#beta"
+        },
+        {
+          "id": "review",
+          "question": "Do czego służy notatka dla lekarza?",
+          "answer": "Porządkuje tematy rozmowy. Sam decydujesz, czy ją przekazać.",
+          "example": "Przed wysłaniem sprawdź, czy nie brakuje kontekstu.",
+          "limit": "Nie publikuj danych o zdrowiu. Notatka nie zastępuje diagnozy ani pomocy w nagłych przypadkach.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-mydoktor.html#review"
+        },
+        {
+          "id": "timeline",
+          "question": "Jak przygotować chronologię przed wizytą?",
+          "answer": "Oddziel kolejność zdarzeń od pytań do lekarza.",
+          "example": "Zapisz, kiedy coś zauważyłeś, co się zmieniło i o co chcesz zapytać. Niepewne daty oznacz jako przybliżone.",
+          "limit": "Zachowaj prywatność. Interpretacja należy do lekarza.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-mydoktor.html#timeline"
+        },
+        {
+          "id": "public-page",
+          "question": "Czy na publicznej stronie podaje się dane zdrowotne?",
+          "answer": "Nie. Strona opisuje testy i prowadzi do TestFlight. Prywatna część zaczyna się w aplikacji.",
+          "example": "Sprawdź dostęp bez przekazywania zdjęć i dokumentów.",
+          "limit": "Nie omawiaj osobistej sytuacji w publicznych komentarzach.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-mydoktor.html#public-page"
+        },
+        {
+          "id": "handoff",
+          "question": "Czy szkic trafia automatycznie do lekarza?",
+          "answer": "Po przejrzeniu treści trzeba osobno zdecydować o przekazaniu.",
+          "example": "Gotowa notatka i wysłana prośba to różne etapy.",
+          "limit": "Szkic nie potwierdza odbioru ani terminu odpowiedzi.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-mydoktor.html#handoff"
+        },
+        {
+          "id": "ai-role",
+          "question": "Kto sprawdza opis przygotowany z pomocą AI?",
+          "answer": "AI pomaga uporządkować informacje. Ty sprawdzasz tekst, a lekarz podejmuje decyzje kliniczne.",
+          "example": "Oznacz niepewną datę podczas przeglądania szkicu.",
+          "limit": "Wygenerowany opis nie jest opinią lekarza ani pomocą medyczną.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/pl-mydoktor.html#ai-role"
+        }
+      ],
+      "example_tool": null,
+      "topic": "Przygotowanie notatki na wizytę u lekarza na iPhonie",
+      "url": "https://illia-sys.github.io/160418-product-guide/pl-mydoktor.html"
+    }
+  ]
+}

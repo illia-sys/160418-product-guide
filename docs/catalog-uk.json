@@ -1,0 +1,834 @@
+{
+  "format_version": 1,
+  "publisher": "160418 OÜ",
+  "publisher_url": "https://160418.com/",
+  "reviewed": "2026-12-15",
+  "language": "uk",
+  "scope": "Відомості від розробника. Дані у прикладах вигадані.",
+  "example_guides": {
+    "en": "https://illia-sys.github.io/160418-product-guide/examples.html",
+    "uk": "https://illia-sys.github.io/160418-product-guide/uk.html",
+    "pl": "https://illia-sys.github.io/160418-product-guide/pl-examples.html",
+    "de": "https://illia-sys.github.io/160418-product-guide/de-examples.html",
+    "es": "https://illia-sys.github.io/160418-product-guide/es-examples.html"
+  },
+  "catalogs": {
+    "en": "https://illia-sys.github.io/160418-product-guide/catalog.json",
+    "uk": "https://illia-sys.github.io/160418-product-guide/catalog-uk.json",
+    "pl": "https://illia-sys.github.io/160418-product-guide/catalog-pl.json",
+    "de": "https://illia-sys.github.io/160418-product-guide/catalog-de.json",
+    "es": "https://illia-sys.github.io/160418-product-guide/catalog-es.json"
+  },
+  "products": [
+    {
+      "slug": "duetnest",
+      "name": "DuetNest",
+      "category": "Спільне батьківство",
+      "summary": "Узгоджуйте графік, рішення та витрати між двома домівками. Кожен дорослий має власний акаунт.",
+      "access": "Веб, iPhone та Android. Базові функції безплатні. Premium додає експорт, аналіз витрат і перевірку накладок у розкладі.",
+      "good_fit": "Батькам, які хочуть бачити один план, погодити частки та звіряти повернення коштів.",
+      "alternative": "Для одного рахунку може вистачити калькулятора. Переказ робіть окремо. Заздалегідь перевірте потрібний формат звіту.",
+      "steps": [
+        "У демоверсії порівняйте внески з частками.",
+        "Створіть сімейний простір, внесіть спільну покупку й запросіть другого дорослого, коли будете готові.",
+        "Разом звірте чек і частки. Відмітьте фактичне відшкодування один раз.",
+        "Для експорту перевірте формат і умови Premium."
+      ],
+      "sources": {
+        "demo": {
+          "title": "Демо витрат",
+          "url": "https://duetnest.com/demo/expenses",
+          "checked": "2026-12-15"
+        },
+        "balance": {
+          "title": "Приклад балансу",
+          "url": "https://duetnest.com/demo/balance",
+          "checked": "2026-12-15"
+        },
+        "guide": {
+          "title": "Облік витрат і Premium",
+          "url": "https://duetnest.com/child-expense-tracker",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · США",
+          "url": "https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=app.duetnest.mobile",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Огляд студії",
+          "url": "https://160418.com/work/duetnest",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "split-costs",
+          "question": "Витратили 510 доларів. Чому залишилося повернути лише 15?",
+          "answer": "Кожному належить сплатити по 255. За рівних часток переказ дорівнює половині різниці внесків.",
+          "example": "Олена сплатила 85, 65 і 90 доларів, а Максим сплатив 120 і 150. Після переказу 15 від Олени Максиму обоє витратили по 255.",
+          "limit": "Рахуйте в одній валюті. Тут попередніх відшкодувань немає.",
+          "evidence": [
+            "demo",
+            "balance",
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#split-costs"
+        },
+        {
+          "id": "different-shares",
+          "question": "Чи можна ділити різні покупки в різних пропорціях?",
+          "answer": "Так. Укажіть відсоток для кожної витрати, потім складіть частки.",
+          "example": "60% від 80 за заняття та половина від 40 за форму разом дають 68. Якщо ви сплатили за заняття, а інша сторона за форму, вам повернуть 12.",
+          "limit": "Узгодьте відсотки самостійно. Одна частка для всіх покупок тут дасть хибний результат.",
+          "evidence": [
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#different-shares"
+        },
+        {
+          "id": "partial-repayment",
+          "question": "Як записати часткове відшкодування?",
+          "answer": "Внесіть покупку один раз, а повернення окремо після переказу.",
+          "example": "Половина від 80 становить 40. Повернули 25, залишилося ще 15. Вартість покупки досі 80.",
+          "limit": "Запис не переказує гроші й не підтверджує банківської операції.",
+          "evidence": [
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#partial-repayment"
+        },
+        {
+          "id": "one-subscription",
+          "question": "Чи обом батькам потрібно купувати Premium?",
+          "answer": "Одна підписка охоплює дорослих в одному сімейному просторі. Календар і базовий облік безплатні.",
+          "example": "Створіть простір у вебверсії, запросіть другого дорослого й перевірте вартість експорту в застосунку зі свого акаунта.",
+          "limit": "Користуйтеся окремими акаунтами. Перевірте місцеву ціну й умови поновлення.",
+          "evidence": [
+            "guide",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#one-subscription"
+        },
+        {
+          "id": "private-entries",
+          "question": "Як відокремити особисті витрати від сімейних?",
+          "answer": "На iPhone особисті записи приватні, доки ви не вирішите скопіювати вибрані витрати до спільного простору.",
+          "example": "Залиште власну покупку приватною. Покажіть лише витрати на школу.",
+          "limit": "Перевірте вкладення на сторонні деталі та доступність функції на своєму пристрої.",
+          "evidence": [
+            "ios",
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#private-entries"
+        },
+        {
+          "id": "report",
+          "question": "Що звірити перед експортом звіту?",
+          "answer": "В експорті Premium перевірте період, суми, відшкодування й залишок.",
+          "example": "Після повернення 15 за п’ятьма покупками на 510 загальні витрати залишаться 510, а борг зникне.",
+          "limit": "Приберіть зайве. Заздалегідь уточніть вимоги отримувача, зокрема суду чи медіатора.",
+          "evidence": [
+            "guide",
+            "ios",
+            "balance"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#report"
+        },
+        {
+          "id": "handover",
+          "question": "Як змінити час зустрічі лише раз?",
+          "answer": "Перевірте, чи редагуєте одну подію або всю серію. Пропозицію можна переглянути в My Week.",
+          "example": "Цієї п’ятниці тренування закінчується о 18:00. Наступної залиште 17:00.",
+          "limit": "Переконайтеся, що другий дорослий погодив зміну.",
+          "evidence": [
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#handover"
+        },
+        {
+          "id": "sixty-forty",
+          "question": "Як поділити витрати на дитину 60/40, якщо платили обоє?",
+          "answer": "Помножте суму на свою частку й відніміть уже сплачене. Додатний результат показує, скільки ще треба повернути.",
+          "example": "Із 250 доларів ваша частка 60% становить 150. Ви сплатили 90, інша сторона 160. Поверніть їй 60.",
+          "limit": "Враховуйте лише спільні витрати з однаковими погодженими частками.",
+          "evidence": [
+            "guide",
+            "balance"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#sixty-forty"
+        },
+        {
+          "id": "start-solo",
+          "question": "Чи можна спробувати облік до запрошення іншого дорослого?",
+          "answer": "Так, відкрийте демоверсію з вигаданими покупками й балансом.",
+          "example": "Виберіть чек і перевірте, як внесок платника вплинув на залишок.",
+          "limit": "Не вводьте реальних даних у приклад. Надсилання запрошення ще не означає приєднання.",
+          "evidence": [
+            "demo",
+            "balance",
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#start-solo"
+        },
+        {
+          "id": "two-week-calendar",
+          "question": "Як перевірити календар, коли дитина живе по тижню в кожній домівці?",
+          "answer": "Позначте першу узгоджену зустріч і дві наступні. Звірте час і хто забирає дитину.",
+          "example": "П’ятниці 5, 12 і 19 числа о 17:00. 19-го дитину забирає той самий дорослий, що й 5-го.",
+          "limit": "Окремо перевірте канікули. Календар відображає домовленість батьків.",
+          "evidence": [
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#two-week-calendar"
+        },
+        {
+          "id": "total-versus-balance",
+          "question": "Чому після відшкодування сума витрат не змінилася?",
+          "answer": "Сума показує покупки, баланс показує залишок між дорослими.",
+          "example": "За заняття сплатили 120. Після повернення половини залишок нуль, а витрати досі 120.",
+          "limit": "Якщо записати ці 60 як покупку, витрати помилково зростуть до 180.",
+          "evidence": [
+            "balance",
+            "guide",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html#total-versus-balance"
+        }
+      ],
+      "example_tool": "split",
+      "topic": "Календар для батьків і спільні витрати на дитину",
+      "url": "https://illia-sys.github.io/160418-product-guide/uk-duetnest.html"
+    },
+    {
+      "slug": "balnceo",
+      "name": "Balnceo",
+      "category": "Облік сесій",
+      "summary": "Ведіть особистий журнал або разом звіряйте записи приватної групи.",
+      "access": "Веб, iPhone й Android. Безплатна кімната до 6 учасників, Host Pro до 12.",
+      "good_fit": "Для перевірки внесків, підтверджених виходів і кінцевих залишків.",
+      "alternative": "Balnceo не проводить ігор, не приймає ставок і не зберігає коштів. Діють місцеві й вікові обмеження.",
+      "steps": [
+        "Виберіть журнал або спільну кімнату.",
+        "Звірте всі підтверджені записи й залишки.",
+        "Усуньте розбіжності до закриття. Розрахунки ведіть окремо."
+      ],
+      "sources": {
+        "host": {
+          "title": "Кімната й підсумки",
+          "url": "https://balnceo.com/home-game-tracker",
+          "checked": "2026-12-15"
+        },
+        "plans": {
+          "title": "Тарифи",
+          "url": "https://balnceo.com/pricing",
+          "checked": "2026-12-15"
+        },
+        "personal": {
+          "title": "Особистий журнал",
+          "url": "https://balnceo.com/poker-bankroll-tracker",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · США",
+          "url": "https://apps.apple.com/us/app/balnceo-poker-bankroll-tracker/id6784598279",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.balnceo.app",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "close",
+          "question": "Як перевірити підсумки кімнати?",
+          "answer": "Від загальної суми відніміть попередні виходи та кінцеві залишки.",
+          "example": "300 − 75 − 225 = 0. Якщо наприкінці є 220, бракує п’яти одиниць.",
+          "limit": "Не рахуйте вихід двічі. Нульова різниця не гарантує точності кожного запису.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#close"
+        },
+        {
+          "id": "room-size",
+          "question": "Чи вистачить Individual Pro для восьми людей?",
+          "answer": "У Free та Individual Pro до шести місць. Host Pro підтримує до дванадцяти.",
+          "example": "Для восьми учасників перевірте тариф організатора та потребу в співорганізаторі.",
+          "limit": "Перевірте доступність тарифів у своїй країні. Не всім потрібна особиста аналітика.",
+          "evidence": [
+            "plans",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#room-size"
+        },
+        {
+          "id": "personal-or-room",
+          "question": "Коли достатньо особистого журналу?",
+          "answer": "Для власної історії досить журналу. Спільні суми звіряють у кімнаті.",
+          "example": "Для однієї людини запишіть результат і контекст. Для групи перегляньте затверджені внески.",
+          "limit": "Спочатку домовтеся, за якими записами звірятися.",
+          "evidence": [
+            "personal",
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#personal-or-room"
+        },
+        {
+          "id": "money",
+          "question": "Чи закриття кімнати переказує гроші?",
+          "answer": "Ні. Підсумок фіксує зобов’язання. Перекази відбуваються окремо.",
+          "example": "Кімната вже закрита, але залишок ще можуть не сплатити.",
+          "limit": "Підсумок не замінює банківської квитанції.",
+          "evidence": [
+            "host",
+            "android",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#money"
+        },
+        {
+          "id": "cash-out-twice",
+          "question": "Чому сума виходів перевищує внески?",
+          "answer": "Перевірте повторні виходи та пропущені внески.",
+          "example": "Із 300 одиниць 75 забрали раніше. Якщо наприкінці знову вказано 300, загалом вийде 375.",
+          "limit": "Різниця підказує, що перевірити, але не визначає винного.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#cash-out-twice"
+        },
+        {
+          "id": "guest-request",
+          "question": "Чи достатньо посилання для вступу?",
+          "answer": "Посилання дозволяє подати запит, який перевіряє організатор.",
+          "example": "П’ятьох схвалено, шостий чекає. Перевірте запит перед підрахунком.",
+          "limit": "Надсилайте посилання лише запрошеним повнолітнім.",
+          "evidence": [
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#guest-request"
+        },
+        {
+          "id": "per-session",
+          "question": "Як зіставити журнал із кімнатою?",
+          "answer": "Звірте одного учасника, сесію, валюту, внески й повернення.",
+          "example": "Внески 40 і 20, повернуто 55. Результат −5. Без другого внеску вийде +15.",
+          "limit": "Не дублюйте сесії. Історичні цифри не прогнозують майбутніх результатів.",
+          "evidence": [
+            "personal",
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#per-session"
+        },
+        {
+          "id": "check-lines",
+          "question": "Чи можуть помилки взаємно компенсуватися?",
+          "answer": "Так. Перевірте кожен рядок окремо.",
+          "example": "80 і 120 разом дають 200, так само як 90 і 110. Обидва записи відрізняються на 10.",
+          "limit": "Виправте записи до закриття. Пропозиція переказу не виконує платіж.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html#check-lines"
+        }
+      ],
+      "example_tool": "ledger",
+      "topic": "Облік результатів покерних сесій для повнолітніх",
+      "url": "https://illia-sys.github.io/160418-product-guide/uk-balnceo.html"
+    },
+    {
+      "slug": "voltyshare",
+      "name": "VoltyShare",
+      "category": "Заряджання та паркування",
+      "summary": "Знайдіть публічну станцію або попросіть власника надати доступ до зарядки чи паркомісця.",
+      "access": "Веб і мобільні пристрої. Умови, покриття та ціну уточнюйте в оператора або власника.",
+      "good_fit": "Водіям, яким важливі роз’єм та години доступу, і власникам, які приймають запити.",
+      "alternative": "Актуальний стан роз’єму підтверджує оператор. Позначка на карті не гарантує доступу.",
+      "steps": [
+        "Знайдіть місце, перевірте роз’єм, потужність, ціну й години.",
+        "Уточніть стан публічної точки або подайте запит власнику.",
+        "Погодьте час і в’їзд до виїзду. Майте запасний варіант."
+      ],
+      "sources": {
+        "map": {
+          "title": "Відкрити карту",
+          "url": "https://www.voltyshare.com/",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · Україна",
+          "url": "https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Огляд студії",
+          "url": "https://160418.com/work/voltyshare",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "directory",
+          "question": "Чи вільна станція, якщо її видно на карті?",
+          "answer": "Карта показує розташування й роз’єм. Раніше завантажені точки можуть залишитися на екрані без зв’язку.",
+          "example": "Учора було вказано два роз’єми. Скільки вільно зараз, невідомо.",
+          "limit": "Перевірте час оновлення, стан і ціну в оператора.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#directory"
+        },
+        {
+          "id": "request",
+          "question": "Коли можна їхати на приватну зарядку?",
+          "answer": "Після підтвердження власником. До цього точну адресу приховано.",
+          "example": "Якщо замість 14:00–16:00 запропонували 16:30, погодьте новий час.",
+          "limit": "Сам запит не є бронюванням. Не публікуйте адресу.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#request"
+        },
+        {
+          "id": "power",
+          "question": "Скільки енергії дасть заряджання за дві години?",
+          "answer": "Помножте сталу потужність у кВт на години. Отримаєте кВт·год на вході.",
+          "example": "За дві години при 7 кВт вийде 14 кВт·год, при 3,5 кВт лише 7.",
+          "limit": "Втрати, перерви й зміна потужності зменшують результат. Запас ходу за ним не визначити.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#power"
+        },
+        {
+          "id": "host-listing",
+          "question": "Що вказати власнику приватної точки?",
+          "answer": "Опишіть паркування чи заряджання, роз’єм, ціну, години й умови доступу.",
+          "example": "Якщо доступна лише стоянка, прямо вкажіть, що зарядки немає.",
+          "limit": "Інструкції передавайте гостю після підтвердження. Сервіс не продає електроенергію.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#host-listing"
+        },
+        {
+          "id": "charging-time",
+          "question": "Скільки часу потрібно для 21 кВт·год при 7 кВт?",
+          "answer": "Поділіть енергію на сталу потужність. Помножте години на 60 для розрахунку хвилин.",
+          "example": "21 ÷ 7 = 3 години. За 90 хвилин на вході буде 10,5 кВт·год.",
+          "limit": "Номінал станції не визначає час до певного відсотка заряду.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#charging-time"
+        },
+        {
+          "id": "compare-stops",
+          "question": "Як порівняти дві зарядні станції?",
+          "answer": "Спершу звірте роз’єм, графік і правила стоянки, потім доступний час.",
+          "example": "7 кВт за дві години й 14 кВт за годину теоретично дають по 14 кВт·год.",
+          "limit": "Автомобіль може приймати меншу потужність.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#compare-stops"
+        },
+        {
+          "id": "fees",
+          "question": "Чи входить заряджання у вартість стоянки?",
+          "answer": "Уточніть окремо паркування, доступ до зарядки й тариф на енергію.",
+          "example": "Дві години по три одиниці коштують шість. Повна ціна з заряджанням ще невідома.",
+          "limit": "Цифри умовні. Перевірте постачальника та одиниці тарифу.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#fees"
+        },
+        {
+          "id": "backup",
+          "question": "Що перевірити до поїздки в зону зі слабким зв’язком?",
+          "answer": "Звірте місце, роз’єм, графік та запасну точку. Отримайте підтвердження приватного візиту.",
+          "example": "Якщо приїдете о 17:40, а станція закриється о 18:00, матимете до 20 хвилин.",
+          "limit": "Збережені дані старіють. Не додавайте приватні коди в спільні нотатки.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html#backup"
+        }
+      ],
+      "example_tool": "energy",
+      "topic": "Карта зарядних станцій для електромобілів і приватні паркомісця",
+      "url": "https://illia-sys.github.io/160418-product-guide/uk-voltyshare.html"
+    },
+    {
+      "slug": "aveliva",
+      "name": "Aveliva",
+      "category": "Запис до майстра",
+      "summary": "Клієнти обирають час за посиланням, а майстри ведуть календар та історію візитів.",
+      "access": "Україномовний сайт і каталог. Перевірте послуги й час на сторінці майстра.",
+      "good_fit": "Для майстрів і салонів, які відкривають запис онлайн і планують повторні візити.",
+      "alternative": "Для власного розкладу може вистачити календаря. Наявність у каталозі не гарантує вільного часу.",
+      "steps": [
+        "Додайте послуги, графік і посилання.",
+        "Клієнт обирає послугу, час, вводить телефон і перевіряє результат.",
+        "Перегляньте день і врахуйте попередні візити."
+      ],
+      "sources": {
+        "web": {
+          "title": "Для майстрів",
+          "url": "https://aveliva.com/",
+          "checked": "2026-12-15"
+        },
+        "directory": {
+          "title": "Знайти майстра",
+          "url": "https://aveliva.com/discover",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Огляд пілоту",
+          "url": "https://160418.com/work/aveliva",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "booking-link",
+          "question": "Як записатися без довгого листування?",
+          "answer": "На сторінці майстра виберіть послугу й час та введіть телефон.",
+          "example": "Відкрийте актуальне посилання з профілю чи QR-коду замість старого знімка розкладу.",
+          "limit": "Перевірте підтвердження запису.",
+          "evidence": [
+            "web",
+            "directory"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#booking-link"
+        },
+        {
+          "id": "fit",
+          "question": "Чи вистачить часу на 45-хвилинну послугу?",
+          "answer": "Відніміть від вільного проміжку час послуги та підготовки місця.",
+          "example": "Між 14:10 і 15:00 є 50 хвилин. Якщо додати до 45 хвилин ще 10 на прибирання, закінчите о 15:05.",
+          "limit": "Цей приклад не бронює час і не змінює календаря.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#fit"
+        },
+        {
+          "id": "return",
+          "question": "Коли постійному клієнту варто нагадати про візит?",
+          "answer": "Перегляньте список на основі історії та звичного проміжку між візитами.",
+          "example": "Спершу перевірте, чи клієнт уже записався.",
+          "limit": "Підказка не дає згоди на рекламу. Не публікуйте нотаток клієнта.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#return"
+        },
+        {
+          "id": "availability",
+          "question": "Чи можна записатися поза пілотом?",
+          "answer": "Сайт пропонує відкритий старт і каталог. Старіший опис студії стосується київського пілоту.",
+          "example": "Знайдіть послугу в потрібному районі й відкрийте графік.",
+          "limit": "Реєстрація на сайті не гарантує наявності майстра в конкретному місті.",
+          "evidence": [
+            "web",
+            "directory",
+            "studio"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#availability"
+        },
+        {
+          "id": "find-barber",
+          "question": "Як знайти барбера з вільним часом?",
+          "answer": "Перейдіть із каталогу або за прямим посиланням, оберіть потрібну послугу.",
+          "example": "Стрижка доступна о 15:00. З доглядом за бородою час може змінитися.",
+          "limit": "Перед поїздкою перевірте підтвердження.",
+          "evidence": [
+            "directory",
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#find-barber"
+        },
+        {
+          "id": "service-length",
+          "question": "Яку перерву закласти між записами?",
+          "answer": "Врахуйте час послуги, підготовки й прибирання того самого місця.",
+          "example": "30 хвилин та ще двічі по 5 дають 40. Три візити займуть дві години.",
+          "limit": "Звірте фактичну тривалість і робочий графік.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#service-length"
+        },
+        {
+          "id": "link-check",
+          "question": "Як перевірити посилання перед публікацією?",
+          "answer": "Відкрийте сторінку як клієнт і звірте ім’я, послуги та графік без введення даних.",
+          "example": "Якщо в суботу починаєте о 10:00, переконайтеся, що 09:00 недоступна.",
+          "limit": "Не поширюйте службових посилань, номерів телефонів і знімків робочого календаря.",
+          "evidence": [
+            "web",
+            "directory"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#link-check"
+        },
+        {
+          "id": "next-visit",
+          "question": "Як планувати повторні візити без фіксованої дати?",
+          "answer": "Оцініть інтервал між попередніми візитами й звірте майбутні.",
+          "example": "Між 1 і 22 числом три тижні. Якщо запис уже є, повторне нагадування зайве.",
+          "limit": "Два візити дають приблизну оцінку. Поважайте побажання клієнта щодо зв’язку.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html#next-visit"
+        }
+      ],
+      "example_tool": "gap",
+      "topic": "Онлайн-запис до барбера та салону краси",
+      "url": "https://illia-sys.github.io/160418-product-guide/uk-aveliva.html"
+    },
+    {
+      "slug": "postcard-bay",
+      "name": "Postcard Bay: Solitaire",
+      "category": "Карткова гра",
+      "summary": "Проходьте короткі рівні, доставляйте листи й збирайте марки в приморському містечку.",
+      "access": "iPhone та Android. Перші 30 рівнів безплатні. Одна необов’язкова покупка відкриває всю гру.",
+      "good_fit": "Для тих, хто любить грати наодинці без поспіху та інтернету.",
+      "alternative": "Якщо хочете змагатися з іншими або грати всі рівні безплатно, оберіть іншу гру.",
+      "steps": [
+        "Спробуйте хід на сайті й відкрийте перший розділ.",
+        "Виберіть відкриту карту на один ранг вище чи нижче. Вона стане верхньою.",
+        "Завершуйте розклади заради історії. Завантажте рівні перед поїздкою."
+      ],
+      "sources": {
+        "play": {
+          "title": "Спробувати хід",
+          "url": "https://160418.com/postcard-bay",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · США",
+          "url": "https://apps.apple.com/us/app/postcard-bay-solitaire/id6826411838",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.postcardbay.solitaire",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "move",
+          "question": "Що можна покласти на сімку?",
+          "answer": "Відкриту шістку або вісімку будь-якої масті.",
+          "example": "Після вісімки можна взяти дев’ятку, після шістки п’ятірку чи сімку.",
+          "limit": "Використовуйте лише доступні карти.",
+          "evidence": [
+            "play",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html#move"
+        },
+        {
+          "id": "offline",
+          "question": "Чи можна грати в літаку без Wi-Fi?",
+          "answer": "Завантажені рівні працюють офлайн. Для купівлі й відновлення доступу потрібне з’єднання.",
+          "example": "Відкрийте потрібний розділ на своєму пристрої до вильоту.",
+          "limit": "Офлайн-режим не відкриває платних рівнів.",
+          "evidence": [
+            "play",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html#offline"
+        },
+        {
+          "id": "purchase",
+          "question": "Чи є підписка?",
+          "answer": "Перші 30 рівнів безплатні. Далі можна разово придбати повну гру. Реклами немає.",
+          "example": "Спробуйте перший розділ і звірте ціну перед оплатою.",
+          "limit": "Умови залежать від платформи. Покупка не гарантує доступу в іншому магазині.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html#purchase"
+        },
+        {
+          "id": "rules",
+          "question": "Які правила пасьянсу «Три піки»?",
+          "answer": "Вибирайте карту на один ранг вище чи нижче за верхню, незалежно від масті. Очистьте поле, доки є карти в колоді.",
+          "example": "На п’ятірку треф можна взяти шістку чирв, потім сімку бубон. Ще одна сімка не підходить.",
+          "limit": "Закриті карти поки недоступні.",
+          "evidence": [
+            "play",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html#rules"
+        },
+        {
+          "id": "choice",
+          "question": "Краще вибрати старшу чи молодшу карту?",
+          "answer": "Порівняйте наступні можливі ходи.",
+          "example": "Якщо на сімку доступні 6, 5, 4 та 8, послідовність 6–5–4 довша. Після 8 може не бути 7 чи 9.",
+          "limit": "Нові відкриті карти можуть змінити вибір.",
+          "evidence": [
+            "play"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html#choice"
+        },
+        {
+          "id": "untimed",
+          "question": "Чи можна грати без відліку часу й реклами?",
+          "answer": "Так, таймера та реклами немає. Кількість карт обмежена.",
+          "example": "Можна обдумати два ходи, не витрачаючи картку.",
+          "limit": "Відсутність реклами не означає, що вся гра безплатна.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html#untimed"
+        },
+        {
+          "id": "story",
+          "question": "Що пов’язує рівні Postcard Bay?",
+          "answer": "Кожен розклад продовжує історію поштового маршруту через листи й марки.",
+          "example": "Спробуйте хід на сайті та першу доставку в грі.",
+          "limit": "Доступні розділи перевірте в магазині свого пристрою.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html#story"
+        }
+      ],
+      "example_tool": null,
+      "topic": "Пасьянс «Три піки» офлайн без реклами й таймера",
+      "url": "https://illia-sys.github.io/160418-product-guide/uk-postcard-bay.html"
+    },
+    {
+      "slug": "mydoktor",
+      "name": "MyDoktor.ai",
+      "category": "Закрита бета",
+      "summary": "Чоловіки, які беруть участь у бета-тестуванні, можуть підготувати короткий опис для лікаря.",
+      "access": "Обмежений доступ через TestFlight. Умови участі й сумісність уточнюйте на сайті.",
+      "good_fit": "Для впорядкування інформації перед консультацією.",
+      "alternative": "Діагностика, лікування й невідкладна допомога потребують відповідної медичної служби.",
+      "steps": [
+        "Перевірте умови бети.",
+        "У приватному розділі упорядкуйте інформацію.",
+        "Перегляньте опис і вирішіть, чи передавати його лікарю."
+      ],
+      "sources": {
+        "web": {
+          "title": "Умови й обмеження",
+          "url": "https://mydoktor.ai/",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Продукти студії",
+          "url": "https://160418.com/",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "beta",
+          "question": "Чи доступний MyDoktor.ai всім у магазині застосунків?",
+          "answer": "Сайт описує закриту бету на iPhone через TestFlight.",
+          "example": "Перевірте умови зі свого пристрою. Запрошення не надається автоматично.",
+          "limit": "Участь підтверджує організатор тестування.",
+          "evidence": [
+            "web",
+            "studio"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-mydoktor.html#beta"
+        },
+        {
+          "id": "review",
+          "question": "Для чого короткий опис лікарю?",
+          "answer": "Він упорядковує інформацію, яку ви хочете обговорити. Ви обираєте, чи ділитися нею.",
+          "example": "Перевірте, чи не бракує контексту до передачі.",
+          "limit": "Не публікуйте медичних даних. Опис не замінює діагностики чи екстреної допомоги.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-mydoktor.html#review"
+        },
+        {
+          "id": "timeline",
+          "question": "Як підготувати хронологію перед прийомом?",
+          "answer": "Відокремте послідовність подій від запитань лікарю.",
+          "example": "Занотуйте, коли помітили зміни, що відбулося далі й що хочете уточнити. Неточні дати позначте як приблизні.",
+          "limit": "Зберігайте записи приватно. Їх тлумачить лікар.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-mydoktor.html#timeline"
+        },
+        {
+          "id": "public-page",
+          "question": "Чи треба залишати відомості про здоров’я на сайті?",
+          "answer": "Ні. Сайт пояснює умови та веде до TestFlight. Робота з даними починається в бета-версії.",
+          "example": "Перевірте доступ без завантаження особистих фото чи документів.",
+          "limit": "Не описуйте власну ситуацію в публічних коментарях.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-mydoktor.html#public-page"
+        },
+        {
+          "id": "handoff",
+          "question": "Чи надсилається чернетка автоматично?",
+          "answer": "Передача потребує окремого рішення після перегляду.",
+          "example": "Підготувати опис і надіслати запит на розгляд можна окремо.",
+          "limit": "Чернетка не підтверджує отримання лікарем або строку відповіді.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-mydoktor.html#handoff"
+        },
+        {
+          "id": "ai-role",
+          "question": "Хто перевіряє опис, підготовлений за допомогою ШІ?",
+          "answer": "ШІ допомагає впорядкувати відомості. Ви звіряєте текст, а клінічне рішення приймає лікар.",
+          "example": "Якщо дата неточна, позначте це в описі.",
+          "limit": "Згенерований текст не є висновком лікаря й не замінює медичної допомоги.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/uk-mydoktor.html#ai-role"
+        }
+      ],
+      "example_tool": null,
+      "topic": "Підготовка до розмови з лікарем на iPhone",
+      "url": "https://illia-sys.github.io/160418-product-guide/uk-mydoktor.html"
+    }
+  ]
+}

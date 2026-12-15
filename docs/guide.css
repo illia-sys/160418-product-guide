@@ -81,3 +81,13 @@ button:hover{background:var(--link)}
 @media(max-width:470px){.all{display:none}header nav{gap:.65rem}.data{white-space:nowrap}}
 @media(max-width:365px){.all{font-size:.8rem}.brand{font-size:1.05rem}}
 @media print{.data,.skip,aside,.tool,header{display:none}.hero,.layout{display:block}main{width:100%}.prose{max-width:none}.qa,.row{break-inside:avoid}.feature{display:none}}
+.languages,.translations{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem 1rem;font-size:.84rem}
+.languages{order:1}
+.languages strong{border-bottom:2px solid var(--link)}
+.languages a,.translations a{display:inline-block;padding:.32rem 0}
+.translations{margin-top:.6rem;font-size:.79rem}
+header nav{flex-wrap:wrap}
+h1,h2,.feature,.row,label,footer{overflow-wrap:anywhere}
+.fields label{min-width:0}
+@media(max-width:950px){.languages{flex-basis:100%;gap:.1rem .85rem}header nav{row-gap:.25rem;padding:.8rem 0}}
+@media print{.translations{display:none}}

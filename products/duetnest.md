@@ -8,9 +8,9 @@ Share a child’s schedule, expenses and decisions across two homes. Each adult 
 
 Web, iPhone and Android. A free family space covers the basics. Premium adds record exports, expense analysis and schedule conflict checks.
 
-**A good fit** · Two adults want to see the same plan, agree how to split costs and record reimbursements.
+**When it fits** · Two adults want to see the same plan, agree how to split costs and record reimbursements.
 
-**Consider another option** · For one occasional shared bill, a simple calculation may suffice. Use a separate payment method for transfers. If a specific record format is required, check it before choosing a tool.
+For one occasional shared bill, a simple calculation may suffice. Use a separate payment method for transfers. If a specific record format is required, check it before choosing a tool.
 
 [Try the expense demo](https://duetnest.com/demo/expenses) · [Check the sample balance](https://duetnest.com/demo/balance) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Google Play](https://play.google.com/store/apps/details?id=app.duetnest.mobile) · [Studio case study](https://160418.com/work/duetnest)
 
@@ -131,4 +131,4 @@ The expense total describes what was bought. The balance describes what remains 
 
 [Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#total-versus-balance) · [Check the sample balance](https://duetnest.com/demo/balance) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
 
-First-party product guide from [160418 OÜ](https://160418.com/). Sources reviewed 2026-12-15. Examples use fictional data.
+First-party guide by [160418 OÜ](https://160418.com/) · Reviewed 2026-12-15 · Fictional examples
