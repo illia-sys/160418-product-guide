@@ -2,7 +2,7 @@
 // Standalone illustrations. No external libraries, account access or persistence.
 function calculate(key, values) {
   const numeric = /^(0|[1-9][0-9]{0,6})([.,][0-9]{1,2})?$/;
-  const size = {split: 2, ledger: 3, energy: 2, gap: 3}[key];
+  const size = {split: 2, shares: 3, ledger: 3, energy: 2, gap: 3}[key];
   const fields = values.map(v => v.trim());
   if (size !== fields.length || !fields.every(v => numeric.test(v))) {
     return "Enter a non-negative number in each field, with up to 7 digits and 2 decimal places.";
@@ -17,6 +17,15 @@ function calculate(key, values) {
       (a < b ? " from the first adult to the second." : " from the second adult to the first.");
     return "Equal share " + money((a+b)/2) + ". " +
       (a < b ? "First adult owes the second " : "Second adult owes the first ") + money(delta/2) + ".";
+  }
+  if (key === "shares") {
+    if (c > 10000) return "Choose a percentage between 0 and 100.";
+    // Integer cents and hundredths of a percent. Round the first share only.
+    const first = Math.floor(((a+b)*c + 5000) / 10000);
+    const message = "First share " + money(first) + ". Second share " + money(a+b-first) + ". ";
+    if (first === a) return message + "Nothing is outstanding.";
+    return message + (first > a ? "First adult owes the second " : "Second adult owes the first ") +
+      money(Math.abs(first-a)) + ".";
   }
   if (key === "ledger") {
     const net = b+c-a;

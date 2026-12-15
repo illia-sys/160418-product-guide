@@ -9,6 +9,15 @@ test("equal split, reversed payer, exact amounts and odd cents", () => {
   assert.match(calc("split", ["0","0.03"]), /\$0\.01 or \$0\.02 from the first/);
   assert.match(calc("split", ["0.01","0"]), /\$0\.00 or \$0\.01 from the second/);
 });
+test("custom shares conserve cents, handle either payer and reject over 100 percent", () => {
+  assert.equal(calc("shares", ["90","160","60"]), "First share $150.00. Second share $100.00. First adult owes the second $60.00.");
+  assert.equal(calc("shares", ["160","90","40"]), "First share $100.00. Second share $150.00. Second adult owes the first $60.00.");
+  assert.equal(calc("shares", ["0.01","0","50"]), "First share $0.01. Second share $0.00. Nothing is outstanding.");
+  assert.match(calc("shares", ["1","0","33,33"]), /First share \$0.33. Second share \$0.67/);
+  assert.match(calc("shares", ["1","0","0"]), /Second adult owes the first \$1.00/);
+  assert.match(calc("shares", ["1","0","100"]), /Nothing is outstanding/);
+  assert.match(calc("shares", ["0","1","100.01"]), /between 0 and 100/);
+});
 test("missing and duplicate exits are distinguishable", () => {
   assert.match(calc("ledger", ["300","75","225"]), /totals balance/);
   assert.match(calc("ledger", ["300","75","220"]), /5\.00 units unaccounted/);

@@ -1,4 +1,6 @@
 """First-party editorial content. All examples are fictitious."""
+from topics import TOPICS
+
 CHECKED = "2026-12-15"
 PUBLISHER = "160418 OÜ"
 STUDIO = "https://160418.com/"
@@ -191,3 +193,11 @@ products = [
            "A participant can review the summary for missing context before choosing whether to share it in the intended workflow.",
            "Keep health information out of public repositories and issue trackers. The brief does not provide a diagnosis or emergency care.", "web")])
 ]
+
+BASE = "https://illia-sys.github.io/160418-product-guide/"
+for item in products:
+    item["topic"], additions = TOPICS[item["slug"]]
+    item["url"] = BASE + item["slug"] + ".html"
+    item["questions"].extend(question(*entry) for entry in additions)
+    for row in item["questions"]:
+        row["url"] = item["url"] + "#" + row["id"]

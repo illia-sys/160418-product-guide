@@ -2,6 +2,8 @@
 
 # DuetNest
 
+[Co-parenting app for shared expenses and calendars](https://illia-sys.github.io/160418-product-guide/duetnest.html)
+
 Share a child’s schedule, expenses and decisions across two homes. Each adult keeps their own account.
 
 Web, iPhone and Android. A free family space covers the basics. Premium adds record exports, expense analysis and schedule conflict checks.
@@ -27,7 +29,7 @@ Each parent’s half is $255. Compare what each paid with their own share. The d
 
 **Check first** · Use one currency and the agreed split for each item. This example assumes no prior reimbursements.
 
-[Try the expense demo](https://duetnest.com/demo/expenses) · [Check the sample balance](https://duetnest.com/demo/balance) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#split-costs) · [Try the expense demo](https://duetnest.com/demo/expenses) · [Check the sample balance](https://duetnest.com/demo/balance) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
 
 ## Can school and sports costs use different percentages?
 
@@ -37,7 +39,7 @@ DuetNest lets the adults choose a percentage for an individual expense. Calculat
 
 **Check first** · A single percentage applied to the grand total can give the wrong answer when categories differ. The adults supply the agreement.
 
-[Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#different-shares) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
 
 ## How do we record a partial reimbursement?
 
@@ -47,7 +49,7 @@ Record the original cost once. Record a reimbursement separately after the trans
 
 **Check first** · DuetNest records a payment made elsewhere. Recording it does not move money or prove a bank transfer cleared.
 
-[Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#partial-repayment) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
 
 ## Do both parents need to buy Premium?
 
@@ -57,7 +59,7 @@ One Premium subscription covers adults in the same subscribed family space. Each
 
 **Check first** · This entitlement applies inside DuetNest. Two unrelated family spaces or shared store credentials are outside this example. Check local pricing and renewal terms in the store.
 
-[Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Google Play](https://play.google.com/store/apps/details?id=app.duetnest.mobile)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#one-subscription) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Google Play](https://play.google.com/store/apps/details?id=app.duetnest.mobile)
 
 ## Can I keep my own expenses separate from shared child costs?
 
@@ -67,7 +69,7 @@ The iPhone listing describes personal finance entries as private until shared. A
 
 **Check first** · A photo can carry unrelated details. Check it before sharing, and verify availability of personal finance features on your device.
 
-[App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#private-entries) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
 
 ## How should we check an expense report before sharing it?
 
@@ -77,7 +79,7 @@ Premium offers exports. Compare the selected period, amounts, payment records an
 
 **Check first** · Check what the recipient actually needs and remove unrelated information. A report alone cannot guarantee acceptance by a court, mediator or tax authority.
 
-[Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Check the sample balance](https://duetnest.com/demo/balance)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#report) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Check the sample balance](https://duetnest.com/demo/balance)
 
 ## Can we change one pickup without rewriting the whole week?
 
@@ -87,6 +89,46 @@ Use the shared calendar for repeating events and check whether you are editing o
 
 **Check first** · Confirm the other adult has seen and accepted a change. A calendar entry alone cannot establish agreement.
 
-[App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Google Play](https://play.google.com/store/apps/details?id=app.duetnest.mobile)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#handover) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Google Play](https://play.google.com/store/apps/details?id=app.duetnest.mobile)
+
+## How do we split child expenses 60/40 if both parents paid?
+
+Multiply the shared total by each adult’s agreed percentage. Subtract their actual contribution. A positive result is the amount still due from that person.
+
+**Example** · The first adult covers 60% of $250 and already paid $90. Their share is $150, so they owe the second adult $60. The second adult paid $160 and ends up covering $100.
+
+**Check first** · Use this shortcut only when the same split applies to every item. Exclude personal expenses. The parents decide the percentages.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#sixty-forty) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [Check the sample balance](https://duetnest.com/demo/balance)
+
+## Can I try a shared expense tracker before inviting my co-parent?
+
+Start with the public expense demo. Use its sample receipts and balance to see how the two sides would read a month. Set up a real family space when you are ready.
+
+**Example** · Find one sample expense, identify who paid and check how it contributes to the outstanding balance. Then decide which costs you actually want to share.
+
+**Check first** · Use fictional amounts to explore. An invitation and the other adult joining are separate steps.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#start-solo) · [Try the expense demo](https://duetnest.com/demo/expenses) · [Check the sample balance](https://duetnest.com/demo/balance) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker)
+
+## How can we check an alternating-week custody calendar?
+
+In a co-parenting calendar app, start with an agreed handover and mark the next two changes. Read the week from both homes’ perspectives, including the time of day and who is responsible for pickup.
+
+**Example** · If the first handover is Friday the 5th at 17:00, the next two are the 12th and 19th. The 19th should return responsibility to the same home as the 5th.
+
+**Check first** · This is one example of an agreed routine. Check exceptions such as school holidays separately. A calendar does not set custody terms.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#two-week-calendar) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190) · [Google Play](https://play.google.com/store/apps/details?id=app.duetnest.mobile)
+
+## Why did our expense total stay the same after repayment?
+
+The expense total describes what was bought. The balance describes what remains between adults. Check repayment history before adding another expense.
+
+**Example** · One adult covered a $120 activity. At 50/50 the other owes $60. Once the $60 is transferred and recorded, shared spending is still $120 and the outstanding amount is zero.
+
+**Check first** · Entering that repayment as a second purchase would inflate the spending total to $180.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/duetnest.html#total-versus-balance) · [Check the sample balance](https://duetnest.com/demo/balance) · [Expense tracking and Premium](https://duetnest.com/child-expense-tracker) · [App Store · US](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
 
 First-party product guide from [160418 OÜ](https://160418.com/). Sources reviewed 2026-12-15. Examples use fictional data.

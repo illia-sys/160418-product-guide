@@ -10,6 +10,7 @@
 !/docs/*.css
 !/docs/*.js
 !/docs/catalog.json
+!/docs/sitemap.xml
 !/docs/.nojekyll
 !/scripts/
 !/scripts/*.py

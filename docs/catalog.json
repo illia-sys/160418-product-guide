@@ -62,7 +62,8 @@
             "demo",
             "balance",
             "guide"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#split-costs"
         },
         {
           "id": "different-shares",
@@ -72,7 +73,8 @@
           "limit": "A single percentage applied to the grand total can give the wrong answer when categories differ. The adults supply the agreement.",
           "evidence": [
             "guide"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#different-shares"
         },
         {
           "id": "partial-repayment",
@@ -82,7 +84,8 @@
           "limit": "DuetNest records a payment made elsewhere. Recording it does not move money or prove a bank transfer cleared.",
           "evidence": [
             "guide"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#partial-repayment"
         },
         {
           "id": "one-subscription",
@@ -94,7 +97,8 @@
             "guide",
             "ios",
             "android"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#one-subscription"
         },
         {
           "id": "private-entries",
@@ -105,7 +109,8 @@
           "evidence": [
             "ios",
             "guide"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#private-entries"
         },
         {
           "id": "report",
@@ -117,7 +122,8 @@
             "guide",
             "ios",
             "balance"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#report"
         },
         {
           "id": "handover",
@@ -128,10 +134,63 @@
           "evidence": [
             "ios",
             "android"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#handover"
+        },
+        {
+          "id": "sixty-forty",
+          "question": "How do we split child expenses 60/40 if both parents paid?",
+          "answer": "Multiply the shared total by each adult’s agreed percentage. Subtract their actual contribution. A positive result is the amount still due from that person.",
+          "example": "The first adult covers 60% of $250 and already paid $90. Their share is $150, so they owe the second adult $60. The second adult paid $160 and ends up covering $100.",
+          "limit": "Use this shortcut only when the same split applies to every item. Exclude personal expenses. The parents decide the percentages.",
+          "evidence": [
+            "guide",
+            "balance"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#sixty-forty"
+        },
+        {
+          "id": "start-solo",
+          "question": "Can I try a shared expense tracker before inviting my co-parent?",
+          "answer": "Start with the public expense demo. Use its sample receipts and balance to see how the two sides would read a month. Set up a real family space when you are ready.",
+          "example": "Find one sample expense, identify who paid and check how it contributes to the outstanding balance. Then decide which costs you actually want to share.",
+          "limit": "Use fictional amounts to explore. An invitation and the other adult joining are separate steps.",
+          "evidence": [
+            "demo",
+            "balance",
+            "guide"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#start-solo"
+        },
+        {
+          "id": "two-week-calendar",
+          "question": "How can we check an alternating-week custody calendar?",
+          "answer": "In a co-parenting calendar app, start with an agreed handover and mark the next two changes. Read the week from both homes’ perspectives, including the time of day and who is responsible for pickup.",
+          "example": "If the first handover is Friday the 5th at 17:00, the next two are the 12th and 19th. The 19th should return responsibility to the same home as the 5th.",
+          "limit": "This is one example of an agreed routine. Check exceptions such as school holidays separately. A calendar does not set custody terms.",
+          "evidence": [
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#two-week-calendar"
+        },
+        {
+          "id": "total-versus-balance",
+          "question": "Why did our expense total stay the same after repayment?",
+          "answer": "The expense total describes what was bought. The balance describes what remains between adults. Check repayment history before adding another expense.",
+          "example": "One adult covered a $120 activity. At 50/50 the other owes $60. Once the $60 is transferred and recorded, shared spending is still $120 and the outstanding amount is zero.",
+          "limit": "Entering that repayment as a second purchase would inflate the spending total to $180.",
+          "evidence": [
+            "balance",
+            "guide",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html#total-versus-balance"
         }
       ],
-      "example_tool": "split"
+      "example_tool": "split",
+      "topic": "Co-parenting app for shared expenses and calendars",
+      "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html"
     },
     {
       "slug": "balnceo",
@@ -183,7 +242,8 @@
           "evidence": [
             "host",
             "android"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#close"
         },
         {
           "id": "room-size",
@@ -194,7 +254,8 @@
           "evidence": [
             "plans",
             "android"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#room-size"
         },
         {
           "id": "personal-or-room",
@@ -205,7 +266,8 @@
           "evidence": [
             "personal",
             "host"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#personal-or-room"
         },
         {
           "id": "money",
@@ -217,10 +279,60 @@
             "host",
             "android",
             "ios"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#money"
+        },
+        {
+          "id": "cash-out-twice",
+          "question": "Why do cash-outs exceed the amount recorded at the start?",
+          "answer": "Compare the approved entries with all exits, including early departures. Look for an early exit carried into the final count or an additional entry left out of the total.",
+          "example": "A room records 300 units, including all additions. An early exit is 75. If the closing list still shows 300, it accounts for 375 in total. Check the 75 before closing.",
+          "limit": "A discrepancy identifies a difference to investigate. It does not identify a person at fault.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#cash-out-twice"
+        },
+        {
+          "id": "guest-request",
+          "question": "Does a shared room link put a guest on the approved list?",
+          "answer": "The link lets a guest request access. A host reviews requests. Use the approved list to check whose entries belong in the room.",
+          "example": "Five adults are on the approved list and a sixth request is pending. Check the pending request before counting six sets of entries.",
+          "limit": "Keep private links out of public chats and screenshots. Only share them with intended adult participants.",
+          "evidence": [
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#guest-request"
+        },
+        {
+          "id": "per-session",
+          "question": "How do I compare a personal session log with a shared room?",
+          "answer": "Pick the same session, currency and participant in both records. Compare that person’s total entered and total returned before comparing net results.",
+          "example": "The room shows entries of 40 and 20 units and a return of 55. The result is minus five. A personal log containing just the first entry would show plus 15.",
+          "limit": "Do not combine different units or count the same session twice. Historical records cannot predict a future result.",
+          "evidence": [
+            "personal",
+            "host"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#per-session"
+        },
+        {
+          "id": "check-lines",
+          "question": "Can a home game ledger balance while two records are wrong?",
+          "answer": "Yes. Check each approved amount against the original entry, even when totals match. A room-wide sum hides equal and opposite errors.",
+          "example": "Two final amounts of 80 and 120 add up to 200. Entering 90 and 110 still adds up to 200, but changes both individual records by ten.",
+          "limit": "Resolve differences before finalization. A suggested transfer is only an accounting instruction. Balnceo does not execute payments.",
+          "evidence": [
+            "host",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html#check-lines"
         }
       ],
-      "example_tool": "ledger"
+      "example_tool": "ledger",
+      "topic": "Poker bankroll tracker and home game records for adults",
+      "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html"
     },
     {
       "slug": "voltyshare",
@@ -262,7 +374,8 @@
           "evidence": [
             "ios",
             "map"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#directory"
         },
         {
           "id": "request",
@@ -273,7 +386,8 @@
           "evidence": [
             "map",
             "ios"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#request"
         },
         {
           "id": "power",
@@ -284,7 +398,8 @@
           "evidence": [
             "ios",
             "map"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#power"
         },
         {
           "id": "host-listing",
@@ -295,10 +410,61 @@
           "evidence": [
             "map",
             "ios"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#host-listing"
+        },
+        {
+          "id": "charging-time",
+          "question": "How long would 21 kWh take on a 7 kW EV charger?",
+          "answer": "Divide the desired input energy in kWh by sustained power in kW. Multiply the hours by 60 to compare the result with a parking window.",
+          "example": "At 7 kW, 21 kWh of input takes three hours. A 90-minute parking window at that power allows for 10.5 kWh of input under ideal conditions.",
+          "limit": "Real power varies. A charger rating alone cannot tell you when the battery will reach a particular percentage.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#charging-time"
+        },
+        {
+          "id": "compare-stops",
+          "question": "How do I compare two EV chargers on a map?",
+          "answer": "Check connector compatibility, access hours and parking rules first. For the remaining options compare how much time you will actually have at each stop.",
+          "example": "A 7 kW point for two hours and a 14 kW point for one hour each imply up to 14 kWh at constant rated power. A shorter access window changes the comparison.",
+          "limit": "Check current service with the operator. A car may accept less power than a point advertises.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#compare-stops"
+        },
+        {
+          "id": "fees",
+          "question": "Does a parking price include electric vehicle charging?",
+          "answer": "Read what the listing includes and confirm the pricing unit. Parking time, charger access and energy can be separate items. Ask the operator or host about unclear conditions.",
+          "example": "Two hours at three units per hour gives six units for parking. If the description says nothing about charging, the total cost is still unknown.",
+          "limit": "This is fictional pricing. VoltyShare describes access and parking arrangements. Check who supplies the service before relying on a total.",
+          "evidence": [
+            "map",
+            "ios"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#fees"
+        },
+        {
+          "id": "backup",
+          "question": "What should I save before driving to an area with weak reception?",
+          "answer": "Check the public point’s location, connector and hours while connected. Identify a second public option. If your plan involves a private host, check confirmation before departure.",
+          "example": "A stop closes at 18:00. Arriving at 17:40 leaves at most 20 minutes. A backup marked open later may fit better after a delay.",
+          "limit": "Previously loaded map data can go stale. Keep private addresses and entry instructions out of shared route notes.",
+          "evidence": [
+            "ios",
+            "map"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#backup"
         }
       ],
-      "example_tool": "energy"
+      "example_tool": "energy",
+      "topic": "Electric vehicle charging map and private parking",
+      "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html"
     },
     {
       "slug": "aveliva",
@@ -340,7 +506,8 @@
           "evidence": [
             "web",
             "directory"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#booking-link"
         },
         {
           "id": "fit",
@@ -350,7 +517,8 @@
           "limit": "This is a planning example. It does not query the provider’s calendar, add a buffer in Aveliva or reserve a slot.",
           "evidence": [
             "web"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#fit"
         },
         {
           "id": "return",
@@ -360,7 +528,8 @@
           "limit": "A suggested reminder is not permission to send marketing messages. Keep client notes out of public booking descriptions.",
           "evidence": [
             "web"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#return"
         },
         {
           "id": "availability",
@@ -372,10 +541,59 @@
             "web",
             "directory",
             "studio"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#availability"
+        },
+        {
+          "id": "find-barber",
+          "question": "How can I find a barber with an available appointment?",
+          "answer": "Use the directory to find a provider, then check the exact service and available times on the provider’s booking page. Start from a direct link if you already know the professional.",
+          "example": "A haircut appears at 15:00. If you also need a beard trim, select the appropriate service and check the times again before booking.",
+          "limit": "A search result alone cannot confirm a time or a city’s coverage. Check the booking result before travelling.",
+          "evidence": [
+            "directory",
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#find-barber"
+        },
+        {
+          "id": "service-length",
+          "question": "How much time should a salon allow between appointments?",
+          "answer": "Add up the service, any preparation that uses the same workspace and the cleanup period. Subtract that total from the gap in the calendar.",
+          "example": "A 30-minute service with five minutes of setup and five of cleanup occupies 40 minutes. Three visits like this take two hours, even though the services alone take 90 minutes.",
+          "limit": "These are planning assumptions. Verify the actual duration and working hours with the provider.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#service-length"
+        },
+        {
+          "id": "link-check",
+          "question": "What should a barber check before sharing an online booking link?",
+          "answer": "Open the link as a visitor. Check the displayed provider name, services and bookable hours against the intended schedule. Stop before entering any client details.",
+          "example": "If the provider starts at 10:00 on Saturdays, check that an old 09:00 opening is no longer offered. Share the public booking page once the hours are correct.",
+          "limit": "Keep calendar screenshots, customer phone numbers and private workspace links out of public profiles.",
+          "evidence": [
+            "web",
+            "directory"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#link-check"
+        },
+        {
+          "id": "next-visit",
+          "question": "How can a small salon plan repeat visits without a fixed monthly date?",
+          "answer": "Use past visits to identify an approximate interval. Review the client’s upcoming appointments before deciding whether a reminder would be useful.",
+          "example": "Visits on the 1st and 22nd are three weeks apart. If the next appointment is already scheduled, there is no need for a duplicate reminder.",
+          "limit": "A pattern in two visits is a weak estimate. Respect communication preferences. Do not publish the client list.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html#next-visit"
         }
       ],
-      "example_tool": "gap"
+      "example_tool": "gap",
+      "topic": "Online booking system for barbers and beauty salons",
+      "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html"
     },
     {
       "slug": "postcard-bay",
@@ -417,7 +635,8 @@
           "evidence": [
             "play",
             "android"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#move"
         },
         {
           "id": "offline",
@@ -428,7 +647,8 @@
           "evidence": [
             "play",
             "ios"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#offline"
         },
         {
           "id": "purchase",
@@ -440,10 +660,62 @@
             "play",
             "ios",
             "android"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#purchase"
+        },
+        {
+          "id": "rules",
+          "question": "How do you play TriPeaks solitaire without sorting by suit?",
+          "answer": "Compare the available face-up cards with the top card. Choose a rank one higher or lower, then repeat from that new rank. The aim is to clear the board before the deck runs out.",
+          "example": "A five of clubs can take a six of hearts, then a seven of diamonds. From that seven, another seven cannot be the next match.",
+          "limit": "Only exposed, playable cards count. A good rank sequence on paper may still be blocked on the board.",
+          "evidence": [
+            "play",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#rules"
+        },
+        {
+          "id": "choice",
+          "question": "Should I choose the higher or lower card when both fit?",
+          "answer": "Look one move ahead. Compare the visible follow-up cards each choice would leave. There is no universal rule that the higher card is better.",
+          "example": "On a seven with six, five, four and eight available, going down allows six, five, four. Picking eight first may end that chain if no seven or nine remains.",
+          "limit": "This example assumes the listed cards are available and no extra cards are revealed. Hidden cards can change the result.",
+          "evidence": [
+            "play"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#choice"
+        },
+        {
+          "id": "untimed",
+          "question": "Can I play a solitaire game without a countdown or ad breaks?",
+          "answer": "Postcard Bay describes untimed levels with no ads. The card supply still matters because the board needs to be cleared before the deck runs out.",
+          "example": "Pause to consider two possible moves on the same board. Spending more time thinking does not use a card.",
+          "limit": "The opening 30 levels are free. The optional full-game purchase is separate from the absence of ads.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#untimed"
+        },
+        {
+          "id": "story",
+          "question": "What connects the solitaire levels in Postcard Bay?",
+          "answer": "The boards are part of a coastal mail route. Completing levels carries the story forward through letters and collectible stamps.",
+          "example": "Try the card example on the official page, then open the first chapter to see how a delivery follows a board.",
+          "limit": "Check the current listing on your device for the available chapters and purchase details.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#story"
         }
       ],
-      "example_tool": null
+      "example_tool": null,
+      "topic": "Offline TriPeaks solitaire without ads or a timer",
+      "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html"
     },
     {
       "slug": "mydoktor",
@@ -480,7 +752,8 @@
           "evidence": [
             "web",
             "studio"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html#beta"
         },
         {
           "id": "review",
@@ -490,10 +763,57 @@
           "limit": "Keep health information out of public repositories and issue trackers. The brief does not provide a diagnosis or emergency care.",
           "evidence": [
             "web"
-          ]
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html#review"
+        },
+        {
+          "id": "timeline",
+          "question": "How do I organize a timeline before a doctor appointment?",
+          "answer": "Separate the sequence of events from the questions you want to ask. In the controlled beta, a participant can review this context in a brief before deciding what to share.",
+          "example": "An outline could have three lines headed ‘First noticed’, ‘What changed’ and ‘Question for the visit’. Mark an uncertain date as approximate.",
+          "limit": "Keep the details private. A timeline is a preparation aid. Only a clinician can interpret it in the appropriate context.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html#timeline"
+        },
+        {
+          "id": "public-page",
+          "question": "Do I need to enter health details on the public website?",
+          "answer": "No. The public site explains the beta and links to TestFlight. The product describes a separate private start inside the beta.",
+          "example": "To check access, read the beta conditions. Leave personal history, photos and documents out of public comments and access requests.",
+          "limit": "This guide has no medical intake. A public web page is unsuitable for discussing an individual case.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html#public-page"
+        },
+        {
+          "id": "handoff",
+          "question": "Does preparing a brief automatically send it to a clinician?",
+          "answer": "The official beta page describes separate steps for preparation and sharing. The participant reviews the handoff and makes an explicit choice before sending it onward.",
+          "example": "Having a draft ready and requesting a review are different states. Check the intended handoff in the beta before acting.",
+          "limit": "Do not assume that a clinician has received or reviewed a draft, or that a response will arrive within a particular time.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html#handoff"
+        },
+        {
+          "id": "ai-role",
+          "question": "Who reviews an AI-assisted visit summary?",
+          "answer": "The beta uses AI to help organize information. The participant checks the prepared context. A clinician is responsible for clinical judgment.",
+          "example": "If a date in the summary looks uncertain, flag the uncertainty when reviewing the brief. Do not treat a generated sentence as a clinician’s conclusion.",
+          "limit": "The beta is for preparation. It does not replace diagnosis, treatment decisions or emergency services.",
+          "evidence": [
+            "web"
+          ],
+          "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html#ai-role"
         }
       ],
-      "example_tool": null
+      "example_tool": null,
+      "topic": "Preparing a private brief for a doctor visit on iPhone",
+      "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html"
     }
   ]
 }

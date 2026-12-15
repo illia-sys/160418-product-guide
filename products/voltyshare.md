@@ -2,6 +2,8 @@
 
 # VoltyShare
 
+[Electric vehicle charging map and private parking](https://illia-sys.github.io/160418-product-guide/voltyshare.html)
+
 Find public charging points and request access to privately offered chargers or parking spaces.
 
 Web and mobile. Check the operator or host for local coverage, pricing and current access.
@@ -26,7 +28,7 @@ A directory entry can help identify a location and its listed connector. A previ
 
 **Check first** · Treat missing information as unknown. A cached listing is insufficient to promise current availability or pricing.
 
-[App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Open VoltyShare](https://www.voltyshare.com/)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#directory) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Open VoltyShare](https://www.voltyshare.com/)
 
 ## When is a private charging request confirmed?
 
@@ -36,7 +38,7 @@ A driver sends a request. The host’s confirmation is a separate step. VoltySha
 
 **Check first** · A sent request or an approximate pin is insufficient. Do not publish a private host’s address.
 
-[Open VoltyShare](https://www.voltyshare.com/) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#request) · [Open VoltyShare](https://www.voltyshare.com/) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244)
 
 ## How much energy could a two-hour stop provide?
 
@@ -46,7 +48,7 @@ For a planning estimate, multiply constant input power in kW by time in hours. T
 
 **Check first** · This independent arithmetic omits charging losses, interruptions and power changes. Confirm compatibility and actual conditions. It cannot predict range or guarantee the energy added to a battery.
 
-[App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Open VoltyShare](https://www.voltyshare.com/)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#power) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Open VoltyShare](https://www.voltyshare.com/)
 
 ## What details should a private host prepare?
 
@@ -56,6 +58,46 @@ Describe the parking or charging offer, connector where relevant, price, access 
 
 **Check first** · Share private access instructions only with the intended guest after the booking is confirmed. The service does not sell electricity.
 
-[Open VoltyShare](https://www.voltyshare.com/) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244)
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#host-listing) · [Open VoltyShare](https://www.voltyshare.com/) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244)
+
+## How long would 21 kWh take on a 7 kW EV charger?
+
+Divide the desired input energy in kWh by sustained power in kW. Multiply the hours by 60 to compare the result with a parking window.
+
+**Example** · At 7 kW, 21 kWh of input takes three hours. A 90-minute parking window at that power allows for 10.5 kWh of input under ideal conditions.
+
+**Check first** · Real power varies. A charger rating alone cannot tell you when the battery will reach a particular percentage.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#charging-time) · [Open VoltyShare](https://www.voltyshare.com/) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244)
+
+## How do I compare two EV chargers on a map?
+
+Check connector compatibility, access hours and parking rules first. For the remaining options compare how much time you will actually have at each stop.
+
+**Example** · A 7 kW point for two hours and a 14 kW point for one hour each imply up to 14 kWh at constant rated power. A shorter access window changes the comparison.
+
+**Check first** · Check current service with the operator. A car may accept less power than a point advertises.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#compare-stops) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Open VoltyShare](https://www.voltyshare.com/)
+
+## Does a parking price include electric vehicle charging?
+
+Read what the listing includes and confirm the pricing unit. Parking time, charger access and energy can be separate items. Ask the operator or host about unclear conditions.
+
+**Example** · Two hours at three units per hour gives six units for parking. If the description says nothing about charging, the total cost is still unknown.
+
+**Check first** · This is fictional pricing. VoltyShare describes access and parking arrangements. Check who supplies the service before relying on a total.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#fees) · [Open VoltyShare](https://www.voltyshare.com/) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244)
+
+## What should I save before driving to an area with weak reception?
+
+Check the public point’s location, connector and hours while connected. Identify a second public option. If your plan involves a private host, check confirmation before departure.
+
+**Example** · A stop closes at 18:00. Arriving at 17:40 leaves at most 20 minutes. A backup marked open later may fit better after a delay.
+
+**Check first** · Previously loaded map data can go stale. Keep private addresses and entry instructions out of shared route notes.
+
+[Link to answer](https://illia-sys.github.io/160418-product-guide/voltyshare.html#backup) · [App Store · Ukraine](https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244) · [Open VoltyShare](https://www.voltyshare.com/)
 
 First-party product guide from [160418 OÜ](https://160418.com/). Sources reviewed 2026-12-15. Examples use fictional data.
