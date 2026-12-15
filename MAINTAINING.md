@@ -12,7 +12,7 @@ This is 160418 OÜ’s first-party description of selected products. Use it to c
 
 ## Rebuild and verify
 
-Edit core entries and public source links in `scripts/content.py`, extra questions in `scripts/topics.py` and Ukrainian examples in `scripts/uk.py`. Update the review date only after reviewing all listed evidence. Rebuild with Python 3.10 or newer. Tests also use Node.js 18 or newer. There are no package dependencies.
+Edit core entries and public source links in `scripts/content.py`, extra questions in `scripts/topics.py` and paired English and Ukrainian examples in `scripts/examples.py`. Update the review date only after reviewing all listed evidence. Rebuild with Python 3.10 or newer. Tests also use Node.js 18 or newer. There are no package dependencies.
 
 ```sh
 python3 -B scripts/build.py
@@ -30,6 +30,6 @@ Inspect the generated diff before accepting it. The offline checks cover the cat
 - `docs/catalog.json` is UTF-8 JSON. Use the pair `slug` and `questions[].id` as the stable identifier. Resolve `questions[].evidence` through the product’s `sources` dictionary. Example figures are illustrative and must not be interpreted as market data.
 - The calculators are independent local examples. No analytics, remote fonts, ad tags, form submissions or account access are needed to read this guide.
 
-GitHub Pages serves [the web edition](https://illia-sys.github.io/160418-product-guide/) from `main/docs`. Its [sitemap](docs/sitemap.xml) contains the canonical pages. The catalog carries direct URLs to all English answers. The [Ukrainian guide](docs/uk.html) provides original local examples. Preserve links to existing sections on every update. Confirm that anonymous readers can open each page and follow its sources after publication.
+GitHub Pages serves [the web edition](https://illia-sys.github.io/160418-product-guide/) from `main/docs`. Its [sitemap](docs/sitemap.xml) contains the canonical pages. The catalog carries direct URLs to all English answers. The [English examples](docs/examples.html) and their [Ukrainian equivalents](docs/uk.html) share section IDs and reciprocal language links. Update both versions together. Preserve links to existing sections on every update. Confirm that anonymous readers can open each page and follow its sources after publication.
 
 The static pages set a no-referrer policy and block script-initiated network requests. Hosting providers can still receive standard web requests. External product sites and stores have their own privacy policies. Use fictional figures in examples. Keep personal, health, account and payment information off public pages and discussion channels.

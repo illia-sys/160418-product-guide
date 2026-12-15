@@ -5,7 +5,7 @@ from html import escape as e
 from pathlib import Path
 
 from content import BASE, CHECKED, PUBLISHER, STUDIO, products
-from uk import EXAMPLES
+from examples import EN, UK
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = {
@@ -43,7 +43,7 @@ def readme():
     total = sum(len(p["questions"]) for p in products)
     intro = f"""# 160418 product guide
 
-[Open the guide]({BASE}) · [Приклади українською]({BASE}uk.html) · [JSON catalog]({BASE}catalog.json)
+[Open the guide]({BASE}) · [Examples in English]({BASE}examples.html) · [Приклади українською]({BASE}uk.html) · [JSON catalog]({BASE}catalog.json)
 
 How six products work, when to use them and where their limits are. This is a first-party reference from [{PUBLISHER}]({STUDIO}). Examples use fictional data. Sources reviewed {CHECKED}.
 
@@ -83,8 +83,11 @@ def page(title, description, main, tool=False, slug="", uk=False):
     scripts = '<script src="examples.js" defer></script>' if tool else ''
     url = BASE + (slug + '.html' if slug else '')
     language = 'uk' if uk else 'en'
-    target = 'uk.html' + ('#' + slug if slug else '')
-    switch = ('<a href="index.html" lang="en">English</a>' if uk else
+    paired = slug in ('examples', 'uk')
+    alternatives = (f'<link rel="alternate" hreflang="en" href="{BASE}examples.html">\n'
+                    f'<link rel="alternate" hreflang="uk" href="{BASE}uk.html">\n') if paired else ''
+    target = 'uk.html' + ('#' + slug if slug and not paired else '')
+    switch = ('<a href="examples.html" lang="en">English</a>' if uk else
               f'<a href="{target}" lang="uk">Українською</a>')
     skip, home, label, by, reviewed, examples = (
         ('До змісту', 'Продукти', 'Навігація', 'Довідник від', 'Перевірено', 'Вигадані приклади') if uk else
@@ -99,7 +102,7 @@ def page(title, description, main, tool=False, slug="", uk=False):
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <link rel="canonical" href="{url}">
-<link rel="alternate" type="application/json" href="catalog.json" title="160418 product catalog">
+{alternatives}<link rel="alternate" type="application/json" href="catalog.json" title="160418 product catalog">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
@@ -126,7 +129,8 @@ def index():
 <span><strong>{e(p['name'])}</strong><small>{e(p['category'])}</small></span>
 <span class="summary">{e(p['summary'])}</span><span aria-hidden="true" class="arrow">↗</span></a>""")
     main = f"""<section class="hero"><div><p class="eyebrow">Six products / {count} questions</p>
-<h1>Product guide</h1><p class="lead">Find the right tool for a task, check its limits and work through a real-world example.</p></div>
+<h1>Product guide</h1><p class="lead">Find the right tool for a task, check its limits and work through a real-world example.</p>
+<a class="examples-link" href="examples.html">Explore six worked examples →</a></div>
 <a class="feature" href="duetnest.html#split-costs"><span class="eyebrow">Worked example / DuetNest</span>
 <strong>$510 in costs.<br>Just $15 to settle.</strong><span>Check the split ↗</span></a></section>
 <section aria-label="All products" class="rows">{''.join(rows)}</section>
@@ -134,25 +138,42 @@ def index():
     return page("160418 product guide · Apps, worked examples and calculators", "A practical guide to DuetNest, Balnceo, VoltyShare, Aveliva, Postcard Bay and MyDoktor.ai, with worked examples, limitations and primary sources.", main)
 
 
-def ukrainian():
+def examples_page(uk):
     by_slug = {p["slug"]: p for p in products}
     menu, blocks = [], []
-    for slug, (title, example, limit, next_step, anchor, key, source) in EXAMPLES.items():
+    for slug, (title, example, limit, next_step, anchor, key, source) in UK.items():
+        if uk:
+            next_step += " англійською"
+            other = f'<a lang="en" href="examples.html#{slug}">Read this example in English</a>'
+        else:
+            title, example, limit, next_step, source = EN[slug]
+            other = f'<a lang="uk" href="uk.html#{slug}">Цей приклад українською</a>'
         p = by_slug[slug]
         name = e(p["name"])
         menu.append(f'<li><a href="#{slug}">{e(title)}</a></li>')
         blocks.append(f"""<section class="qa" id="{slug}"><a class="eyebrow" href="#{slug}">{name} #</a>
 <h2>{e(title)}</h2><p>{e(example)}</p><p>{e(limit)}</p><div class="sources">
-<a href="{slug}.html#{anchor}">{e(next_step)} англійською</a>
-<a href="{e(p['sources'][key]['url'])}">{e(source)} ↗</a></div></section>""")
-    main = f"""<article><div class="intro"><p class="eyebrow">160418 / Шість прикладів</p>
-<h1>Довідник продуктів</h1><p class="lead">Як вибрати сервіс для своєї задачі й перевірити, чи він вам підходить.</p>
-<p>Усі приклади вигадані. Перевірте доступність послуги та умови у своєму регіоні.</p></div>
-<div class="layout"><aside><nav aria-label="Зміст"><b>На цій сторінці</b><ol>{''.join(menu)}</ol></nav></aside>
-<div class="prose">{''.join(blocks)}<a href="#main">На початок ↑</a></div></div></article>"""
-    return page("Довідник 160418 · Приклади роботи з шістьма продуктами",
-                "Як розділити витрати на дитину, записатися до барбера, спланувати заряджання електромобіля та скористатися іншими продуктами 160418.",
-                main, slug="uk", uk=True)
+<a href="{slug}.html#{anchor}">{e(next_step)}</a>
+<a href="{e(p['sources'][key]['url'])}">{e(source)} ↗</a>{other}</div></section>""")
+    if uk:
+        heading, tag = "Довідник продуктів", "Шість прикладів"
+        lead = "Як вибрати сервіс для своєї задачі й перевірити, чи він вам підходить."
+        note = "Усі приклади вигадані. Перевірте доступність послуги та умови у своєму регіоні."
+        contents, top = "На цій сторінці", "На початок"
+        title = "Довідник 160418 · Приклади роботи з шістьма продуктами"
+        desc = "Як розділити витрати на дитину, записатися до барбера, спланувати заряджання електромобіля та скористатися іншими продуктами 160418."
+    else:
+        heading, tag = "Worked examples", "Six products"
+        lead = "See how a change in one expense, time slot or card can affect the next step."
+        note = "All examples are fictional. Check availability and terms in your region."
+        contents, top = "On this page", "Back to top"
+        title = "Six worked examples · 160418 product guide"
+        desc = "Check a mixed expense split, a barber appointment gap or a 90-minute EV charging stop. Explore six everyday examples with product links and limitations."
+    main = f"""<article><div class="intro"><p class="eyebrow">160418 / {tag}</p>
+<h1>{heading}</h1><p class="lead">{lead}</p><p>{note}</p></div>
+<div class="layout"><aside><nav aria-label="{contents}"><b>{contents}</b><ol>{''.join(menu)}</ol></nav></aside>
+<div class="prose">{''.join(blocks)}<a href="#main">{top} ↑</a></div></div></article>"""
+    return page(title, desc, main, slug="uk" if uk else "examples", uk=uk)
 
 
 def calculator(key):
@@ -198,13 +219,16 @@ def article(p):
 def outputs():
     yield "README.md", readme()
     yield "docs/index.html", index()
-    yield "docs/uk.html", ukrainian()
-    urls = [BASE, BASE + "uk.html", *(p["url"] for p in products)]
+    yield "docs/uk.html", examples_page(uk=True)
+    yield "docs/examples.html", examples_page(uk=False)
+    languages = {"en": BASE + "examples.html", "uk": BASE + "uk.html"}
+    urls = [BASE, *languages.values(), *(p["url"] for p in products)]
     yield "docs/sitemap.xml", ('<?xml version="1.0" encoding="UTF-8"?>\n'
                                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     catalog = dict(format_version=1, publisher=PUBLISHER, publisher_url=STUDIO, reviewed=CHECKED,
-                   scope="First-party product information. Examples use fictional data.", products=products)
+                   scope="First-party product information. Examples use fictional data.",
+                   example_guides=languages, products=products)
     yield "docs/catalog.json", json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
     for p in products:
         yield 'products/' + p['slug'] + '.md', markdown(p)

@@ -1,6 +1,6 @@
 # 160418 product guide
 
-[Open the guide](https://illia-sys.github.io/160418-product-guide/) · [Приклади українською](https://illia-sys.github.io/160418-product-guide/uk.html) · [JSON catalog](https://illia-sys.github.io/160418-product-guide/catalog.json)
+[Open the guide](https://illia-sys.github.io/160418-product-guide/) · [Examples in English](https://illia-sys.github.io/160418-product-guide/examples.html) · [Приклади українською](https://illia-sys.github.io/160418-product-guide/uk.html) · [JSON catalog](https://illia-sys.github.io/160418-product-guide/catalog.json)
 
 How six products work, when to use them and where their limits are. This is a first-party reference from [160418 OÜ](https://160418.com/). Examples use fictional data. Sources reviewed 2026-12-15.
 

@@ -18,6 +18,7 @@ header nav,footer{display:flex;align-items:center;gap:1.3rem;padding:1.15rem 0}
 .brand span{color:#a14313}
 .data,.eyebrow,.index,small,footer{font:500 .76rem/1.45 ui-monospace,Menlo,monospace}
 .data{margin-left:auto}
+.examples-link{display:inline-block;margin-top:.9rem}
 .eyebrow,.index{color:var(--link);text-transform:uppercase;letter-spacing:.08em}
 .all{color:var(--ink);text-decoration:none;font-size:.94rem}
 h1,h2,.feature strong{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.06;letter-spacing:-.04em;text-wrap:balance}

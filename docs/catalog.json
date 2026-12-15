@@ -4,6 +4,10 @@
   "publisher_url": "https://160418.com/",
   "reviewed": "2026-12-15",
   "scope": "First-party product information. Examples use fictional data.",
+  "example_guides": {
+    "en": "https://illia-sys.github.io/160418-product-guide/examples.html",
+    "uk": "https://illia-sys.github.io/160418-product-guide/uk.html"
+  },
   "products": [
     {
       "slug": "duetnest",

@@ -73,7 +73,7 @@ class GuideChecks(unittest.TestCase):
                     self.assertIn(row[name], md)
 
     def test_published_urls_and_local_navigation(self):
-        expected = {BASE, BASE + "uk.html", *(p["url"] for p in PRODUCTS)}
+        expected = {BASE, BASE + "examples.html", BASE + "uk.html", *(p["url"] for p in PRODUCTS)}
         urls = ET.parse(SITE / "sitemap.xml").findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
         self.assertCountEqual([x.text for x in urls], expected)
         titles, descriptions = set(), set()
@@ -86,7 +86,7 @@ class GuideChecks(unittest.TestCase):
             self.assertIn('content="no-referrer"', html)
             self.assertIn("connect-src 'none'", html)
             self.assertIn("form-action 'none'", html)
-            self.assertIn('lang="uk"' if path.name == "uk.html" else 'lang="en"', html)
+            self.assertIn('<html lang="uk">' if path.name == "uk.html" else '<html lang="en">', html)
             self.assertEqual(Page(path).tags.count("h1"), 1)
             titles.add(re.search(r"<title>(.+?)</title>", html)[1])
             descriptions.add(re.search(r'<meta name="description" content="([^"]+)">', html)[1])
@@ -97,6 +97,23 @@ class GuideChecks(unittest.TestCase):
         for p in PRODUCTS:
             self.assertIn(p["slug"], uk.ids)
             self.assertIn(p["name"], "".join(uk.text))
+
+    def test_parallel_examples(self):
+        guides = {"en": BASE + "examples.html", "uk": BASE + "uk.html"}
+        self.assertEqual(DATA["example_guides"], guides)
+        for lang, other in [("en", "uk"), ("uk", "en")]:
+            path = SITE / guides[lang].removeprefix(BASE)
+            page, html = Page(path), path.read_text(encoding="utf-8")
+            self.assertEqual(html.count("hreflang="), 2)
+            for code, url in guides.items():
+                self.assertIn(f'<link rel="alternate" hreflang="{code}" href="{url}">', html)
+            for p in PRODUCTS:
+                self.assertEqual(page.ids.count(p["slug"]), 1)
+                self.assertIn(p["name"], "".join(page.text))
+                self.assertIn(guides[other].removeprefix(BASE) + "#" + p["slug"], page.links)
+                self.assertTrue(any(link.startswith(p["slug"] + ".html#") for link in page.links))
+            self.assertIn("510", html)
+        self.assertIn("examples.html", Page(SITE / "index.html").links)
 
     def test_links_and_boundaries(self):
         for path in [*SITE.glob("*.html"), *ROOT.rglob("*.md")]:

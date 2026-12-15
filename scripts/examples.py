@@ -1,6 +1,6 @@
-"""Original Ukrainian examples. Links resolve to the cited English guide sections."""
+"""Parallel worked examples. Ukrainian rows also hold the shared section and source keys."""
 
-EXAMPLES = {
+UK = {
     "duetnest": ("Як розділити витрати на дитину між двома домівками",
         "Домовилися про частки 60/40. Перший із батьків витратив 900 грн на гурток, другий заплатив 1 600 грн за спорядження. Загалом вийшло 2 500 грн. Частка першого становить 1 500 грн, тож він має повернути другому 600 грн.",
         "У DuetNest перевірте частку для кожної покупки та звірте історію відшкодувань. Якщо за гурток домовилися платити порівну, а за спорядження 60/40, частка першого вже 1 410 грн. Тоді повернути треба 510 грн. Сам переказ відбувається окремо.",
@@ -25,4 +25,31 @@ EXAMPLES = {
         "Для власної нотатки підійдуть три заголовки. «Коли помітив», «Що змінилося», «Що хочу уточнити». Якщо точну дату не пам’ятаєте, позначте її як приблизну.",
         "MyDoktor.ai описує закриту бету для чоловіків на iPhone через TestFlight. Перед передачею лікарю користувач переглядає опис і сам вирішує, чи надіслати його. Не залишайте медичних даних у публічних коментарях. Такий опис не замінює консультації чи екстреної допомоги.",
         "Підготовка опису", "timeline", "web", "Умови бета-тестування")
+}
+
+EN = {
+    "duetnest": ("Splitting child expenses between two homes",
+        "Two parents agree to split costs 60/40. The first pays 900 Ukrainian hryvnias for a class. The second spends 1,600 on equipment. Of the 2,500 total, the first parent’s share is 1,500. After subtracting the 900 already paid, the first parent owes the second 600.",
+        "Check each expense in DuetNest before settling up. If the class is split equally and only the equipment is split 60/40, the first parent’s share drops to 450 plus 960, or 1,410. The reimbursement falls to 510. Check repayment history and make any transfer separately.",
+        "Try the 60/40 calculator", "Expense tracking"),
+    "aveliva": ("Booking a barber appointment through a link",
+        "A client wants a haircut and a beard trim. On the barber’s Aveliva page, choose the service before picking a time. A slot for a haircut alone may be too short for both.",
+        "The barber has 50 minutes between 16:10 and 17:00. A 45-minute service with ten minutes of preparation runs five minutes over. Share the public booking link and keep calendar screenshots containing client phone numbers private.",
+        "Check an appointment gap", "Find a provider · Ukrainian"),
+    "voltyshare": ("Reading an EV charging map and estimating charging time",
+        "VoltyShare shows a 7 kW charging point. Parking is allowed from 12:30 to 14:00. At constant power the 90-minute stop would supply 10.5 kWh of input energy. The battery may receive less.",
+        "Check the connector, opening hours and parking terms. For a private point, wait for the host to confirm. A map pin cannot guarantee a space. Keep private addresses and access codes to yourself.",
+        "Estimate input energy", "Open the map"),
+    "balnceo": ("Reconciling private poker session records",
+        "A Balnceo host reviews approved entries totaling 500 units. Earlier departures account for 120, leaving 380 to reconcile. If the closing count is 375, investigate the five-unit difference.",
+        "Use the same units throughout and count each entry once. Balnceo is a record-keeping tool for adults. It does not accept wagers or transfer money.",
+        "Check the closing totals", "Group records"),
+    "postcard-bay": ("Playing TriPeaks solitaire offline without ads",
+        "The top card is a seven. Play a face-up six or eight of any suit. After a six, look for a five or a seven. Postcard Bay has no timer, so you can consider both paths.",
+        "Before travelling, open the chapter on the device you plan to take. Downloaded levels work offline. The first 30 levels are free. Buying or restoring full access requires an internet connection.",
+        "Learn the rules", "Try a move"),
+    "mydoktor": ("Preparing a short summary for a doctor visit",
+        "Use three headings for a private note. ‘When I first noticed it’, ‘What changed’ and ‘What I want to ask’. If you are unsure of a date, mark it as approximate.",
+        "MyDoktor.ai describes a controlled beta for men on iPhone through TestFlight. You review the brief and decide whether to share it with a clinician. Keep medical details out of public comments. A brief cannot replace a consultation or emergency care.",
+        "Prepare a timeline", "Beta conditions")
 }
