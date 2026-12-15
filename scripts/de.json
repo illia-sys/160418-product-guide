@@ -358,19 +358,19 @@
     }
   },
   "mydoktor": {
-    "category": "Geschlossene Beta",
-    "topic": "Eine kurze Notiz für den Arzttermin auf dem iPhone vorbereiten",
-    "summary": "Männer können im Rahmen einer begrenzten Testphase ihre Anliegen für das Arztgespräch ordnen.",
-    "access": "Geschlossene iPhone-Beta über TestFlight. Teilnahme und Geräteanforderungen stehen auf der Website.",
+    "category": "Demo und iOS-Beta",
+    "topic": "Zwei Musterbefunde vor dem Arzttermin vergleichen",
+    "summary": "Vergleichen Sie zwei fiktive Laborberichte und stellen Sie eine kurze Liste mit Fragen für den Arzttermin zusammen.",
+    "access": "Die Demo auf der Website funktioniert ohne Konto. Für die iOS-Beta brauchen Sie eine Einladung über TestFlight.",
     "good_fit": "Für Teilnehmer, die Informationen vor dem Arzttermin zusammenstellen möchten.",
     "alternative": "Wenden Sie sich für Diagnose, Behandlung oder dringende Hilfe an eine geeignete medizinische Stelle.",
     "steps": [
-      "Prüfen Sie die Teilnahmebedingungen.",
-      "Ordnen Sie die Informationen im privaten Bereich.",
-      "Lesen Sie die Notiz durch und entscheiden Sie über die Weitergabe."
+      "Öffnen Sie die fiktiven Musterbefunde.",
+      "Wählen Sie einen Laborwert und prüfen Sie Einheiten und Datum in beiden Berichten.",
+      "Lesen Sie die Zusammenfassung und wählen Sie eine Frage für das Gespräch."
     ],
     "sources": {
-      "web": "Zugang und Grenzen",
+      "web": "Demo und Zugang zur Beta",
       "studio": "Produkte des Studios"
     },
     "questions": {
@@ -394,14 +394,14 @@
       ],
       "public-page": [
         "Muss ich auf der öffentlichen Website Gesundheitsdaten eingeben?",
-        "Nein. Sie erklärt den Test und führt zu TestFlight. Persönliche Angaben gehören in den privaten Bereich der Beta.",
+        "Nein. Sie können die Messwerte der fiktiven Berichte und die Beispielnotiz ohne Konto und ohne Upload ansehen.",
         "Prüfen Sie den Zugang ohne Fotos oder Dokumente hochzuladen.",
         "Schildern Sie persönliche Fälle nicht in öffentlichen Kommentaren."
       ],
       "handoff": [
-        "Geht ein Entwurf automatisch an den Arzt?",
-        "Sie sehen die Übersicht vorab und entscheiden ausdrücklich über das Senden.",
-        "Eine fertige Notiz und eine versendete Anfrage sind zwei verschiedene Schritte.",
+        "Sieht eine Arztpraxis meine Notiz, wenn ich die Demo abschließe?",
+        "Nein. Das Beispiel zeigt den Aufbau der Notiz. Es stellt keine Anfrage an eine Praxis.",
+        "Fragen Sie Ihre Praxis, wie Sie einen eigenen Befund vertraulich übermitteln können.",
         "Ein Entwurf bestätigt weder Empfang noch Antwortzeit."
       ],
       "ai-role": [

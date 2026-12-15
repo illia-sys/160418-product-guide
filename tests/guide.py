@@ -25,6 +25,12 @@ def canonical(code,slug):
 
 
 PRODUCTS = DATA["products"]
+TOOLS = {
+    "duetnest": "child-expense-calculator", "balnceo": "session-ledger-check",
+    "voltyshare": "ev-charging-time-calculator", "aveliva": "appointment-planner",
+    "postcard-bay": "tripeaks-practice", "mydoktor": "doctor-visit-checklist",
+    "calendar": "co-parenting-calendar",
+}
 BASE = "https://illia-sys.github.io/160418-product-guide/"
 ORIGINAL = {
     "duetnest": "split-costs different-shares partial-repayment one-subscription private-entries report handover",
@@ -91,6 +97,11 @@ class GuideChecks(unittest.TestCase):
                     for slug in ("index", "examples", *(p["slug"] for p in PRODUCTS))}
         expected = set(variants)
         self.assertEqual(len(expected),40)
+        extra = {canonical(c,slug): (c,slug) for c in CODES for slug in TOOLS.values()}
+        self.assertEqual(len(extra),35)
+        self.assertTrue(expected.isdisjoint(extra))
+        variants.update(extra)
+        expected.update(extra)
         urls = ET.parse(SITE / "sitemap.xml").findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
         self.assertCountEqual([x.text for x in urls], expected)
         titles, descriptions = set(), set()
@@ -199,9 +210,59 @@ class GuideChecks(unittest.TestCase):
         for p in PRODUCTS:
             self.assertIn(p["slug"] + ".html", Page(SITE / "index.html").links)
 
+    def test_worksheet_parity_and_paths(self):
+        for lang in CODES:
+            data = json.loads((SITE / DATA["catalogs"][lang].removeprefix(BASE)).read_text(encoding="utf-8"))
+            for p, orig in zip(data["products"], PRODUCTS, strict=True):
+                key, w = p["slug"], p["worksheets"][0]
+                expected = 2 if key == "duetnest" else 1
+                self.assertEqual(len(p["worksheets"]),expected)
+                name = page_name(lang,TOOLS[key])
+                html = (SITE / name).read_text(encoding="utf-8")
+                page = Page(SITE / name)
+                self.assertEqual(w["url"],BASE + name)
+                self.assertEqual(len(page.ids),len(set(page.ids)))
+                self.assertIn('data-practice="' + key + '" hidden',html)
+                self.assertIn("noscript",page.tags)
+                self.assertIn("practice.js",page.links)
+                self.assertIn(p["sources"][w["source"]]["url"],page.links)
+                self.assertIn(w["related"].removeprefix(BASE),page.links)
+                for slug in ("index", "examples", key):
+                    self.assertIn(name,Page(SITE / page_name(lang,slug)).links)
+                md = (ROOT / "products" / page_name(lang,key).replace(".html",".md")).read_text(encoding="utf-8")
+                self.assertIn(w["url"],md)
+                for field in ["title","description","instructions","example","limit","action"]:
+                    self.assertIn(w[field],"".join(page.text))
+                    self.assertIn(w[field],md)
+                    if lang != "en":
+                        self.assertNotEqual(w[field],orig["worksheets"][0][field])
+                if key == "mydoktor":
+                    self.assertEqual(html.count('type="checkbox"'),5)
+                    self.assertEqual(page.tags.count("input"),5)
+                    self.assertNotIn('for men',p["summary"])
+                if key == "postcard-bay":
+                    self.assertEqual(html.count("data-rank"),4)
+                if key == "duetnest":
+                    calendar = p["worksheets"][1]
+                    url = page_name(lang,TOOLS["calendar"])
+                    self.assertEqual(calendar["url"],BASE + url)
+                    self.assertIn(calendar["url"],md)
+                    cal = Page(SITE / url)
+                    self.assertIn(calendar["example"],"".join(cal.text))
+                    self.assertIn(p["sources"][calendar["source"]]["url"],cal.links)
+                    self.assertIn("practice.js",cal.links)
+                    for slug in ("index","examples",key,TOOLS[key]):
+                        self.assertIn(url,Page(SITE / page_name(lang,slug)).links)
+                    self.assertIn(name,cal.links)
+                    calendar_html = (SITE / url).read_text(encoding="utf-8")
+                    self.assertEqual(calendar_html.count("data-night "),14)
+                    self.assertEqual(calendar_html.count("data-pattern="),3)
+
     def test_no_sending_or_tracking_in_examples(self):
         script = (SITE / "examples.js").read_text(encoding="utf-8")
         self.assertNotRegex(script, r"fetch\(|sendBeacon|XMLHttpRequest|WebSocket|localStorage|document\.cookie|innerHTML")
+        practice = (SITE / "practice.js").read_text(encoding="utf-8")
+        self.assertNotRegex(practice, r"fetch\(|sendBeacon|XMLHttpRequest|WebSocket|[sS]torage|document\.cookie|innerHTML|indexedDB|location\.|\.src\s*=")
         for path in SITE.glob("*.html"):
             self.assertFalse({"iframe","form","img"} & set(Page(path).tags))
 

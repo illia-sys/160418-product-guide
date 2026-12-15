@@ -18,10 +18,12 @@ Edit core entries and public source links in `scripts/content.py`, extra questio
 python3 -B scripts/build.py
 python3 -B scripts/build.py --check
 python3 -B tests/guide.py
-node --test tests/calculations.mjs
+node --test tests/*.mjs
 ```
 
 Inspect the generated diff before accepting it. The offline checks cover the catalog, internal links and example calculations. They cannot establish live inventory, purchase entitlements, indexing or visibility in search results.
+
+Edit the standalone tools in `scripts/practice.py` and `docs/practice.js`. Keep the worked cases readable without scripts. Match the defaults, units and rounding to the static explanation. Check the controls, print view and reset on mobile and desktop. Do not add personal fields or transmit values. Each product's `worksheets` list in the JSON catalog links to the exercises, their source keys and related answers. These are independent educational exercises. They never access product accounts.
 
 ## Reading formats
 

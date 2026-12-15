@@ -8,6 +8,18 @@ Play short TriPeaks solitaire levels, deliver letters and collect stamps in a se
 
 iPhone and Android. The opening 30 levels are free. A single optional purchase unlocks the full game.
 
+## [TriPeaks Solitaire practice moves](https://illia-sys.github.io/160418-product-guide/tripeaks-practice.html)
+
+Which move leaves a longer chain? Test three short sequences of visible ranks and undo a choice to compare paths.
+
+Start at the number shown. Pick an unused number exactly one higher or lower. Try to make the longest chain. No hidden cards, suits or draws in this exercise.
+
+From 7, both 6 and 8 are legal. After 8 there is no unused 7 or 9. After 6 you can take 5 and then 4. Three moves beat one.
+
+Try the next set. Sometimes going up is better. In an actual level, a move can expose a new card, so the best path can change.
+
+[Discover Postcard Bay](https://160418.com/postcard-bay)
+
 **When it fits** · Someone wants a single-player, untimed card game with a story, offline play and no ads.
 
 Choose a different game for competitive multiplayer or if every level must be free. Check the current store listing on your own platform.

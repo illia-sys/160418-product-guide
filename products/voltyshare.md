@@ -8,6 +8,18 @@ Find public charging points and request access to privately offered chargers or 
 
 Web and mobile. Check the operator or host for local coverage, pricing and current access.
 
+## [EV charging time calculator](https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html)
+
+Estimate how long a charging stop takes from battery capacity, charge levels and power. Compare it with your parking time.
+
+Use usable capacity and the vehicle limit for this connection. Enter the assumed share of input energy that reaches the battery. The example uses 90%.
+
+Going from 20% to 80% of 60 kWh needs 36 kWh in the battery. At 90% efficiency the input is 40 kWh. The slower limit is 7 kW. Round 40 ÷ 7 × 60 up to 343 minutes, 43 more than the parking window.
+
+Try lowering the vehicle limit to 3.5 kW. The same stop now takes 686 minutes. Real power can fall during a session. Check access and time restrictions with the operator or host.
+
+[Explore the VoltyShare map](https://www.voltyshare.com/)
+
 **When it fits** · Drivers need connector and access details, or a host wants to coordinate a particular time and place.
 
 A live network operator is the better source for real-time connector availability. A map result alone cannot guarantee access.

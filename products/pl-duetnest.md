@@ -8,6 +8,30 @@ Ustalajcie plan dziecka, wydatki i decyzje między dwoma domami. Każdy dorosły
 
 Przeglądarka, iPhone i Android. Podstawy są bezpłatne. Premium dodaje eksport, analizę wydatków i wykrywanie kolizji w kalendarzu.
 
+## [Kalkulator podziału wydatków na dziecko](https://illia-sys.github.io/160418-product-guide/pl-child-expense-calculator.html)
+
+Podziel dwa wydatki między rodziców w różnych proporcjach i uwzględnij wcześniejsze zwroty.
+
+Każdy rodzic opłacił jeden rachunek w tej samej walucie. W obu polach wpisz udział A, nawet jeśli rachunek opłaciła osoba B. Zwroty wpisz osobno. Użyj do dwóch miejsc po przecinku.
+
+A wydał 90 na zajęcia, a B 160 na sprzęt. Na A przypada 45 i 96. Z należnych 141 osoba A opłaciła 90 bezpośrednio i oddała B jeszcze 15. Pozostaje zwrócić 36.
+
+Przy udziale 60% w obu rachunkach zostałoby 45. Udział A zaokrąglamy dla każdej pozycji do setnych, połówki w górę. Reszta przypada na B. Kalkulator stosuje podane ustalenia i nie wyznacza alimentów.
+
+[Zobacz przykładowe wydatki w DuetNest](https://duetnest.com/demo/expenses)
+
+## [Kalendarz opieki naprzemiennej na dwa tygodnie](https://illia-sys.github.io/160418-product-guide/pl-co-parenting-calendar.html)
+
+Porównaj tydzień na tydzień, 2-2-3 i 2-2-5-5 w ciągu 14 nocy. Zmień jedną noc i sprawdź liczbę zmian domu.
+
+Pole wskazuje, gdzie dziecko nocuje. Zaczynamy w poniedziałek. Wybierz układ i naciśnij pole, aby zmienić dom. Ponowne wybranie układu usuwa zmiany.
+
+W każdym układzie dziecko spędza po siedem nocy w obu domach. Między 14 nocami jest 13 granic. Przy pełnych tygodniach dom zmienia się raz, w układzie 2-2-3 pięć razy, a w 2-2-5-5 cztery. W ostatnim układzie poniedziałki i wtorki są w A, środy i czwartki w B, a weekendy na zmianę.
+
+W układzie tygodniowym zmień pierwszą środę na B. Wynik to sześć i osiem nocy oraz trzy zmiany zamiast jednej. Kolejnego poniedziałku nie wliczamy. Godziny odbioru ustalcie osobno. Przykład służy do planowania i nie rozstrzyga kwestii opieki.
+
+[Zobacz DuetNest na iPhone’a w amerykańskim App Store](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
+
 **Dla kogo** · Dla rodziców, którzy chcą uzgadniać podział kosztów i śledzić zwroty.
 
 Przy pojedynczym rachunku wystarczy kalkulator. Przelewy wykonujcie osobno. Sprawdźcie wymagany format zestawienia.

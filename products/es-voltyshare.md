@@ -8,6 +8,18 @@ Busca estaciones públicas o solicita acceso a un cargador o aparcamiento privad
 
 Web y móvil. Confirma la cobertura, los precios y el acceso con el operador o propietario.
 
+## [Calculadora del tiempo de carga de un coche eléctrico](https://illia-sys.github.io/160418-product-guide/es-ev-charging-time-calculator.html)
+
+Estima cuánto tardarás en cargar según la capacidad, el nivel de batería y la potencia. Compáralo con el tiempo de aparcamiento.
+
+Usa la capacidad útil y el límite del vehículo para esa conexión. La eficiencia es el porcentaje de energía que llega a la batería. El ejemplo usa un 90 %.
+
+Pasar del 20 % al 80 % de 60 kWh requiere 36 kWh en la batería. Con un 90 % de eficiencia se necesitan 40 kWh del cargador. El límite menor es 7 kW. Redondea 40 ÷ 7 × 60 hacia arriba a 343 minutos. Faltan 43 minutos de aparcamiento.
+
+Cambia el límite del coche a 3,5 kW. Ahora hacen falta 686 minutos. La potencia puede bajar durante la sesión. Confirma el acceso y el horario con el operador o anfitrión.
+
+[Abrir el mapa de VoltyShare](https://www.voltyshare.com/)
+
 **Para quién es útil** · Para conductores que necesitan comprobar conectores y horarios, y para quienes ofrecen plazas.
 
 Consulta el estado actual con el operador. Un punto del mapa no garantiza disponibilidad.

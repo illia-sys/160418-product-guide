@@ -7,6 +7,7 @@ from pathlib import Path
 from content import BASE, CHECKED, PUBLISHER, STUDIO, products
 from examples import EN, UK, CASES
 from languages import NAMES, TEXT, TOOL_COPY, file_for, public, catalog, localized
+from practice import COPY, SPECS, worksheet
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = {
@@ -29,6 +30,9 @@ def links(p, refs):
 
 def markdown(p, t):
     parts = [f'[{t["all"]}](../README.md)', "# " + p["name"], f'[{p["topic"]}]({p["url"]})', p["summary"], p["access"],
+             *[line for w in p["worksheets"] for line in (
+                 f'## [{w["title"]}]({w["url"]})', w["description"], w["instructions"],
+                 w["example"], w["limit"], f'[{w["action"]}]({p["sources"][w["source"]]["url"]})')],
              f'**{t["fit"]}** · {p["good_fit"]}', p["alternative"], links(p, p["sources"]), "## " + t["how"],
              "\n".join(f"{i}. {s}" for i, s in enumerate(p["steps"], 1))]
     for q in p["questions"]:
@@ -54,7 +58,11 @@ How six products work, when to use them and where their limits are. This is a fi
 | Product | Start here | Access |
 | --- | --- | --- |"""
     rows = [f'| [{p["name"]}](products/{p["slug"]}.md) | {p["summary"]} | {p["access"]} |' for p in products]
-    more = """
+    more = "\n## Interactive tools\n\n"
+    for p in products:
+        for w in exercises("en",p):
+            more += f'- [{w["title"]}]({w["url"]}) · {p["name"]}\n'
+    more += """
 ## Work through an example
 
 - [Reconcile expenses across two homes](products/duetnest.md). A $510 month can leave just $15 to reimburse.
@@ -62,7 +70,7 @@ How six products work, when to use them and where their limits are. This is a fi
 - [Plan a charging stop](products/voltyshare.md). Distinguish power from energy and a request from a confirmation.
 - [Check an appointment gap](products/aveliva.md). Account for preparation and cleanup between visits.
 - [Understand TriPeaks](products/postcard-bay.md). Follow the top card through a sequence of moves.
-- [Check beta eligibility](products/mydoktor.md). Understand the boundary between preparing a brief and clinical review.
+- [Prepare for a doctor visit](products/mydoktor.md). Compare fictional reports and check what the public demo covers.
 
 ## Questions by product
 """
@@ -72,7 +80,7 @@ How six products work, when to use them and where their limits are. This is a fi
     more += f"""
 ## Localized guides
 
-Each edition has six product articles, the same 48 questions, six worked examples and five local calculators. The languages below refer to this guide. Check the linked product for actual app languages and availability.
+Each edition has six product articles, 48 questions, six worked examples, five inline calculators and seven standalone interactive tools. The languages below refer to this guide. Check the linked product for actual app languages and availability.
 
 """ + "\n".join(f'- [{label}]({public(lang, "index")}) · [Examples]({public(lang, "examples")}) · [JSON]({BASE}{catalog(lang)})' for lang,label in NAMES.items()) + f"""
 
@@ -80,7 +88,7 @@ Each edition has six product articles, the same 48 questions, six worked example
 
 [Download the catalog](docs/catalog.json) for {total} questions with answers, examples, limitations and evidence. Each question has a stable ID within its product. The evidence keys resolve to that product’s sources. The date is the editorial review date. Actual availability and prices can vary.
 
-To read the static website locally, open [docs/index.html](docs/index.html) from a downloaded copy. Five small calculators run entirely in the browser without transmitting inputs. These are original teaching examples. They make no changes to a real account and do not expose the internal implementation of the apps.
+To read the static website locally, open [docs/index.html](docs/index.html) from a downloaded copy. The tools run entirely in the browser without transmitting inputs. These are original teaching examples. They make no changes to a real account and do not expose the internal implementation of the apps.
 
 [How to maintain and verify the guide](MAINTAINING.md) · [Citation metadata](CITATION.cff)
 """
@@ -95,6 +103,8 @@ def page(lang, slug, title, description, main, tool=False):
     langs = " ".join(f'<a lang="{code}" hreflang="{code}" href="{file_for(code,slug)}">{name}</a>'
                      if code != lang else f'<strong aria-current="page">{name}</strong>' for code,name in NAMES.items())
     script = '<script src="examples.js" defer></script>' if tool else ''
+    if tool == "worksheet":
+        script = '<script src="practice.js" defer></script>'
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -125,10 +135,24 @@ def page(lang, slug, title, description, main, tool=False):
 """
 
 
+def exercises(lang,p):
+    keys = [p["slug"]]
+    if p["slug"] == "duetnest":
+        keys.append("calendar")
+    return [worksheet(lang,p,key) for key in keys]
+
+
+def worksheet_links(lang,p,style=""):
+    return " ".join(f'<a class="{style}" href="{file_for(lang,w["slug"])}">{e(w["title"])} →</a>'
+                    for w in p["worksheets"])
+
+
 def index(lang, items):
     t = TEXT[lang]
     rows = []
+    actions = []
     for i, p in enumerate(items, 1):
+        actions.append(f'<div><small>{e(p["name"])}</small>{worksheet_links(lang,p)}</div>')
         rows.append(f"""<a class="row" href="{file_for(lang,p['slug'])}"><span class="index">{i:02}</span>
 <span><strong>{e(p['name'])}</strong><small>{e(p['category'])}</small></span>
 <span class="summary">{e(p['summary'])}</span><span aria-hidden="true" class="arrow">↗</span></a>""")
@@ -137,7 +161,8 @@ def index(lang, items):
 <a class="examples-link" href="{file_for(lang,'examples')}">{t['explore']} →</a></div>
 <a class="feature" href="{file_for(lang,'duetnest')}#split-costs"><span class="eyebrow">{t['example']} / DuetNest</span>
 <strong>{t['cost']}<br>{t['settle']}</strong><span>{t['split']} ↗</span></a></section>
-<section aria-label="{t['all']}" class="rows">{''.join(rows)}</section>
+<section class="tasks" id="tools"><h2>{COPY[lang]["ui"][5]}</h2><div>{''.join(actions)}</div></section>
+<section aria-label="{t['all']}" class="rows"><h2>{t['all']}</h2>{''.join(rows)}</section>
 <p class="note">{t['note']}</p>"""
     return page(lang, "index", "160418 · " + t["home"], t["lead"] + " " + t["count"], main)
 
@@ -163,6 +188,7 @@ def examples_page(lang, items):
         blocks.append(f"""<section class="qa" id="{slug}"><a class="eyebrow" href="#{slug}">{e(p['name'])} #</a>
 <h2>{e(title)}</h2><p>{e(example)}</p><p>{e(limit)}</p><div class="sources">
 <a href="{file_for(lang,slug)}#{anchor}">{e(step)}</a>
+{worksheet_links(lang,p)}
 <a href="{e(p['sources'][key]['url'])}">{e(source)} ↗</a></div>{other_languages(lang,"examples",slug)}</section>""")
     main = f"""<article><div class="intro"><p class="eyebrow">160418 / {t['count']}</p>
 <h1>{t['examples']}</h1><p class="lead">{t['scope']}</p><p>{t['note']}</p></div>
@@ -207,6 +233,7 @@ def article(lang, p):
 {other_languages(lang,slug,q['id'])}</section>""")
     main = f"""<article><div class="intro"><a class="eyebrow" href="{file_for(lang,'index')}">← {t['all']}</a>
 <h1>{e(p['name'])}</h1><p class="lead">{e(p['topic'])}</p><p>{e(p['summary'])}</p><p>{e(p['access'])}</p>
+{worksheet_links(lang,p,"primary")}
 <div class="sources">{sources}</div></div>
 <div class="layout"><aside><nav aria-label="{t['toc']}"><b>{t['toc']}</b><ol>{contents}</ol></nav></aside>
 <div class="prose"><section><h2>{t['fit']}</h2><p>{e(p['good_fit'])}</p>
@@ -216,6 +243,74 @@ def article(lang, p):
                 p["example_tool"] is not None)
 
 
+def practice_page(lang, p, w):
+    key, slug, t = w["key"], p["slug"], TEXT[lang]
+    (_, anchor, source, defaults) = SPECS[key]
+    (try_it, worked, change, related, local, tools, result, print_label,
+     fallback, edit, back) = COPY[lang]["ui"]
+    labels = w["labels"]
+    controls = []
+    if key == "calendar":
+        days, week, nights, changes, swap, choose, toggle = labels
+        presets = "".join(f'<button type="button" data-pattern="{s}">{s}</button>' for s in ("7-7","2-2-3","2-2-5-5"))
+        controls.append(f'<div class="patterns" role="group" aria-label="{choose}">{presets}</div>')
+        for i in [1,2]:
+            cells = "".join(f'<button type="button" data-night data-day="{toggle} · {week} {i} · {d}"><span>{d}</span><b></b></button>'
+                            for d in days.split())
+            controls.append(f'<p>{week} {i}</p><div class="week">{cells}</div>')
+        controls.append(f'<button type="button" data-swap data-nights="{nights}" data-changes="{changes}">{swap}</button>')
+        static = f'<p>{days}</p><p>7-7 · AAAAAAA / BBBBBBB<br>2-2-3 · AABBAAA / BBAABBB<br>2-2-5-5 · AABBBBB / AABBAAA</p>'
+    elif key == "mydoktor":
+        controls = [f'<label><input type="checkbox" autocomplete="off">{e(label)}</label>' for label in labels]
+        static = '<ol>' + ''.join(f'<li>{e(label)}</li>' for label in labels) + '</ol>'
+    elif key == "postcard-bay":
+        undo, next_set, start, available = labels
+        ranks = "".join('<button type="button" data-rank></button>' for _ in range(4))
+        controls.append(f"""<p>{start} · <b data-first></b></p>
+<div class="ranks" role="group" aria-label="{available}">{ranks}</div>
+<button type="button" data-undo>{undo}</button> <button type="button" data-next>{next_set}</button>""")
+        static = f'<p>{start} · 7<br>{available} · 8, 4, 6, 5</p>'
+    else:
+        for label, value in zip(labels, defaults, strict=True):
+            mode = 'type="time"' if isinstance(value,str) else (
+                'type="text" maxlength="12" inputmode="numeric"' if key == "aveliva"
+                else 'type="text" maxlength="12" inputmode="decimal"')
+            controls.append(f'<label>{e(label)}<input {mode} autocomplete="off" value="{value}"></label>')
+        static = ""
+    related_ids = {
+        "calendar": ["handover","start-solo"], "duetnest": ["partial-repayment","sixty-forty"],
+        "aveliva": ["fit","booking-link"], "voltyshare": ["compare-stops","request"],
+        "balnceo": ["close","cash-out-twice"], "postcard-bay": ["rules","move"],
+        "mydoktor": ["timeline","ai-role"]
+    }
+    questions = {q["id"]: q["question"] for q in p["questions"]}
+    links = "".join(f'<li><a href="{file_for(lang,slug)}#{k}">{e(questions[k])}</a></li>'
+                    for k in [anchor, *related_ids[key]])
+    links += "".join(f'<li><a href="{file_for(lang,other["slug"])}">{e(other["title"])}</a></li>'
+                     for other in p["worksheets"] if other != w)
+    action = p["sources"][source]
+    main = f"""<article class="practice"><div class="intro">
+<a class="eyebrow" href="{file_for(lang,'index')}#tools">← {tools}</a> / <a href="{file_for(lang,slug)}">{e(p['name'])}</a>
+<h1>{e(w["title"])}</h1><p class="lead">{e(w["description"])}</p></div>
+<div class="worksheet"><section class="work">
+<h2>{try_it}</h2><p>{e(w["instructions"])}</p>
+<noscript>{static}<p>{fallback}</p></noscript>
+<div data-practice="{key}" hidden>
+<div class="controls {key}" role="group" aria-label="{edit if defaults else try_it}">{''.join(controls)}</div>
+<output aria-label="{result}" aria-live="polite" aria-atomic="true"></output>
+<div class="buttons"><button type="button" data-reset>{t["reset"]}</button>
+<button type="button" data-print>{print_label}</button></div>
+<small>{local}</small></div></section>
+<section class="method" id="example"><h2>{worked}</h2><p>{e(w["example"])}</p>
+<h2>{change}</h2><p>{e(w["limit"])}</p>
+<a class="primary" href="{e(action['url'])}">{e(w["action"])} ↗</a>
+<small>{e(action["title"])} · {t["date"]} {action["checked"]}</small></section></div>
+<section class="related" id="questions"><h2>{related}</h2><ul>{links}</ul>
+<a href="{file_for(lang,slug)}">{back} · {e(p["name"])} →</a></section></article>"""
+    return page(lang, w["slug"], w["title"] + " · " + p["name"].split(":")[0],
+                w["description"], main, tool="worksheet")
+
+
 def outputs():
     yield "README.md", readme()
     languages = {code: public(code, "examples") for code in NAMES}
@@ -223,6 +318,11 @@ def outputs():
     urls = []
     for lang,t in TEXT.items():
         entries = localized(lang)
+        for p in entries:
+            p["worksheets"] = exercises(lang,p)
+            for w in p["worksheets"]:
+                urls.append(w["url"])
+                yield "docs/" + file_for(lang,w["slug"]), practice_page(lang,p,w)
         urls.extend([public(lang,"index"), languages[lang], *(p["url"] for p in entries)])
         yield "docs/" + file_for(lang,"index"), index(lang,entries)
         yield "docs/" + file_for(lang,"examples"), examples_page(lang,entries)

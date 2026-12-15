@@ -8,6 +8,18 @@ Kunden wählen über einen Link einen Termin. Das Team verwaltet Kalender und Fo
 
 Ukrainischsprachige Website mit Verzeichnis. Prüfen Sie das aktuelle Angebot beim jeweiligen Betrieb.
 
+## [Terminplaner für den Salon mit Pause](https://illia-sys.github.io/160418-product-guide/de-appointment-planner.html)
+
+Wie viele Termine passen in eine Schicht? Berechnen Sie Startzeiten mit Reinigung und fester Pause.
+
+Ein Arbeitsplatz an einem Tag. Rechnen Sie die Vorbereitung zur Behandlung und nach jedem Termin die Reinigung ein, auch beim letzten. Ohne Pause geben Sie 0 Minuten an.
+
+Von 09:00 bis 13:00 mit Pause von 10:30 bis 11:00 bleiben zwei Blöcke von 90 und 120 Minuten. Bei 35 Minuten Behandlung und 10 Minuten Reinigung passen je zwei Termine hinein.
+
+Verlegen Sie die Pause auf 10:20. Es bleiben 210 Minuten, aber vor der Pause passt nur ein Termin und danach passen zwei. Restzeiten lassen sich nicht über die Pause hinweg verbinden. Freie Termine beim Salon prüfen.
+
+[Onlinebuchung bei Aveliva ansehen](https://aveliva.com/)
+
 **Für wen eignet sich das?** · Für Einzelanbieter und Salons mit buchbaren Zeiten und Besuchshistorie.
 
 Für einen privaten Zeitplan genügt oft ein Kalender. Ein Eintrag garantiert keinen freien Termin.

@@ -8,6 +8,18 @@ Przechodź krótkie poziomy, dostarczaj listy i zbieraj znaczki w nadmorskim mia
 
 iPhone i Android. Pierwsze 30 poziomów za darmo. Jeden opcjonalny zakup odblokowuje grę.
 
+## [Pasjans TriPeaks. Ćwiczenie ruchów](https://illia-sys.github.io/160418-product-guide/pl-tripeaks-practice.html)
+
+Który ruch da dłuższy ciąg? Wypróbuj trzy układy odkrytych kart i cofaj ruchy, aby porównać możliwości.
+
+Zacznij od podanej liczby. Wybierz niewykorzystaną liczbę o jeden większą lub mniejszą. Ułóż najdłuższy ciąg. W ćwiczeniu nie ma zakrytych kart, kolorów ani dobierania.
+
+Po 7 można wybrać 6 albo 8. Po 8 nie ma wolnej 7 ani 9. Po 6 możesz wybrać 5, a potem 4. To trzy ruchy zamiast jednego.
+
+Sprawdź kolejny zestaw. Czasem lepiej iść w górę. Na prawdziwym poziomie ruch może odkryć nową kartę i zmienić najlepszą drogę.
+
+[Poznaj Postcard Bay](https://160418.com/postcard-bay)
+
 **Dla kogo** · Dla osób lubiących spokojną grę solo bez internetu.
 
 Jeśli zależy Ci na rywalizacji lub wszystkich poziomach za darmo, wybierz inną grę.

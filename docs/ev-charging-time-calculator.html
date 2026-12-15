@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV charging time calculator · VoltyShare</title>
+<meta name="description" content="Estimate how long a charging stop takes from battery capacity, charge levels and power. Compare it with your parking time.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="en" href="https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="uk" href="https://illia-sys.github.io/160418-product-guide/uk-ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="pl" href="https://illia-sys.github.io/160418-product-guide/pl-ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="de" href="https://illia-sys.github.io/160418-product-guide/de-ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="es" href="https://illia-sys.github.io/160418-product-guide/es-ev-charging-time-calculator.html">
+<link rel="alternate" type="application/json" href="catalog.json" title="Product catalog">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EV charging time calculator · VoltyShare">
+<meta property="og:description" content="Estimate how long a charging stop takes from battery capacity, charge levels and power. Compare it with your parking time.">
+<meta property="og:url" content="https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html">
+<link rel="stylesheet" href="guide.css">
+<script src="practice.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Product guide"><a class="brand" href="index.html" aria-label="160418 · Product guide">16<span>.</span>04<span>.</span>18</a>
+<a class="all" href="index.html">Product guide</a><a class="data" href="catalog.json">JSON ↗</a>
+<div class="languages"><strong aria-current="page">English</strong> <a lang="uk" hreflang="uk" href="uk-ev-charging-time-calculator.html">Українська</a> <a lang="pl" hreflang="pl" href="pl-ev-charging-time-calculator.html">Polski</a> <a lang="de" hreflang="de" href="de-ev-charging-time-calculator.html">Deutsch</a> <a lang="es" hreflang="es" href="es-ev-charging-time-calculator.html">Español</a></div></nav></header>
+<main id="main"><article class="practice"><div class="intro">
+<a class="eyebrow" href="index.html#tools">← Interactive tools</a> / <a href="voltyshare.html">VoltyShare</a>
+<h1>EV charging time calculator</h1><p class="lead">Estimate how long a charging stop takes from battery capacity, charge levels and power. Compare it with your parking time.</p></div>
+<div class="worksheet"><section class="work">
+<h2>Try it here</h2><p>Use usable capacity and the vehicle limit for this connection. Enter the assumed share of input energy that reaches the battery. The example uses 90%.</p>
+<noscript><p>This example works without JavaScript. Enable it to try other values.</p></noscript>
+<div data-practice="voltyshare" hidden>
+<div class="controls voltyshare" role="group" aria-label="Change the sample values"><label>Usable capacity (kWh)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="60"></label><label>Start (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="20"></label><label>Target (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="80"></label><label>Charger (kW)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="7"></label><label>Vehicle limit (kW)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="11"></label><label>Efficiency (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="90"></label><label>Parking time (min)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="300"></label></div>
+<output aria-label="Your result" aria-live="polite" aria-atomic="true"></output>
+<div class="buttons"><button type="button" data-reset>Reset example</button>
+<button type="button" data-print>Print</button></div>
+<small>Use sample numbers only. Nothing you enter is sent or saved by this page.</small></div></section>
+<section class="method" id="example"><h2>How the example works</h2><p>Going from 20% to 80% of 60 kWh needs 36 kWh in the battery. At 90% efficiency the input is 40 kWh. The slower limit is 7 kW. Round 40 ÷ 7 × 60 up to 343 minutes, 43 more than the parking window.</p>
+<h2>What can change the result?</h2><p>Try lowering the vehicle limit to 3.5 kW. The same stop now takes 686 minutes. Real power can fall during a session. Check access and time restrictions with the operator or host.</p>
+<a class="primary" href="https://www.voltyshare.com/">Explore the VoltyShare map ↗</a>
+<small>Open VoltyShare · Reviewed 2026-12-15</small></section></div>
+<section class="related" id="questions"><h2>Related questions</h2><ul><li><a href="voltyshare.html#charging-time">How long would 21 kWh take on a 7 kW EV charger?</a></li><li><a href="voltyshare.html#compare-stops">How do I compare two EV chargers on a map?</a></li><li><a href="voltyshare.html#request">When is a private charging request confirmed?</a></li></ul>
+<a href="voltyshare.html">Back to the guide · VoltyShare →</a></section></article></main>
+<footer><span>First-party guide by <a href="https://160418.com/">160418 OÜ</a></span><a href="sitemap.xml">Sitemap</a><span>Reviewed <time datetime="2026-12-15">2026-12-15</time> · Fictional examples</span></footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladezeit für ein Elektroauto berechnen · VoltyShare</title>
+<meta name="description" content="Schätzen Sie die Ladezeit anhand von Akkukapazität, Ladestand und Leistung. Reicht die geplante Parkzeit aus?">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://illia-sys.github.io/160418-product-guide/de-ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="en" href="https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="uk" href="https://illia-sys.github.io/160418-product-guide/uk-ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="pl" href="https://illia-sys.github.io/160418-product-guide/pl-ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="de" href="https://illia-sys.github.io/160418-product-guide/de-ev-charging-time-calculator.html">
+<link rel="alternate" hreflang="es" href="https://illia-sys.github.io/160418-product-guide/es-ev-charging-time-calculator.html">
+<link rel="alternate" type="application/json" href="catalog-de.json" title="Produktkatalog">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ladezeit für ein Elektroauto berechnen · VoltyShare">
+<meta property="og:description" content="Schätzen Sie die Ladezeit anhand von Akkukapazität, Ladestand und Leistung. Reicht die geplante Parkzeit aus?">
+<meta property="og:url" content="https://illia-sys.github.io/160418-product-guide/de-ev-charging-time-calculator.html">
+<link rel="stylesheet" href="guide.css">
+<script src="practice.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header><nav aria-label="Produktübersicht"><a class="brand" href="de-index.html" aria-label="160418 · Produktübersicht">16<span>.</span>04<span>.</span>18</a>
+<a class="all" href="de-index.html">Produktübersicht</a><a class="data" href="catalog-de.json">JSON ↗</a>
+<div class="languages"><a lang="en" hreflang="en" href="ev-charging-time-calculator.html">English</a> <a lang="uk" hreflang="uk" href="uk-ev-charging-time-calculator.html">Українська</a> <a lang="pl" hreflang="pl" href="pl-ev-charging-time-calculator.html">Polski</a> <strong aria-current="page">Deutsch</strong> <a lang="es" hreflang="es" href="es-ev-charging-time-calculator.html">Español</a></div></nav></header>
+<main id="main"><article class="practice"><div class="intro">
+<a class="eyebrow" href="de-index.html#tools">← Interaktive Werkzeuge</a> / <a href="de-voltyshare.html">VoltyShare</a>
+<h1>Ladezeit für ein Elektroauto berechnen</h1><p class="lead">Schätzen Sie die Ladezeit anhand von Akkukapazität, Ladestand und Leistung. Reicht die geplante Parkzeit aus?</p></div>
+<div class="worksheet"><section class="work">
+<h2>Selbst ausprobieren</h2><p>Geben Sie die nutzbare Kapazität und die Fahrzeuggrenze für diesen Anschluss an. Der Wirkungsgrad beschreibt den Anteil der Energie, der im Akku ankommt. Im Beispiel sind es 90 %.</p>
+<noscript><p>Das Beispiel ist ohne JavaScript lesbar. Aktivieren Sie JavaScript, um Werte zu ändern.</p></noscript>
+<div data-practice="voltyshare" hidden>
+<div class="controls voltyshare" role="group" aria-label="Beispielwerte ändern"><label>Nutzbare Kapazität (kWh)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="60"></label><label>Start (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="20"></label><label>Ziel (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="80"></label><label>Ladepunkt (kW)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="7"></label><label>Fahrzeuglimit (kW)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="11"></label><label>Wirkungsgrad (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="90"></label><label>Parkzeit (Min.)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="300"></label></div>
+<output aria-label="Ihr Ergebnis" aria-live="polite" aria-atomic="true"></output>
+<div class="buttons"><button type="button" data-reset>Beispiel zurücksetzen</button>
+<button type="button" data-print>Drucken</button></div>
+<small>Verwenden Sie Beispieldaten. Die Seite speichert und versendet keine Eingaben.</small></div></section>
+<section class="method" id="example"><h2>So funktioniert das Beispiel</h2><p>Von 20 % auf 80 % bei 60 kWh braucht der Akku 36 kWh. Bei 90 % Wirkungsgrad sind 40 kWh am Ladepunkt nötig. Die niedrigere Grenze liegt bei 7 kW. 40 ÷ 7 × 60 ergibt aufgerundet 343 Minuten. Es fehlen 43 Minuten Parkzeit.</p>
+<h2>Was kann das Ergebnis ändern?</h2><p>Setzen Sie das Fahrzeuglimit auf 3,5 kW. Jetzt sind es 686 Minuten. Die Leistung kann beim Laden sinken. Prüfen Sie Zugang und Zeitgrenzen beim Betreiber oder Anbieter.</p>
+<a class="primary" href="https://www.voltyshare.com/">Zur Ladekarte von VoltyShare ↗</a>
+<small>Karte öffnen · Geprüft 2026-12-15</small></section></div>
+<section class="related" id="questions"><h2>Passende Fragen</h2><ul><li><a href="de-voltyshare.html#charging-time">Wie lange dauert das Laden von 21 kWh bei 7 kW?</a></li><li><a href="de-voltyshare.html#compare-stops">Wie vergleiche ich zwei Ladestationen?</a></li><li><a href="de-voltyshare.html#request">Wann darf ich eine private Ladestation nutzen?</a></li></ul>
+<a href="de-voltyshare.html">Zurück zur Übersicht · VoltyShare →</a></section></article></main>
+<footer><span>Leitfaden von <a href="https://160418.com/">160418 OÜ</a></span><a href="sitemap.xml">Seitenübersicht</a><span>Geprüft <time datetime="2026-12-15">2026-12-15</time> · Fiktive Beispiele</span></footer>
+</body>
+</html>

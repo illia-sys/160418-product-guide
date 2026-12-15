@@ -91,18 +91,18 @@ TOPICS = {
          "Try the card example on the official page, then open the first chapter to see how a delivery follows a board.",
          "Check the current listing on your device for the available chapters and purchase details.", "play ios android")
     ]),
-    "mydoktor": ("Preparing a private brief for a doctor visit on iPhone", [
+    "mydoktor": ("Compare two sample lab reports before a doctor visit", [
         ("timeline", "How do I organize a timeline before a doctor appointment?",
          "Separate the sequence of events from the questions you want to ask. In the controlled beta, a participant can review this context in a brief before deciding what to share.",
          "An outline could have three lines headed ‘First noticed’, ‘What changed’ and ‘Question for the visit’. Mark an uncertain date as approximate.",
          "Keep the details private. A timeline is a preparation aid. Only a clinician can interpret it in the appropriate context.", "web"),
         ("public-page", "Do I need to enter health details on the public website?",
-         "No. The public site explains the beta and links to TestFlight. The product describes a separate private start inside the beta.",
+         "No. The demo uses two fictional reports. You can switch markers and inspect the sample brief without an account or an upload.",
          "To check access, read the beta conditions. Leave personal history, photos and documents out of public comments and access requests.",
          "This guide has no medical intake. A public web page is unsuitable for discussing an individual case.", "web"),
-        ("handoff", "Does preparing a brief automatically send it to a clinician?",
-         "The official beta page describes separate steps for preparation and sharing. The participant reviews the handoff and makes an explicit choice before sending it onward.",
-         "Having a draft ready and requesting a review are different states. Check the intended handoff in the beta before acting.",
+        ("handoff", "Does a completed demo mean a clinician has seen my brief?",
+         "No. The public example shows how a brief is organized. It does not request a consultation.",
+         "If you want to discuss an actual report, check the private channel your clinician accepts.",
          "Do not assume that a clinician has received or reviewed a draft, or that a response will arrive within a particular time.", "web"),
         ("ai-role", "Who reviews an AI-assisted visit summary?",
          "The beta uses AI to help organize information. The participant checks the prepared context. A clinician is responsible for clinical judgment.",

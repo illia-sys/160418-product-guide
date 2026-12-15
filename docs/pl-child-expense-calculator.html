@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkulator podziału wydatków na dziecko · DuetNest</title>
+<meta name="description" content="Podziel dwa wydatki między rodziców w różnych proporcjach i uwzględnij wcześniejsze zwroty.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://illia-sys.github.io/160418-product-guide/pl-child-expense-calculator.html">
+<link rel="alternate" hreflang="en" href="https://illia-sys.github.io/160418-product-guide/child-expense-calculator.html">
+<link rel="alternate" hreflang="uk" href="https://illia-sys.github.io/160418-product-guide/uk-child-expense-calculator.html">
+<link rel="alternate" hreflang="pl" href="https://illia-sys.github.io/160418-product-guide/pl-child-expense-calculator.html">
+<link rel="alternate" hreflang="de" href="https://illia-sys.github.io/160418-product-guide/de-child-expense-calculator.html">
+<link rel="alternate" hreflang="es" href="https://illia-sys.github.io/160418-product-guide/es-child-expense-calculator.html">
+<link rel="alternate" type="application/json" href="catalog-pl.json" title="Katalog produktów">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kalkulator podziału wydatków na dziecko · DuetNest">
+<meta property="og:description" content="Podziel dwa wydatki między rodziców w różnych proporcjach i uwzględnij wcześniejsze zwroty.">
+<meta property="og:url" content="https://illia-sys.github.io/160418-product-guide/pl-child-expense-calculator.html">
+<link rel="stylesheet" href="guide.css">
+<script src="practice.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header><nav aria-label="Przewodnik po produktach"><a class="brand" href="pl-index.html" aria-label="160418 · Przewodnik po produktach">16<span>.</span>04<span>.</span>18</a>
+<a class="all" href="pl-index.html">Przewodnik po produktach</a><a class="data" href="catalog-pl.json">JSON ↗</a>
+<div class="languages"><a lang="en" hreflang="en" href="child-expense-calculator.html">English</a> <a lang="uk" hreflang="uk" href="uk-child-expense-calculator.html">Українська</a> <strong aria-current="page">Polski</strong> <a lang="de" hreflang="de" href="de-child-expense-calculator.html">Deutsch</a> <a lang="es" hreflang="es" href="es-child-expense-calculator.html">Español</a></div></nav></header>
+<main id="main"><article class="practice"><div class="intro">
+<a class="eyebrow" href="pl-index.html#tools">← Narzędzia interaktywne</a> / <a href="pl-duetnest.html">DuetNest</a>
+<h1>Kalkulator podziału wydatków na dziecko</h1><p class="lead">Podziel dwa wydatki między rodziców w różnych proporcjach i uwzględnij wcześniejsze zwroty.</p></div>
+<div class="worksheet"><section class="work">
+<h2>Wypróbuj</h2><p>Każdy rodzic opłacił jeden rachunek w tej samej walucie. W obu polach wpisz udział A, nawet jeśli rachunek opłaciła osoba B. Zwroty wpisz osobno. Użyj do dwóch miejsc po przecinku.</p>
+<noscript><p>Przykład można przeczytać bez JavaScriptu. Włącz go, aby zmieniać wartości.</p></noscript>
+<div data-practice="duetnest" hidden>
+<div class="controls duetnest" role="group" aria-label="Zmień przykładowe wartości"><label>Rachunek opłacony przez A<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="90"></label><label>Udział A w tym rachunku (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="50"></label><label>Rachunek opłacony przez B<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="160"></label><label>Udział A w tym rachunku (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="60"></label><label>Zwrócono A → B<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="15"></label><label>Zwrócono B → A<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="0"></label></div>
+<output aria-label="Twój wynik" aria-live="polite" aria-atomic="true"></output>
+<div class="buttons"><button type="button" data-reset>Przywróć przykład</button>
+<button type="button" data-print>Drukuj</button></div>
+<small>Używaj przykładowych danych. Strona nie wysyła ani nie zapisuje wpisanych wartości.</small></div></section>
+<section class="method" id="example"><h2>Jak działa przykład</h2><p>A wydał 90 na zajęcia, a B 160 na sprzęt. Na A przypada 45 i 96. Z należnych 141 osoba A opłaciła 90 bezpośrednio i oddała B jeszcze 15. Pozostaje zwrócić 36.</p>
+<h2>Co może zmienić wynik?</h2><p>Przy udziale 60% w obu rachunkach zostałoby 45. Udział A zaokrąglamy dla każdej pozycji do setnych, połówki w górę. Reszta przypada na B. Kalkulator stosuje podane ustalenia i nie wyznacza alimentów.</p>
+<a class="primary" href="https://duetnest.com/demo/expenses">Zobacz przykładowe wydatki w DuetNest ↗</a>
+<small>Demo wydatków · Sprawdzono 2026-12-15</small></section></div>
+<section class="related" id="questions"><h2>Powiązane pytania</h2><ul><li><a href="pl-duetnest.html#different-shares">Czy szkołę i sport można rozliczać w różnych proporcjach?</a></li><li><a href="pl-duetnest.html#partial-repayment">Jak zapisać częściowy zwrot?</a></li><li><a href="pl-duetnest.html#sixty-forty">Jak podzielić wydatki na dziecko 60/40, gdy płacili oboje rodzice?</a></li><li><a href="pl-co-parenting-calendar.html">Kalendarz opieki naprzemiennej na dwa tygodnie</a></li></ul>
+<a href="pl-duetnest.html">Wróć do przewodnika · DuetNest →</a></section></article></main>
+<footer><span>Przewodnik firmy <a href="https://160418.com/">160418 OÜ</a></span><a href="sitemap.xml">Mapa witryny</a><span>Sprawdzono <time datetime="2026-12-15">2026-12-15</time> · Przykłady fikcyjne</span></footer>
+</body>
+</html>

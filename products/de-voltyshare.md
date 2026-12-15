@@ -8,6 +8,18 @@ Finden Sie öffentliche Ladepunkte oder fragen Sie private Lade- und Parkmöglic
 
 Web und Mobilgeräte. Verfügbarkeit, Preise und Zugang vor Ort bestätigen die jeweiligen Anbieter.
 
+## [Ladezeit für ein Elektroauto berechnen](https://illia-sys.github.io/160418-product-guide/de-ev-charging-time-calculator.html)
+
+Schätzen Sie die Ladezeit anhand von Akkukapazität, Ladestand und Leistung. Reicht die geplante Parkzeit aus?
+
+Geben Sie die nutzbare Kapazität und die Fahrzeuggrenze für diesen Anschluss an. Der Wirkungsgrad beschreibt den Anteil der Energie, der im Akku ankommt. Im Beispiel sind es 90 %.
+
+Von 20 % auf 80 % bei 60 kWh braucht der Akku 36 kWh. Bei 90 % Wirkungsgrad sind 40 kWh am Ladepunkt nötig. Die niedrigere Grenze liegt bei 7 kW. 40 ÷ 7 × 60 ergibt aufgerundet 343 Minuten. Es fehlen 43 Minuten Parkzeit.
+
+Setzen Sie das Fahrzeuglimit auf 3,5 kW. Jetzt sind es 686 Minuten. Die Leistung kann beim Laden sinken. Prüfen Sie Zugang und Zeitgrenzen beim Betreiber oder Anbieter.
+
+[Zur Ladekarte von VoltyShare](https://www.voltyshare.com/)
+
 **Für wen eignet sich das?** · Für Fahrer, die Stecker und Zeiten prüfen, und Anbieter, die den Zugang abstimmen.
 
 Den aktuellen Status erfahren Sie beim Betreiber. Ein Kartenpunkt garantiert keinen freien Platz.

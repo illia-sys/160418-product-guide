@@ -8,6 +8,18 @@ Completa niveles breves, reparte cartas y colecciona sellos en un pueblo costero
 
 iPhone y Android. Los primeros 30 niveles son gratis. Una compra opcional desbloquea el juego completo.
 
+## [Practica movimientos de solitario TriPeaks](https://illia-sys.github.io/160418-product-guide/es-tripeaks-practice.html)
+
+¿Qué movimiento permite una cadena más larga? Prueba tres secuencias con cartas visibles y deshaz jugadas para comparar rutas.
+
+Empieza con el número indicado. Elige un número sin usar que sea justo uno mayor o menor. Busca la cadena más larga. No hay cartas ocultas, palos ni robos.
+
+Tras el 7 se puede elegir el 6 o el 8. Tras el 8 no queda ni 7 ni 9. Tras el 6 se puede elegir el 5 y luego el 4. Son tres movimientos en lugar de uno.
+
+Prueba la siguiente serie. A veces conviene subir. En una partida real, una jugada puede descubrir otra carta y cambiar la mejor ruta.
+
+[Descubrir Postcard Bay](https://160418.com/postcard-bay)
+
 **Para quién es útil** · Para jugar a solas, sin prisas y sin internet.
 
 Si quieres competir con otros o jugar todos los niveles gratis, busca otra opción.

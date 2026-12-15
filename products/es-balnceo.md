@@ -8,6 +8,18 @@ Guarda tu historial o comprueba las cuentas de una sesión privada en grupo.
 
 Web, iPhone y Android para adultos. Salas gratuitas de hasta seis personas y Host Pro hasta doce.
 
+## [Revisar el registro de una sesión de póquer](https://illia-sys.github.io/160418-product-guide/es-session-ledger-check.html)
+
+Detecta errores que se compensan en el total. Compara tres importes finales anónimos con los originales.
+
+Para adultos. Usa la misma unidad en todo el registro. Compara cada original con su apunte. Escribe dos ceros en las filas que no utilices.
+
+Los originales muestran 80 y 120, los apuntes 90 y 110. Ambas sumas dan 200. En A sobran 10 y en B faltan 10. Revisa ambos apuntes antes de cerrar.
+
+Si corriges solo A, faltarán 10 en el total. Comprueba cada fila por separado. El acuerdo entre importes no verifica identidades, duplicados ni pagos. La herramienta no mueve dinero.
+
+[Leer la guía de salas de Balnceo](https://balnceo.com/home-game-tracker)
+
 **Para quién es útil** · Para comprobar entradas aprobadas, salidas anticipadas y saldos finales.
 
 Balnceo no organiza partidas, acepta apuestas ni custodia fondos. Consulta las restricciones locales de edad y territorio.

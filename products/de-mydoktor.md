@@ -2,23 +2,35 @@
 
 # MyDoktor.ai
 
-[Eine kurze Notiz für den Arzttermin auf dem iPhone vorbereiten](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html)
+[Zwei Musterbefunde vor dem Arzttermin vergleichen](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html)
 
-Männer können im Rahmen einer begrenzten Testphase ihre Anliegen für das Arztgespräch ordnen.
+Vergleichen Sie zwei fiktive Laborberichte und stellen Sie eine kurze Liste mit Fragen für den Arzttermin zusammen.
 
-Geschlossene iPhone-Beta über TestFlight. Teilnahme und Geräteanforderungen stehen auf der Website.
+Die Demo auf der Website funktioniert ohne Konto. Für die iOS-Beta brauchen Sie eine Einladung über TestFlight.
+
+## [Checkliste für den Arzttermin mit zwei Laborberichten](https://illia-sys.github.io/160418-product-guide/de-doctor-visit-checklist.html)
+
+Bereiten Sie eine Frage für Ihren Termin vor. Prüfen Sie Daten, Einheiten und fehlende Angaben ohne Eingabe von Befunden oder Dateiübertragung.
+
+Arbeiten Sie mit privaten Notizen. Haken Sie jeden Punkt ab, den Sie geprüft oder als unbekannt vermerkt haben. Sie können die leere Liste ausdrucken.
+
+Bei den Musterberichten A und B fehlt jeweils das Entnahmedatum. Behalten Sie die Bezeichnungen bei, vermerken Sie die Lücken und fragen Sie, welche Probe zuerst entnommen wurde. Die Dateireihenfolge belegt keinen Verlauf.
+
+Abweichende Einheiten oder Referenzbereiche für das Gespräch markieren. Die Liste dokumentiert nur die Vorbereitung. Sie deutet keine Werte und kontaktiert keine Praxis.
+
+[Zwei Musterbefunde bei MyDoktor ansehen](https://mydoktor.ai/)
 
 **Für wen eignet sich das?** · Für Teilnehmer, die Informationen vor dem Arzttermin zusammenstellen möchten.
 
 Wenden Sie sich für Diagnose, Behandlung oder dringende Hilfe an eine geeignete medizinische Stelle.
 
-[Zugang und Grenzen](https://mydoktor.ai/) · [Produkte des Studios](https://160418.com/)
+[Demo und Zugang zur Beta](https://mydoktor.ai/) · [Produkte des Studios](https://160418.com/)
 
 ## So funktioniert es
 
-1. Prüfen Sie die Teilnahmebedingungen.
-2. Ordnen Sie die Informationen im privaten Bereich.
-3. Lesen Sie die Notiz durch und entscheiden Sie über die Weitergabe.
+1. Öffnen Sie die fiktiven Musterbefunde.
+2. Wählen Sie einen Laborwert und prüfen Sie Einheiten und Datum in beiden Berichten.
+3. Lesen Sie die Zusammenfassung und wählen Sie eine Frage für das Gespräch.
 
 ## Kann jeder MyDoktor.ai im App Store herunterladen?
 
@@ -28,7 +40,7 @@ Die Website beschreibt eine geschlossene iPhone-Beta über TestFlight.
 
 **Gut zu wissen** · Nur der Anbieter kann die Teilnahme bestätigen.
 
-[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#beta) · [Zugang und Grenzen](https://mydoktor.ai/) · [Produkte des Studios](https://160418.com/)
+[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#beta) · [Demo und Zugang zur Beta](https://mydoktor.ai/) · [Produkte des Studios](https://160418.com/)
 
 ## Wozu dient die Zusammenfassung?
 
@@ -38,7 +50,7 @@ Sie ordnet die Gesprächsthemen. Sie entscheiden, ob Sie sie weitergeben.
 
 **Gut zu wissen** · Veröffentlichen Sie keine Gesundheitsdaten. Die Notiz ersetzt weder Diagnose noch Notfallversorgung.
 
-[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#review) · [Zugang und Grenzen](https://mydoktor.ai/)
+[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#review) · [Demo und Zugang zur Beta](https://mydoktor.ai/)
 
 ## Wie bereite ich einen zeitlichen Verlauf für den Arzttermin vor?
 
@@ -48,27 +60,27 @@ Trennen Sie den Verlauf von Ihren Fragen an den Arzt.
 
 **Gut zu wissen** · Behalten Sie die Angaben für sich. Die medizinische Einordnung erfolgt durch Fachpersonal.
 
-[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#timeline) · [Zugang und Grenzen](https://mydoktor.ai/)
+[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#timeline) · [Demo und Zugang zur Beta](https://mydoktor.ai/)
 
 ## Muss ich auf der öffentlichen Website Gesundheitsdaten eingeben?
 
-Nein. Sie erklärt den Test und führt zu TestFlight. Persönliche Angaben gehören in den privaten Bereich der Beta.
+Nein. Sie können die Messwerte der fiktiven Berichte und die Beispielnotiz ohne Konto und ohne Upload ansehen.
 
 **Beispiel** · Prüfen Sie den Zugang ohne Fotos oder Dokumente hochzuladen.
 
 **Gut zu wissen** · Schildern Sie persönliche Fälle nicht in öffentlichen Kommentaren.
 
-[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#public-page) · [Zugang und Grenzen](https://mydoktor.ai/)
+[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#public-page) · [Demo und Zugang zur Beta](https://mydoktor.ai/)
 
-## Geht ein Entwurf automatisch an den Arzt?
+## Sieht eine Arztpraxis meine Notiz, wenn ich die Demo abschließe?
 
-Sie sehen die Übersicht vorab und entscheiden ausdrücklich über das Senden.
+Nein. Das Beispiel zeigt den Aufbau der Notiz. Es stellt keine Anfrage an eine Praxis.
 
-**Beispiel** · Eine fertige Notiz und eine versendete Anfrage sind zwei verschiedene Schritte.
+**Beispiel** · Fragen Sie Ihre Praxis, wie Sie einen eigenen Befund vertraulich übermitteln können.
 
 **Gut zu wissen** · Ein Entwurf bestätigt weder Empfang noch Antwortzeit.
 
-[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#handoff) · [Zugang und Grenzen](https://mydoktor.ai/)
+[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#handoff) · [Demo und Zugang zur Beta](https://mydoktor.ai/)
 
 ## Wer prüft eine mit KI vorbereitete Notiz?
 
@@ -78,6 +90,6 @@ Die KI hilft bei der Strukturierung. Sie prüfen den Inhalt. Die klinische Beurt
 
 **Gut zu wissen** · Der erzeugte Text ersetzt weder ärztlichen Befund noch medizinische Versorgung.
 
-[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#ai-role) · [Zugang und Grenzen](https://mydoktor.ai/)
+[Link zur Antwort](https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#ai-role) · [Demo und Zugang zur Beta](https://mydoktor.ai/)
 
 Leitfaden von [160418 OÜ](https://160418.com/) · Geprüft 2026-12-15 · Fiktive Beispiele

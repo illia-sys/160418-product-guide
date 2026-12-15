@@ -8,6 +8,18 @@ Prowadź własną historię wyników lub sprawdź zapisy prywatnej grupy.
 
 Przeglądarka, iPhone i Android. Bezpłatny pokój do 6 osób, Host Pro do 12.
 
+## [Kontrola zapisów po sesji pokera](https://illia-sys.github.io/160418-product-guide/pl-session-ledger-check.html)
+
+Znajdź błędy, które znoszą się w sumie. Porównaj trzy anonimowe kwoty końcowe z oryginałami.
+
+Dla dorosłych. Użyj tych samych jednostek. Porównaj oryginał z wpisem w każdym wierszu. W pustym wierszu wpisz dwa zera.
+
+W oryginałach jest 80 i 120, a we wpisach 90 i 110. Obie sumy to 200. W A jest o 10 za dużo, w B o 10 za mało. Sprawdź oba wpisy przed zamknięciem.
+
+Popraw tylko A, a w sumie zabraknie 10. Sprawdź oba wiersze oddzielnie. Zgodność kwot nie potwierdza tożsamości, braku duplikatów ani płatności. Narzędzie nie przekazuje pieniędzy.
+
+[Przeczytaj o pokojach Balnceo](https://balnceo.com/home-game-tracker)
+
 **Dla kogo** · Dla dorosłych, którzy chcą porównać zatwierdzone wpisy, wcześniejsze wyjścia i końcowe salda.
 
 Balnceo nie organizuje gier, nie przyjmuje zakładów ani pieniędzy. Sprawdź lokalne ograniczenia wiekowe i terytorialne.

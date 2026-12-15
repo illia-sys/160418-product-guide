@@ -91,3 +91,56 @@ h1,h2,.feature,.row,label,footer{overflow-wrap:anywhere}
 .fields label{min-width:0}
 @media(max-width:950px){.languages{flex-basis:100%;gap:.1rem .85rem}header nav{row-gap:.25rem;padding:.8rem 0}}
 @media print{.translations{display:none}}
+
+.tasks{padding-bottom:2.75rem}
+.tasks>div,.worksheet,.controls{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tasks>div{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.tasks>div>div{padding:.9rem 1.1rem;background:var(--wash);border-radius:.35rem}
+.tasks a{display:block;color:var(--ink);font-weight:600;line-height:1.35;padding:.25rem 0;text-decoration:none;overflow-wrap:anywhere;text-wrap:pretty}
+.tasks a+a{margin-top:.25rem;border-top:1px solid var(--line);padding-top:.5rem}
+.tasks a:hover,.tasks a:focus-visible{color:var(--link);text-decoration:underline}
+.feature strong{text-wrap:pretty}
+.tasks small{margin:0 0 .4rem;color:var(--link)}
+.tasks span{color:var(--link)}
+.primary{display:inline-block;background:var(--ink);color:white;border-radius:5px;text-decoration:none;padding:.8rem 1.1rem;margin:.55rem 0 1rem;overflow-wrap:anywhere}
+.primary:hover{background:var(--link)}
+.practice .intro{padding-bottom:1.4rem}
+.practice h1{font-size:clamp(2rem,4.7vw,3.75rem);max-width:58rem}
+.practice .lead{margin-bottom:0}
+.worksheet{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:5%;margin:2rem 0;align-items:start}
+.work{background:var(--wash);padding:clamp(1rem,2.8vw,2rem);border-radius:.45rem}
+.work h2,.method h2{font-size:clamp(1.55rem,3vw,2rem)}
+.work p,.controls label{font-size:.93rem;line-height:1.45}
+.controls{gap:.7rem 1rem;margin:1rem 0}
+.controls label{display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.controls input{min-width:0;max-width:100%;font-variant-numeric:tabular-nums}
+.controls input:disabled{opacity:.55}
+.work output{background:var(--accent);padding:1rem 1.15rem;border-radius:.3rem;line-height:1.45;overflow-wrap:anywhere;max-height:19rem;overflow:auto;font-variant-numeric:tabular-nums}
+.work output strong{display:block;font:normal clamp(1.42rem,3vw,2.15rem)/1.15 Georgia,serif;margin-bottom:.35rem}
+.work output span{display:block;font-size:.91rem;font-weight:500}
+.buttons{display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0}
+[data-print],[data-undo]{background:transparent;color:var(--ink)}
+[data-print]:hover,[data-undo]:hover{color:white}
+button:disabled{opacity:.42;cursor:default}
+.mydoktor,.postcard-bay,.calendar{display:block}
+.patterns{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.8rem}
+.patterns button{color:var(--ink);background:white;flex:auto;padding:.45rem}
+.patterns button[aria-pressed=true]{background:var(--ink);color:white}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.3rem;margin:.4rem 0 1rem}
+.week button{font-size:.75rem;background:white;color:var(--ink);padding:.45rem 0;border-color:var(--dim)}
+.week b{display:block;font-size:1.1rem}
+.week [data-home=B]{background:var(--link);color:white}
+.week button:hover,.patterns button:hover{outline:2px solid var(--link);outline-offset:1px}
+@media(max-width:365px){.week{gap:.15rem}.week button{font-size:.67rem}}
+@media print{.patterns,[data-swap]{display:none}.week [data-home]{color:black;background:white}}
+.mydoktor label{flex-direction:row;justify-content:flex-start;align-items:flex-start;gap:.8rem;padding:.67rem 0;border-top:1px solid var(--line);cursor:pointer}
+.mydoktor input{flex:0 0 1.25rem;width:1.25rem;height:1.25rem;min-height:0;margin:.1rem 0 0;accent-color:var(--link)}
+.ranks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:.75rem 0 1rem}
+.ranks button{font:normal 1.9rem Georgia,serif;min-height:4.5rem;color:var(--ink);background:white}
+.ranks button:hover:enabled{background:var(--accent)}
+.postcard-bay>button{margin-bottom:.3rem}
+.related{border-top:1px solid var(--line);padding-top:1.7rem}
+.related ul{padding-left:1.25rem}
+@media(max-width:850px){.tasks>div{grid-template-columns:repeat(2,minmax(0,1fr))}.worksheet{display:block;margin:1.4rem 0}.method{margin-top:1.6rem}.practice .intro{padding-top:1.5rem}}
+@media(max-width:520px){.tasks>div{grid-template-columns:1fr}.controls{gap:.75rem}.work{padding:.9rem}.controls label{font-size:.87rem}.primary{font-size:.94rem}.practice .eyebrow{letter-spacing:.025em}}
+@media print{.buttons,.ranks,.postcard-bay>button,.primary,.related,.practice .eyebrow{display:none}.worksheet{display:block}.work{padding:0}.work output{max-height:none;overflow:visible;padding:.4rem 0}.method{margin-top:1rem}.practice{font-size:11pt}.practice h1{font-size:22pt}.practice h2{font-size:16pt}.practice .intro{padding:.5rem 0}.practice footer{margin-top:.4rem}}

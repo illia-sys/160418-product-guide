@@ -8,6 +8,30 @@ Share a child’s schedule, expenses and decisions across two homes. Each adult 
 
 Web, iPhone and Android. A free family space covers the basics. Premium adds record exports, expense analysis and schedule conflict checks.
 
+## [Child expense split calculator](https://illia-sys.github.io/160418-product-guide/child-expense-calculator.html)
+
+Split two child expenses between co-parents, use a different percentage for each and subtract money already reimbursed.
+
+Each adult paid one bill in the same currency. Enter A’s agreed share of each bill, even the one B paid. Enter repayments separately. Use up to two decimal places.
+
+A paid 90 for a class and B paid 160 for equipment. A’s shares are 45 and 96. Of the 141 due, A covered 90 directly and later paid B another 15. That leaves 36 for A to reimburse B.
+
+Applying 60% to both bills would leave 45 instead. Round A’s share on each line to the nearest cent, half up. B covers the remainder. This uses your agreement and cannot determine child support.
+
+[Try the DuetNest expense demo](https://duetnest.com/demo/expenses)
+
+## [Co-parenting calendar for two homes](https://illia-sys.github.io/160418-product-guide/co-parenting-calendar.html)
+
+Compare alternating weeks, 2-2-3 and 2-2-5-5 schedules over 14 nights. Change a single night to see which handovers move.
+
+Each cell shows where the child sleeps, starting on Monday. Choose a pattern, then select a night to switch homes. Choosing a pattern again clears changes.
+
+All three examples give each home seven nights. Across the 13 boundaries shown, alternating weeks have one change, 2-2-3 has five and 2-2-5-5 has four. In 2-2-5-5, A keeps Monday and Tuesday, B keeps Wednesday and Thursday, and weekends alternate.
+
+On alternating weeks, switch the first Wednesday to B. The totals become six and eight, with three changes instead of one. The next Monday is outside the count. Agree on pickup times separately. This is a planning example, not a custody recommendation.
+
+[See DuetNest for iPhone on the US App Store](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
+
 **When it fits** · Two adults want to see the same plan, agree how to split costs and record reimbursements.
 
 For one occasional shared bill, a simple calculation may suffice. Use a separate payment method for transfers. If a specific record format is required, check it before choosing a tool.

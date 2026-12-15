@@ -358,19 +358,19 @@
     }
   },
   "mydoktor": {
-    "category": "Beta cerrada",
-    "topic": "Cómo preparar un resumen para la consulta médica en el iPhone",
-    "summary": "Los hombres que participan en la beta pueden ordenar los temas que desean comentar con un profesional.",
-    "access": "Acceso limitado por TestFlight. Consulta los requisitos y la compatibilidad en la web.",
+    "category": "Demo y beta de iOS",
+    "topic": "Cómo comparar dos informes de ejemplo antes de la consulta médica",
+    "summary": "Compara dos análisis ficticios y prepara una lista breve de preguntas para tu consulta médica.",
+    "access": "Puedes usar la demo web sin cuenta. La beta de iOS requiere una invitación de TestFlight.",
     "good_fit": "Para organizar información antes de la consulta.",
     "alternative": "Para un diagnóstico, tratamiento o atención urgente acude al servicio sanitario adecuado.",
     "steps": [
-      "Consulta las condiciones de la beta.",
-      "Organiza los datos en el entorno privado.",
-      "Revisa el resumen y decide si quieres enviarlo al profesional."
+      "Abre el ejemplo con datos ficticios.",
+      "Elige un parámetro y revisa las unidades y las fechas en ambos informes.",
+      "Revisa el resumen y elige una pregunta para la consulta."
     ],
     "sources": {
-      "web": "Acceso y límites",
+      "web": "Demo y acceso a la beta",
       "studio": "Productos del estudio"
     },
     "questions": {
@@ -394,14 +394,14 @@
       ],
       "public-page": [
         "¿Debo introducir datos de salud en la web pública?",
-        "No. La página explica la beta y enlaza a TestFlight. La parte privada empieza en la aplicación.",
+        "No. Puedes cambiar de parámetro y consultar dos informes ficticios sin crear una cuenta ni subir archivos.",
         "Consulta el acceso sin adjuntar fotos ni documentos personales.",
         "Evita describir tu caso en comentarios públicos."
       ],
       "handoff": [
-        "¿Se envía el borrador automáticamente al médico?",
-        "Después de revisarlo debes elegir expresamente si quieres enviarlo.",
-        "Preparar un resumen y solicitar una revisión son pasos distintos.",
+        "¿Recibe un médico mi resumen al completar la demo?",
+        "No. El ejemplo muestra la estructura del resumen. No solicita una consulta.",
+        "Para comentar un informe real, pregunta a tu centro cómo enviarlo de forma privada.",
         "Un borrador no confirma recepción ni plazos de respuesta."
       ],
       "ai-role": [

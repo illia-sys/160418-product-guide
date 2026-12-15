@@ -8,6 +8,18 @@ Los clientes piden cita mediante un enlace. Los profesionales organizan la agend
 
 Sitio y directorio en ucraniano. Consulta los servicios y las horas disponibles en el perfil.
 
+## [Planificador de citas de salón con descanso](https://illia-sys.github.io/160418-product-guide/es-appointment-planner.html)
+
+¿Cuántas citas caben en un turno? Calcula las horas de inicio dejando tiempo para la limpieza y un descanso fijo.
+
+Un puesto y un día. Incluye la preparación en el servicio y reserva tiempo para limpiar después de cada cita, incluida la última. Pon 0 minutos para omitir el descanso.
+
+De 09:00 a 13:00 con descanso de 10:30 a 11:00 quedan dos bloques de 90 y 120 minutos. Con 35 minutos de servicio y 10 de limpieza caben dos citas en cada bloque.
+
+Mueve el descanso a las 10:20. Sigues teniendo 210 minutos, pero antes del descanso solo cabe una cita y después caben dos. Los minutos sueltos a ambos lados no se pueden sumar. Confirma la disponibilidad con el salón.
+
+[Ver las reservas en Aveliva](https://aveliva.com/)
+
 **Para quién es útil** · Para profesionales y centros que quieren ofrecer reservas y consultar el historial de visitas.
 
 Para llevar una agenda propia puede bastar un calendario. Aparecer en el directorio no garantiza disponibilidad.

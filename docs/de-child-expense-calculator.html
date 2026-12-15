@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rechner für gemeinsame Kosten fürs Kind · DuetNest</title>
+<meta name="description" content="Teilen Sie zwei Ausgaben mit unterschiedlichen Anteilen zwischen den Eltern auf und berücksichtigen Sie bisherige Erstattungen.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://illia-sys.github.io/160418-product-guide/de-child-expense-calculator.html">
+<link rel="alternate" hreflang="en" href="https://illia-sys.github.io/160418-product-guide/child-expense-calculator.html">
+<link rel="alternate" hreflang="uk" href="https://illia-sys.github.io/160418-product-guide/uk-child-expense-calculator.html">
+<link rel="alternate" hreflang="pl" href="https://illia-sys.github.io/160418-product-guide/pl-child-expense-calculator.html">
+<link rel="alternate" hreflang="de" href="https://illia-sys.github.io/160418-product-guide/de-child-expense-calculator.html">
+<link rel="alternate" hreflang="es" href="https://illia-sys.github.io/160418-product-guide/es-child-expense-calculator.html">
+<link rel="alternate" type="application/json" href="catalog-de.json" title="Produktkatalog">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rechner für gemeinsame Kosten fürs Kind · DuetNest">
+<meta property="og:description" content="Teilen Sie zwei Ausgaben mit unterschiedlichen Anteilen zwischen den Eltern auf und berücksichtigen Sie bisherige Erstattungen.">
+<meta property="og:url" content="https://illia-sys.github.io/160418-product-guide/de-child-expense-calculator.html">
+<link rel="stylesheet" href="guide.css">
+<script src="practice.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header><nav aria-label="Produktübersicht"><a class="brand" href="de-index.html" aria-label="160418 · Produktübersicht">16<span>.</span>04<span>.</span>18</a>
+<a class="all" href="de-index.html">Produktübersicht</a><a class="data" href="catalog-de.json">JSON ↗</a>
+<div class="languages"><a lang="en" hreflang="en" href="child-expense-calculator.html">English</a> <a lang="uk" hreflang="uk" href="uk-child-expense-calculator.html">Українська</a> <a lang="pl" hreflang="pl" href="pl-child-expense-calculator.html">Polski</a> <strong aria-current="page">Deutsch</strong> <a lang="es" hreflang="es" href="es-child-expense-calculator.html">Español</a></div></nav></header>
+<main id="main"><article class="practice"><div class="intro">
+<a class="eyebrow" href="de-index.html#tools">← Interaktive Werkzeuge</a> / <a href="de-duetnest.html">DuetNest</a>
+<h1>Rechner für gemeinsame Kosten fürs Kind</h1><p class="lead">Teilen Sie zwei Ausgaben mit unterschiedlichen Anteilen zwischen den Eltern auf und berücksichtigen Sie bisherige Erstattungen.</p></div>
+<div class="worksheet"><section class="work">
+<h2>Selbst ausprobieren</h2><p>Beide haben je eine Rechnung in derselben Währung bezahlt. Geben Sie für beide Rechnungen den Anteil von A ein, auch wenn B bezahlt hat. Erstattungen separat eintragen. Bis zu zwei Nachkommastellen.</p>
+<noscript><p>Das Beispiel ist ohne JavaScript lesbar. Aktivieren Sie JavaScript, um Werte zu ändern.</p></noscript>
+<div data-practice="duetnest" hidden>
+<div class="controls duetnest" role="group" aria-label="Beispielwerte ändern"><label>Rechnung bezahlt von A<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="90"></label><label>Anteil von A daran (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="50"></label><label>Rechnung bezahlt von B<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="160"></label><label>Anteil von A daran (%)<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="60"></label><label>Bereits erstattet A → B<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="15"></label><label>Bereits erstattet B → A<input type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="0"></label></div>
+<output aria-label="Ihr Ergebnis" aria-live="polite" aria-atomic="true"></output>
+<div class="buttons"><button type="button" data-reset>Beispiel zurücksetzen</button>
+<button type="button" data-print>Drucken</button></div>
+<small>Verwenden Sie Beispieldaten. Die Seite speichert und versendet keine Eingaben.</small></div></section>
+<section class="method" id="example"><h2>So funktioniert das Beispiel</h2><p>A zahlt 90 für einen Kurs und B 160 für Ausrüstung. Auf A entfallen 45 und 96. Von den fälligen 141 hat A bereits 90 direkt und später 15 an B gezahlt. A erstattet B noch 36.</p>
+<h2>Was kann das Ergebnis ändern?</h2><p>Bei 60 % für beide Rechnungen blieben 45 offen. Der Anteil von A wird je Posten auf Cent gerundet, halbe Cent aufwärts. B trägt den Rest. Der Rechner nutzt Ihre Vereinbarung und berechnet keinen Unterhalt.</p>
+<a class="primary" href="https://duetnest.com/demo/expenses">Ausgaben in der DuetNest-Demo ansehen ↗</a>
+<small>Ausgaben testen · Geprüft 2026-12-15</small></section></div>
+<section class="related" id="questions"><h2>Passende Fragen</h2><ul><li><a href="de-duetnest.html#different-shares">Kann ich Schule und Sport unterschiedlich aufteilen?</a></li><li><a href="de-duetnest.html#partial-repayment">Wie erfasse ich eine Teilerstattung?</a></li><li><a href="de-duetnest.html#sixty-forty">Wie teile ich Kinderkosten 60 zu 40, wenn beide bezahlt haben?</a></li><li><a href="de-co-parenting-calendar.html">Kalender für das Wechselmodell</a></li></ul>
+<a href="de-duetnest.html">Zurück zur Übersicht · DuetNest →</a></section></article></main>
+<footer><span>Leitfaden von <a href="https://160418.com/">160418 OÜ</a></span><a href="sitemap.xml">Seitenübersicht</a><span>Geprüft <time datetime="2026-12-15">2026-12-15</time> · Fiktive Beispiele</span></footer>
+</body>
+</html>

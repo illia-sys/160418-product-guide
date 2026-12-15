@@ -8,6 +8,18 @@ Dokumentieren Sie eigene Pokersitzungen oder gleichen Sie die Aufzeichnungen ein
 
 Im Web, auf iPhone und Android für Erwachsene. Kostenlose Räume bis sechs Personen, Host Pro bis zwölf.
 
+## [Pokersession abrechnen und Einträge prüfen](https://illia-sys.github.io/160418-product-guide/de-session-ledger-check.html)
+
+Finden Sie Fehler, die sich in der Summe ausgleichen. Vergleichen Sie drei anonyme Endbeträge mit den Originalen.
+
+Für Erwachsene. Verwenden Sie dieselbe Einheit. Vergleichen Sie jedes Original mit dem Eintrag. Geben Sie in einer ungenutzten Zeile zwei Nullen ein.
+
+Die Originale zeigen 80 und 120, die Einträge 90 und 110. Beide Summen ergeben 200. A ist um 10 zu hoch, B um 10 zu niedrig. Prüfen Sie beide Zeilen vor dem Abschluss.
+
+Korrigieren Sie nur A, fehlen insgesamt 10. Prüfen Sie jede Zeile einzeln. Gleiche Beträge belegen weder Identität noch Zahlung und schließen Duplikate nicht aus. Es wird kein Geld überwiesen.
+
+[Den Raumleitfaden von Balnceo lesen](https://balnceo.com/home-game-tracker)
+
 **Für wen eignet sich das?** · Für Erwachsene, die bestätigte Einträge, vorzeitige Abgänge und Endstände prüfen möchten.
 
 Balnceo veranstaltet keine Spiele, nimmt keine Wetten an und verwahrt kein Geld. Beachten Sie Alters- und Länderbeschränkungen.

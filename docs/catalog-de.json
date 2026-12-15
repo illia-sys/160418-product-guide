@@ -205,7 +205,52 @@
       ],
       "example_tool": "split",
       "topic": "Co-Parenting-App für getrennte Eltern mit Kalender und Kostenaufteilung",
-      "url": "https://illia-sys.github.io/160418-product-guide/de-duetnest.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/de-duetnest.html",
+      "worksheets": [
+        {
+          "key": "duetnest",
+          "slug": "child-expense-calculator",
+          "title": "Rechner für gemeinsame Kosten fürs Kind",
+          "url": "https://illia-sys.github.io/160418-product-guide/de-child-expense-calculator.html",
+          "description": "Teilen Sie zwei Ausgaben mit unterschiedlichen Anteilen zwischen den Eltern auf und berücksichtigen Sie bisherige Erstattungen.",
+          "instructions": "Beide haben je eine Rechnung in derselben Währung bezahlt. Geben Sie für beide Rechnungen den Anteil von A ein, auch wenn B bezahlt hat. Erstattungen separat eintragen. Bis zu zwei Nachkommastellen.",
+          "labels": [
+            "Rechnung bezahlt von A",
+            "Anteil von A daran (%)",
+            "Rechnung bezahlt von B",
+            "Anteil von A daran (%)",
+            "Bereits erstattet A → B",
+            "Bereits erstattet B → A"
+          ],
+          "example": "A zahlt 90 für einen Kurs und B 160 für Ausrüstung. Auf A entfallen 45 und 96. Von den fälligen 141 hat A bereits 90 direkt und später 15 an B gezahlt. A erstattet B noch 36.",
+          "limit": "Bei 60 % für beide Rechnungen blieben 45 offen. Der Anteil von A wird je Posten auf Cent gerundet, halbe Cent aufwärts. B trägt den Rest. Der Rechner nutzt Ihre Vereinbarung und berechnet keinen Unterhalt.",
+          "related": "https://illia-sys.github.io/160418-product-guide/de-duetnest.html#different-shares",
+          "action": "Ausgaben in der DuetNest-Demo ansehen",
+          "source": "demo"
+        },
+        {
+          "key": "calendar",
+          "slug": "co-parenting-calendar",
+          "title": "Kalender für das Wechselmodell",
+          "url": "https://illia-sys.github.io/160418-product-guide/de-co-parenting-calendar.html",
+          "description": "Vergleichen Sie Wochenwechsel, 2-2-3 und 2-2-5-5 über 14 Nächte. Ändern Sie eine Nacht und zählen Sie die Wechsel.",
+          "instructions": "Jedes Feld zeigt den Übernachtungsort ab Montag. Wählen Sie ein Modell und tippen Sie auf eine Nacht, um den Ort zu ändern. Erneutes Auswählen setzt Änderungen zurück.",
+          "labels": [
+            "Mo Di Mi Do Fr Sa So",
+            "Woche",
+            "Nächte",
+            "Wechsel",
+            "A und B tauschen",
+            "Modell wählen",
+            "Haushalt wechseln"
+          ],
+          "example": "Alle Modelle ergeben sieben Nächte je Haushalt. Zwischen 14 Nächten liegen 13 Übergänge. Beim Wochenmodell wechselt das Kind einmal, bei 2-2-3 fünfmal und bei 2-2-5-5 viermal. Im letzten Modell bleiben Montag und Dienstag bei A, Mittwoch und Donnerstag bei B. Die Wochenenden wechseln.",
+          "limit": "Legen Sie im Wochenmodell den ersten Mittwoch zu B. Nun sind es sechs und acht Nächte und drei Wechsel statt einem. Der folgende Montag zählt nicht mit. Abholzeiten separat vereinbaren. Das Beispiel ist eine Planungshilfe und keine Empfehlung für eine Betreuungsregelung.",
+          "related": "https://illia-sys.github.io/160418-product-guide/de-duetnest.html#two-week-calendar",
+          "action": "DuetNest für iPhone im US-App Store ansehen",
+          "source": "ios"
+        }
+      ]
     },
     {
       "slug": "balnceo",
@@ -347,7 +392,30 @@
       ],
       "example_tool": "ledger",
       "topic": "Poker-Tracker für persönliche Ergebnisse und private Gruppen ab 18",
-      "url": "https://illia-sys.github.io/160418-product-guide/de-balnceo.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/de-balnceo.html",
+      "worksheets": [
+        {
+          "key": "balnceo",
+          "slug": "session-ledger-check",
+          "title": "Pokersession abrechnen und Einträge prüfen",
+          "url": "https://illia-sys.github.io/160418-product-guide/de-session-ledger-check.html",
+          "description": "Finden Sie Fehler, die sich in der Summe ausgleichen. Vergleichen Sie drei anonyme Endbeträge mit den Originalen.",
+          "instructions": "Für Erwachsene. Verwenden Sie dieselbe Einheit. Vergleichen Sie jedes Original mit dem Eintrag. Geben Sie in einer ungenutzten Zeile zwei Nullen ein.",
+          "labels": [
+            "A · Original",
+            "A · Eintrag",
+            "B · Original",
+            "B · Eintrag",
+            "C · Original",
+            "C · Eintrag"
+          ],
+          "example": "Die Originale zeigen 80 und 120, die Einträge 90 und 110. Beide Summen ergeben 200. A ist um 10 zu hoch, B um 10 zu niedrig. Prüfen Sie beide Zeilen vor dem Abschluss.",
+          "limit": "Korrigieren Sie nur A, fehlen insgesamt 10. Prüfen Sie jede Zeile einzeln. Gleiche Beträge belegen weder Identität noch Zahlung und schließen Duplikate nicht aus. Es wird kein Geld überwiesen.",
+          "related": "https://illia-sys.github.io/160418-product-guide/de-balnceo.html#check-lines",
+          "action": "Den Raumleitfaden von Balnceo lesen",
+          "source": "host"
+        }
+      ]
     },
     {
       "slug": "voltyshare",
@@ -479,7 +547,31 @@
       ],
       "example_tool": "energy",
       "topic": "Karte für E-Auto-Ladestationen und private Stellplätze",
-      "url": "https://illia-sys.github.io/160418-product-guide/de-voltyshare.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/de-voltyshare.html",
+      "worksheets": [
+        {
+          "key": "voltyshare",
+          "slug": "ev-charging-time-calculator",
+          "title": "Ladezeit für ein Elektroauto berechnen",
+          "url": "https://illia-sys.github.io/160418-product-guide/de-ev-charging-time-calculator.html",
+          "description": "Schätzen Sie die Ladezeit anhand von Akkukapazität, Ladestand und Leistung. Reicht die geplante Parkzeit aus?",
+          "instructions": "Geben Sie die nutzbare Kapazität und die Fahrzeuggrenze für diesen Anschluss an. Der Wirkungsgrad beschreibt den Anteil der Energie, der im Akku ankommt. Im Beispiel sind es 90 %.",
+          "labels": [
+            "Nutzbare Kapazität (kWh)",
+            "Start (%)",
+            "Ziel (%)",
+            "Ladepunkt (kW)",
+            "Fahrzeuglimit (kW)",
+            "Wirkungsgrad (%)",
+            "Parkzeit (Min.)"
+          ],
+          "example": "Von 20 % auf 80 % bei 60 kWh braucht der Akku 36 kWh. Bei 90 % Wirkungsgrad sind 40 kWh am Ladepunkt nötig. Die niedrigere Grenze liegt bei 7 kW. 40 ÷ 7 × 60 ergibt aufgerundet 343 Minuten. Es fehlen 43 Minuten Parkzeit.",
+          "limit": "Setzen Sie das Fahrzeuglimit auf 3,5 kW. Jetzt sind es 686 Minuten. Die Leistung kann beim Laden sinken. Prüfen Sie Zugang und Zeitgrenzen beim Betreiber oder Anbieter.",
+          "related": "https://illia-sys.github.io/160418-product-guide/de-voltyshare.html#charging-time",
+          "action": "Zur Ladekarte von VoltyShare",
+          "source": "map"
+        }
+      ]
     },
     {
       "slug": "aveliva",
@@ -608,7 +700,30 @@
       ],
       "example_tool": "gap",
       "topic": "Online-Terminbuchung für Barbershops und Kosmetikstudios",
-      "url": "https://illia-sys.github.io/160418-product-guide/de-aveliva.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/de-aveliva.html",
+      "worksheets": [
+        {
+          "key": "aveliva",
+          "slug": "appointment-planner",
+          "title": "Terminplaner für den Salon mit Pause",
+          "url": "https://illia-sys.github.io/160418-product-guide/de-appointment-planner.html",
+          "description": "Wie viele Termine passen in eine Schicht? Berechnen Sie Startzeiten mit Reinigung und fester Pause.",
+          "instructions": "Ein Arbeitsplatz an einem Tag. Rechnen Sie die Vorbereitung zur Behandlung und nach jedem Termin die Reinigung ein, auch beim letzten. Ohne Pause geben Sie 0 Minuten an.",
+          "labels": [
+            "Beginn",
+            "Ende",
+            "Pausenbeginn",
+            "Pause (Min.)",
+            "Behandlung (Min.)",
+            "Reinigung (Min.)"
+          ],
+          "example": "Von 09:00 bis 13:00 mit Pause von 10:30 bis 11:00 bleiben zwei Blöcke von 90 und 120 Minuten. Bei 35 Minuten Behandlung und 10 Minuten Reinigung passen je zwei Termine hinein.",
+          "limit": "Verlegen Sie die Pause auf 10:20. Es bleiben 210 Minuten, aber vor der Pause passt nur ein Termin und danach passen zwei. Restzeiten lassen sich nicht über die Pause hinweg verbinden. Freie Termine beim Salon prüfen.",
+          "related": "https://illia-sys.github.io/160418-product-guide/de-aveliva.html#service-length",
+          "action": "Onlinebuchung bei Aveliva ansehen",
+          "source": "web"
+        }
+      ]
     },
     {
       "slug": "postcard-bay",
@@ -730,24 +845,45 @@
       ],
       "example_tool": null,
       "topic": "TriPeaks Solitär offline ohne Werbung und Zeitdruck",
-      "url": "https://illia-sys.github.io/160418-product-guide/de-postcard-bay.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/de-postcard-bay.html",
+      "worksheets": [
+        {
+          "key": "postcard-bay",
+          "slug": "tripeaks-practice",
+          "title": "TriPeaks Solitär üben",
+          "url": "https://illia-sys.github.io/160418-product-guide/de-tripeaks-practice.html",
+          "description": "Welcher Zug ermöglicht die längere Folge? Testen Sie drei kurze Aufgaben mit offenen Karten und nehmen Sie Züge zurück.",
+          "instructions": "Beginnen Sie mit der angezeigten Zahl. Wählen Sie eine unbenutzte Zahl, die genau eins höher oder niedriger ist. Bilden Sie die längste Folge. Es gibt keine verdeckten Karten, Farben oder Nachziehkarten.",
+          "labels": [
+            "Zurück",
+            "Nächste Aufgabe",
+            "Startkarte",
+            "Verfügbare Karten"
+          ],
+          "example": "Auf die 7 passen 6 und 8. Nach der 8 ist weder eine 7 noch eine 9 übrig. Nach der 6 folgen 5 und 4. Das ergibt drei Züge statt einem.",
+          "limit": "Probieren Sie die nächste Aufgabe. Manchmal ist aufwärts besser. Im Spiel kann ein Zug eine Karte aufdecken und so den besten Weg ändern.",
+          "related": "https://illia-sys.github.io/160418-product-guide/de-postcard-bay.html#choice",
+          "action": "Postcard Bay entdecken",
+          "source": "play"
+        }
+      ]
     },
     {
       "slug": "mydoktor",
       "name": "MyDoktor.ai",
-      "category": "Geschlossene Beta",
-      "summary": "Männer können im Rahmen einer begrenzten Testphase ihre Anliegen für das Arztgespräch ordnen.",
-      "access": "Geschlossene iPhone-Beta über TestFlight. Teilnahme und Geräteanforderungen stehen auf der Website.",
+      "category": "Demo und iOS-Beta",
+      "summary": "Vergleichen Sie zwei fiktive Laborberichte und stellen Sie eine kurze Liste mit Fragen für den Arzttermin zusammen.",
+      "access": "Die Demo auf der Website funktioniert ohne Konto. Für die iOS-Beta brauchen Sie eine Einladung über TestFlight.",
       "good_fit": "Für Teilnehmer, die Informationen vor dem Arzttermin zusammenstellen möchten.",
       "alternative": "Wenden Sie sich für Diagnose, Behandlung oder dringende Hilfe an eine geeignete medizinische Stelle.",
       "steps": [
-        "Prüfen Sie die Teilnahmebedingungen.",
-        "Ordnen Sie die Informationen im privaten Bereich.",
-        "Lesen Sie die Notiz durch und entscheiden Sie über die Weitergabe."
+        "Öffnen Sie die fiktiven Musterbefunde.",
+        "Wählen Sie einen Laborwert und prüfen Sie Einheiten und Datum in beiden Berichten.",
+        "Lesen Sie die Zusammenfassung und wählen Sie eine Frage für das Gespräch."
       ],
       "sources": {
         "web": {
-          "title": "Zugang und Grenzen",
+          "title": "Demo und Zugang zur Beta",
           "url": "https://mydoktor.ai/",
           "checked": "2026-12-15"
         },
@@ -795,7 +931,7 @@
         {
           "id": "public-page",
           "question": "Muss ich auf der öffentlichen Website Gesundheitsdaten eingeben?",
-          "answer": "Nein. Sie erklärt den Test und führt zu TestFlight. Persönliche Angaben gehören in den privaten Bereich der Beta.",
+          "answer": "Nein. Sie können die Messwerte der fiktiven Berichte und die Beispielnotiz ohne Konto und ohne Upload ansehen.",
           "example": "Prüfen Sie den Zugang ohne Fotos oder Dokumente hochzuladen.",
           "limit": "Schildern Sie persönliche Fälle nicht in öffentlichen Kommentaren.",
           "evidence": [
@@ -805,9 +941,9 @@
         },
         {
           "id": "handoff",
-          "question": "Geht ein Entwurf automatisch an den Arzt?",
-          "answer": "Sie sehen die Übersicht vorab und entscheiden ausdrücklich über das Senden.",
-          "example": "Eine fertige Notiz und eine versendete Anfrage sind zwei verschiedene Schritte.",
+          "question": "Sieht eine Arztpraxis meine Notiz, wenn ich die Demo abschließe?",
+          "answer": "Nein. Das Beispiel zeigt den Aufbau der Notiz. Es stellt keine Anfrage an eine Praxis.",
+          "example": "Fragen Sie Ihre Praxis, wie Sie einen eigenen Befund vertraulich übermitteln können.",
           "limit": "Ein Entwurf bestätigt weder Empfang noch Antwortzeit.",
           "evidence": [
             "web"
@@ -827,8 +963,30 @@
         }
       ],
       "example_tool": null,
-      "topic": "Eine kurze Notiz für den Arzttermin auf dem iPhone vorbereiten",
-      "url": "https://illia-sys.github.io/160418-product-guide/de-mydoktor.html"
+      "topic": "Zwei Musterbefunde vor dem Arzttermin vergleichen",
+      "url": "https://illia-sys.github.io/160418-product-guide/de-mydoktor.html",
+      "worksheets": [
+        {
+          "key": "mydoktor",
+          "slug": "doctor-visit-checklist",
+          "title": "Checkliste für den Arzttermin mit zwei Laborberichten",
+          "url": "https://illia-sys.github.io/160418-product-guide/de-doctor-visit-checklist.html",
+          "description": "Bereiten Sie eine Frage für Ihren Termin vor. Prüfen Sie Daten, Einheiten und fehlende Angaben ohne Eingabe von Befunden oder Dateiübertragung.",
+          "instructions": "Arbeiten Sie mit privaten Notizen. Haken Sie jeden Punkt ab, den Sie geprüft oder als unbekannt vermerkt haben. Sie können die leere Liste ausdrucken.",
+          "labels": [
+            "Bezeichnungen der Tests in beiden Originalen abgleichen.",
+            "Entnahmedatum und Download-Datum unterscheiden.",
+            "Einheiten und Referenzbereiche beider Befunde prüfen.",
+            "Fehlende Angaben oder unsichere Daten privat notieren.",
+            "Eine Frage für das Arztgespräch auswählen."
+          ],
+          "example": "Bei den Musterberichten A und B fehlt jeweils das Entnahmedatum. Behalten Sie die Bezeichnungen bei, vermerken Sie die Lücken und fragen Sie, welche Probe zuerst entnommen wurde. Die Dateireihenfolge belegt keinen Verlauf.",
+          "limit": "Abweichende Einheiten oder Referenzbereiche für das Gespräch markieren. Die Liste dokumentiert nur die Vorbereitung. Sie deutet keine Werte und kontaktiert keine Praxis.",
+          "related": "https://illia-sys.github.io/160418-product-guide/de-mydoktor.html#public-page",
+          "action": "Zwei Musterbefunde bei MyDoktor ansehen",
+          "source": "web"
+        }
+      ]
     }
   ]
 }

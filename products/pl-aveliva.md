@@ -8,6 +8,18 @@ Klient wybiera termin przez link. Specjalista zarządza kalendarzem i historią 
 
 Ukraińskojęzyczny serwis i katalog. Sprawdź dostępność w profilu usługodawcy.
 
+## [Planer wizyt w salonie z przerwą](https://illia-sys.github.io/160418-product-guide/pl-appointment-planner.html)
+
+Ile wizyt zmieści się na jednej zmianie? Wyznacz godziny rozpoczęcia z uwzględnieniem sprzątania i przerwy.
+
+Jedno stanowisko i jeden dzień. Wlicz przygotowanie do usługi i sprzątanie po każdej wizycie, również ostatniej. Wpisz 0 minut, aby pominąć przerwę.
+
+Od 09:00 do 13:00 z przerwą od 10:30 do 11:00 masz dwa bloki po 90 i 120 minut. Usługa trwa 35 minut, sprzątanie 10. W każdym bloku mieszczą się dwie wizyty.
+
+Przesuń przerwę na 10:20. Nadal masz 210 minut, lecz przed przerwą zmieści się jedna wizyta, a po niej dwie. Wolnych minut po obu stronach przerwy nie można połączyć. Potwierdź terminy w salonie.
+
+[Zobacz rezerwacje online w Aveliva](https://aveliva.com/)
+
 **Dla kogo** · Dla samodzielnych specjalistów i salonów planujących kolejne wizyty.
 
 Do własnego grafiku może wystarczyć kalendarz. Obecność w katalogu nie oznacza wolnych terminów.

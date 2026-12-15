@@ -8,6 +8,18 @@ Let clients book a barber or beauty appointment from a link and help providers m
 
 Public Ukrainian-language booking site and directory. Check the active provider listing for local services and times.
 
+## [Salon appointment planner with a break](https://illia-sys.github.io/160418-product-guide/appointment-planner.html)
+
+How many visits fit in one shift? Get start times that leave room for cleanup and a fixed break.
+
+Use one workspace and one day. Include setup in the service time. Reserve cleanup after every visit, including the last. Set break length to zero to skip it.
+
+From 09:00 to 13:00 with a break from 10:30 to 11:00, the two blocks last 90 and 120 minutes. A 35-minute service plus 10 minutes of cleanup fits twice in each block.
+
+Move the break to 10:20. You still have 210 minutes, but only one visit fits before the break and two after it. Spare minutes on opposite sides cannot be combined. Confirm actual times with the provider.
+
+[See online booking at Aveliva](https://aveliva.com/)
+
 **When it fits** · An independent professional or salon wants to publish bookable times and keep visit history in the same workspace.
 
 A general shared calendar may suffice when no client booking link or visit history is needed. A directory does not establish that a specific appointment is available.

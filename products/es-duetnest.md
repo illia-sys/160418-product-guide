@@ -8,6 +8,30 @@ Coordinad los horarios, los gastos y las decisiones sobre vuestros hijos entre d
 
 Web, iPhone y Android. Las funciones básicas son gratuitas. Premium añade exportación, análisis de gastos y detección de conflictos de horario.
 
+## [Calculadora de gastos compartidos de los hijos](https://illia-sys.github.io/160418-product-guide/es-child-expense-calculator.html)
+
+Reparte dos gastos entre progenitores con porcentajes distintos y descuenta los reembolsos anteriores.
+
+Cada persona pagó una factura en la misma moneda. Introduce el porcentaje de A en las dos, incluso en la que pagó B. Anota los reembolsos aparte. Admite hasta dos decimales.
+
+A pagó 90 por clases y B pagó 160 por material. A le corresponden 45 y 96. De los 141, A ya pagó 90 directamente y devolvió 15 a B. Aún debe reembolsar 36 a B.
+
+Si se aplicara un 60 % a las dos facturas quedarían 45. La parte de A se redondea al céntimo en cada fila, con los medios céntimos hacia arriba. El resto corresponde a B. El cálculo usa vuestro acuerdo y no determina una pensión alimenticia.
+
+[Probar la demo de gastos de DuetNest](https://duetnest.com/demo/expenses)
+
+## [Calendario de custodia compartida de dos semanas](https://illia-sys.github.io/160418-product-guide/es-co-parenting-calendar.html)
+
+Compara semanas alternas y los turnos 2-2-3 y 2-2-5-5 durante 14 noches. Cambia una sola noche para ver cuántos traslados hay.
+
+Cada casilla indica dónde duerme el menor, empezando el lunes. Elige un modelo y pulsa una noche para cambiar de casa. Al volver a elegir un modelo se borran los ajustes.
+
+Cada modelo reparte siete noches por casa. Entre 14 noches hay 13 transiciones. Con semanas alternas hay un cambio de casa, con 2-2-3 hay cinco y con 2-2-5-5 hay cuatro. En el último, los lunes y martes son de A, los miércoles y jueves de B y los fines de semana se alternan.
+
+En semanas alternas, cambia el primer miércoles a B. Quedan seis y ocho noches y tres cambios en vez de uno. No se cuenta el lunes siguiente. Acordad las horas de recogida por separado. El ejemplo no determina el régimen de custodia.
+
+[Ver DuetNest para iPhone en el App Store de EE. UU.](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
+
 **Para quién es útil** · Para quienes necesitan acordar porcentajes, consultar un calendario común y registrar reembolsos.
 
 Para un único gasto puede bastar una calculadora. Haz las transferencias por separado y comprueba el formato del informe.

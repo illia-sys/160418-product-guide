@@ -205,7 +205,52 @@
       ],
       "example_tool": "split",
       "topic": "Aplicación para padres separados con calendario y gastos compartidos",
-      "url": "https://illia-sys.github.io/160418-product-guide/es-duetnest.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/es-duetnest.html",
+      "worksheets": [
+        {
+          "key": "duetnest",
+          "slug": "child-expense-calculator",
+          "title": "Calculadora de gastos compartidos de los hijos",
+          "url": "https://illia-sys.github.io/160418-product-guide/es-child-expense-calculator.html",
+          "description": "Reparte dos gastos entre progenitores con porcentajes distintos y descuenta los reembolsos anteriores.",
+          "instructions": "Cada persona pagó una factura en la misma moneda. Introduce el porcentaje de A en las dos, incluso en la que pagó B. Anota los reembolsos aparte. Admite hasta dos decimales.",
+          "labels": [
+            "Factura pagada por A",
+            "Parte de A en esa factura (%)",
+            "Factura pagada por B",
+            "Parte de A en esa factura (%)",
+            "Ya devuelto A → B",
+            "Ya devuelto B → A"
+          ],
+          "example": "A pagó 90 por clases y B pagó 160 por material. A le corresponden 45 y 96. De los 141, A ya pagó 90 directamente y devolvió 15 a B. Aún debe reembolsar 36 a B.",
+          "limit": "Si se aplicara un 60 % a las dos facturas quedarían 45. La parte de A se redondea al céntimo en cada fila, con los medios céntimos hacia arriba. El resto corresponde a B. El cálculo usa vuestro acuerdo y no determina una pensión alimenticia.",
+          "related": "https://illia-sys.github.io/160418-product-guide/es-duetnest.html#different-shares",
+          "action": "Probar la demo de gastos de DuetNest",
+          "source": "demo"
+        },
+        {
+          "key": "calendar",
+          "slug": "co-parenting-calendar",
+          "title": "Calendario de custodia compartida de dos semanas",
+          "url": "https://illia-sys.github.io/160418-product-guide/es-co-parenting-calendar.html",
+          "description": "Compara semanas alternas y los turnos 2-2-3 y 2-2-5-5 durante 14 noches. Cambia una sola noche para ver cuántos traslados hay.",
+          "instructions": "Cada casilla indica dónde duerme el menor, empezando el lunes. Elige un modelo y pulsa una noche para cambiar de casa. Al volver a elegir un modelo se borran los ajustes.",
+          "labels": [
+            "Lu Ma Mi Ju Vi Sá Do",
+            "Semana",
+            "Noches",
+            "Cambios de casa",
+            "Intercambiar A y B",
+            "Elige un modelo",
+            "Cambiar de casa"
+          ],
+          "example": "Cada modelo reparte siete noches por casa. Entre 14 noches hay 13 transiciones. Con semanas alternas hay un cambio de casa, con 2-2-3 hay cinco y con 2-2-5-5 hay cuatro. En el último, los lunes y martes son de A, los miércoles y jueves de B y los fines de semana se alternan.",
+          "limit": "En semanas alternas, cambia el primer miércoles a B. Quedan seis y ocho noches y tres cambios en vez de uno. No se cuenta el lunes siguiente. Acordad las horas de recogida por separado. El ejemplo no determina el régimen de custodia.",
+          "related": "https://illia-sys.github.io/160418-product-guide/es-duetnest.html#two-week-calendar",
+          "action": "Ver DuetNest para iPhone en el App Store de EE. UU.",
+          "source": "ios"
+        }
+      ]
     },
     {
       "slug": "balnceo",
@@ -347,7 +392,30 @@
       ],
       "example_tool": "ledger",
       "topic": "Registro de sesiones de póker y cuentas de grupos privados para adultos",
-      "url": "https://illia-sys.github.io/160418-product-guide/es-balnceo.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/es-balnceo.html",
+      "worksheets": [
+        {
+          "key": "balnceo",
+          "slug": "session-ledger-check",
+          "title": "Revisar el registro de una sesión de póquer",
+          "url": "https://illia-sys.github.io/160418-product-guide/es-session-ledger-check.html",
+          "description": "Detecta errores que se compensan en el total. Compara tres importes finales anónimos con los originales.",
+          "instructions": "Para adultos. Usa la misma unidad en todo el registro. Compara cada original con su apunte. Escribe dos ceros en las filas que no utilices.",
+          "labels": [
+            "A · Original",
+            "A · Apunte",
+            "B · Original",
+            "B · Apunte",
+            "C · Original",
+            "C · Apunte"
+          ],
+          "example": "Los originales muestran 80 y 120, los apuntes 90 y 110. Ambas sumas dan 200. En A sobran 10 y en B faltan 10. Revisa ambos apuntes antes de cerrar.",
+          "limit": "Si corriges solo A, faltarán 10 en el total. Comprueba cada fila por separado. El acuerdo entre importes no verifica identidades, duplicados ni pagos. La herramienta no mueve dinero.",
+          "related": "https://illia-sys.github.io/160418-product-guide/es-balnceo.html#check-lines",
+          "action": "Leer la guía de salas de Balnceo",
+          "source": "host"
+        }
+      ]
     },
     {
       "slug": "voltyshare",
@@ -479,7 +547,31 @@
       ],
       "example_tool": "energy",
       "topic": "Mapa de puntos de recarga para coches eléctricos y plazas privadas",
-      "url": "https://illia-sys.github.io/160418-product-guide/es-voltyshare.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/es-voltyshare.html",
+      "worksheets": [
+        {
+          "key": "voltyshare",
+          "slug": "ev-charging-time-calculator",
+          "title": "Calculadora del tiempo de carga de un coche eléctrico",
+          "url": "https://illia-sys.github.io/160418-product-guide/es-ev-charging-time-calculator.html",
+          "description": "Estima cuánto tardarás en cargar según la capacidad, el nivel de batería y la potencia. Compáralo con el tiempo de aparcamiento.",
+          "instructions": "Usa la capacidad útil y el límite del vehículo para esa conexión. La eficiencia es el porcentaje de energía que llega a la batería. El ejemplo usa un 90 %.",
+          "labels": [
+            "Capacidad útil (kWh)",
+            "Inicio (%)",
+            "Objetivo (%)",
+            "Cargador (kW)",
+            "Límite del coche (kW)",
+            "Eficiencia (%)",
+            "Aparcamiento (min)"
+          ],
+          "example": "Pasar del 20 % al 80 % de 60 kWh requiere 36 kWh en la batería. Con un 90 % de eficiencia se necesitan 40 kWh del cargador. El límite menor es 7 kW. Redondea 40 ÷ 7 × 60 hacia arriba a 343 minutos. Faltan 43 minutos de aparcamiento.",
+          "limit": "Cambia el límite del coche a 3,5 kW. Ahora hacen falta 686 minutos. La potencia puede bajar durante la sesión. Confirma el acceso y el horario con el operador o anfitrión.",
+          "related": "https://illia-sys.github.io/160418-product-guide/es-voltyshare.html#charging-time",
+          "action": "Abrir el mapa de VoltyShare",
+          "source": "map"
+        }
+      ]
     },
     {
       "slug": "aveliva",
@@ -608,7 +700,30 @@
       ],
       "example_tool": "gap",
       "topic": "Reservas online para barberías y salones de belleza",
-      "url": "https://illia-sys.github.io/160418-product-guide/es-aveliva.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/es-aveliva.html",
+      "worksheets": [
+        {
+          "key": "aveliva",
+          "slug": "appointment-planner",
+          "title": "Planificador de citas de salón con descanso",
+          "url": "https://illia-sys.github.io/160418-product-guide/es-appointment-planner.html",
+          "description": "¿Cuántas citas caben en un turno? Calcula las horas de inicio dejando tiempo para la limpieza y un descanso fijo.",
+          "instructions": "Un puesto y un día. Incluye la preparación en el servicio y reserva tiempo para limpiar después de cada cita, incluida la última. Pon 0 minutos para omitir el descanso.",
+          "labels": [
+            "Inicio",
+            "Fin",
+            "Inicio del descanso",
+            "Descanso (min)",
+            "Servicio (min)",
+            "Limpieza (min)"
+          ],
+          "example": "De 09:00 a 13:00 con descanso de 10:30 a 11:00 quedan dos bloques de 90 y 120 minutos. Con 35 minutos de servicio y 10 de limpieza caben dos citas en cada bloque.",
+          "limit": "Mueve el descanso a las 10:20. Sigues teniendo 210 minutos, pero antes del descanso solo cabe una cita y después caben dos. Los minutos sueltos a ambos lados no se pueden sumar. Confirma la disponibilidad con el salón.",
+          "related": "https://illia-sys.github.io/160418-product-guide/es-aveliva.html#service-length",
+          "action": "Ver las reservas en Aveliva",
+          "source": "web"
+        }
+      ]
     },
     {
       "slug": "postcard-bay",
@@ -730,24 +845,45 @@
       ],
       "example_tool": null,
       "topic": "Solitario TriPeaks sin conexión, sin anuncios y sin límite de tiempo",
-      "url": "https://illia-sys.github.io/160418-product-guide/es-postcard-bay.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/es-postcard-bay.html",
+      "worksheets": [
+        {
+          "key": "postcard-bay",
+          "slug": "tripeaks-practice",
+          "title": "Practica movimientos de solitario TriPeaks",
+          "url": "https://illia-sys.github.io/160418-product-guide/es-tripeaks-practice.html",
+          "description": "¿Qué movimiento permite una cadena más larga? Prueba tres secuencias con cartas visibles y deshaz jugadas para comparar rutas.",
+          "instructions": "Empieza con el número indicado. Elige un número sin usar que sea justo uno mayor o menor. Busca la cadena más larga. No hay cartas ocultas, palos ni robos.",
+          "labels": [
+            "Deshacer",
+            "Siguiente serie",
+            "Carta inicial",
+            "Cartas disponibles"
+          ],
+          "example": "Tras el 7 se puede elegir el 6 o el 8. Tras el 8 no queda ni 7 ni 9. Tras el 6 se puede elegir el 5 y luego el 4. Son tres movimientos en lugar de uno.",
+          "limit": "Prueba la siguiente serie. A veces conviene subir. En una partida real, una jugada puede descubrir otra carta y cambiar la mejor ruta.",
+          "related": "https://illia-sys.github.io/160418-product-guide/es-postcard-bay.html#choice",
+          "action": "Descubrir Postcard Bay",
+          "source": "play"
+        }
+      ]
     },
     {
       "slug": "mydoktor",
       "name": "MyDoktor.ai",
-      "category": "Beta cerrada",
-      "summary": "Los hombres que participan en la beta pueden ordenar los temas que desean comentar con un profesional.",
-      "access": "Acceso limitado por TestFlight. Consulta los requisitos y la compatibilidad en la web.",
+      "category": "Demo y beta de iOS",
+      "summary": "Compara dos análisis ficticios y prepara una lista breve de preguntas para tu consulta médica.",
+      "access": "Puedes usar la demo web sin cuenta. La beta de iOS requiere una invitación de TestFlight.",
       "good_fit": "Para organizar información antes de la consulta.",
       "alternative": "Para un diagnóstico, tratamiento o atención urgente acude al servicio sanitario adecuado.",
       "steps": [
-        "Consulta las condiciones de la beta.",
-        "Organiza los datos en el entorno privado.",
-        "Revisa el resumen y decide si quieres enviarlo al profesional."
+        "Abre el ejemplo con datos ficticios.",
+        "Elige un parámetro y revisa las unidades y las fechas en ambos informes.",
+        "Revisa el resumen y elige una pregunta para la consulta."
       ],
       "sources": {
         "web": {
-          "title": "Acceso y límites",
+          "title": "Demo y acceso a la beta",
           "url": "https://mydoktor.ai/",
           "checked": "2026-12-15"
         },
@@ -795,7 +931,7 @@
         {
           "id": "public-page",
           "question": "¿Debo introducir datos de salud en la web pública?",
-          "answer": "No. La página explica la beta y enlaza a TestFlight. La parte privada empieza en la aplicación.",
+          "answer": "No. Puedes cambiar de parámetro y consultar dos informes ficticios sin crear una cuenta ni subir archivos.",
           "example": "Consulta el acceso sin adjuntar fotos ni documentos personales.",
           "limit": "Evita describir tu caso en comentarios públicos.",
           "evidence": [
@@ -805,9 +941,9 @@
         },
         {
           "id": "handoff",
-          "question": "¿Se envía el borrador automáticamente al médico?",
-          "answer": "Después de revisarlo debes elegir expresamente si quieres enviarlo.",
-          "example": "Preparar un resumen y solicitar una revisión son pasos distintos.",
+          "question": "¿Recibe un médico mi resumen al completar la demo?",
+          "answer": "No. El ejemplo muestra la estructura del resumen. No solicita una consulta.",
+          "example": "Para comentar un informe real, pregunta a tu centro cómo enviarlo de forma privada.",
           "limit": "Un borrador no confirma recepción ni plazos de respuesta.",
           "evidence": [
             "web"
@@ -827,8 +963,30 @@
         }
       ],
       "example_tool": null,
-      "topic": "Cómo preparar un resumen para la consulta médica en el iPhone",
-      "url": "https://illia-sys.github.io/160418-product-guide/es-mydoktor.html"
+      "topic": "Cómo comparar dos informes de ejemplo antes de la consulta médica",
+      "url": "https://illia-sys.github.io/160418-product-guide/es-mydoktor.html",
+      "worksheets": [
+        {
+          "key": "mydoktor",
+          "slug": "doctor-visit-checklist",
+          "title": "Lista para la consulta médica con dos análisis",
+          "url": "https://illia-sys.github.io/160418-product-guide/es-doctor-visit-checklist.html",
+          "description": "Prepara una pregunta para la consulta. Revisa fechas, unidades y datos que faltan sin introducir resultados ni subir archivos.",
+          "instructions": "Usa tus notas privadas. Marca cada punto cuando lo hayas revisado o anotado como desconocido. También puedes imprimir la lista en blanco.",
+          "labels": [
+            "Compara los nombres de las pruebas en los originales.",
+            "Distingue la fecha de extracción de la fecha de descarga.",
+            "Revisa unidades e intervalos de referencia de ambos informes.",
+            "Anota los datos que faltan o las fechas dudosas en privado.",
+            "Elige una pregunta para tu consulta."
+          ],
+          "example": "Los informes ficticios A y B no tienen fecha de extracción. Conserva las etiquetas, anota qué fechas faltan y pregunta qué muestra se tomó primero. El orden de los archivos no indica una tendencia.",
+          "limit": "Si cambian las unidades o los intervalos de referencia, anótalo para comentarlo. La lista solo indica el avance de la preparación. No interpreta resultados ni contacta con un médico.",
+          "related": "https://illia-sys.github.io/160418-product-guide/es-mydoktor.html#public-page",
+          "action": "Ver dos informes ficticios en MyDoktor",
+          "source": "web"
+        }
+      ]
     }
   ]
 }

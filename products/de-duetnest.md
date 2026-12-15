@@ -8,6 +8,30 @@ Stimmen Sie Termine, Ausgaben und Entscheidungen für Ihr Kind über zwei Hausha
 
 Im Web, auf iPhone und Android. Die Basis ist kostenlos. Premium umfasst Export, Ausgabenanalyse und die Prüfung von Terminüberschneidungen.
 
+## [Rechner für gemeinsame Kosten fürs Kind](https://illia-sys.github.io/160418-product-guide/de-child-expense-calculator.html)
+
+Teilen Sie zwei Ausgaben mit unterschiedlichen Anteilen zwischen den Eltern auf und berücksichtigen Sie bisherige Erstattungen.
+
+Beide haben je eine Rechnung in derselben Währung bezahlt. Geben Sie für beide Rechnungen den Anteil von A ein, auch wenn B bezahlt hat. Erstattungen separat eintragen. Bis zu zwei Nachkommastellen.
+
+A zahlt 90 für einen Kurs und B 160 für Ausrüstung. Auf A entfallen 45 und 96. Von den fälligen 141 hat A bereits 90 direkt und später 15 an B gezahlt. A erstattet B noch 36.
+
+Bei 60 % für beide Rechnungen blieben 45 offen. Der Anteil von A wird je Posten auf Cent gerundet, halbe Cent aufwärts. B trägt den Rest. Der Rechner nutzt Ihre Vereinbarung und berechnet keinen Unterhalt.
+
+[Ausgaben in der DuetNest-Demo ansehen](https://duetnest.com/demo/expenses)
+
+## [Kalender für das Wechselmodell](https://illia-sys.github.io/160418-product-guide/de-co-parenting-calendar.html)
+
+Vergleichen Sie Wochenwechsel, 2-2-3 und 2-2-5-5 über 14 Nächte. Ändern Sie eine Nacht und zählen Sie die Wechsel.
+
+Jedes Feld zeigt den Übernachtungsort ab Montag. Wählen Sie ein Modell und tippen Sie auf eine Nacht, um den Ort zu ändern. Erneutes Auswählen setzt Änderungen zurück.
+
+Alle Modelle ergeben sieben Nächte je Haushalt. Zwischen 14 Nächten liegen 13 Übergänge. Beim Wochenmodell wechselt das Kind einmal, bei 2-2-3 fünfmal und bei 2-2-5-5 viermal. Im letzten Modell bleiben Montag und Dienstag bei A, Mittwoch und Donnerstag bei B. Die Wochenenden wechseln.
+
+Legen Sie im Wochenmodell den ersten Mittwoch zu B. Nun sind es sechs und acht Nächte und drei Wechsel statt einem. Der folgende Montag zählt nicht mit. Abholzeiten separat vereinbaren. Das Beispiel ist eine Planungshilfe und keine Empfehlung für eine Betreuungsregelung.
+
+[DuetNest für iPhone im US-App Store ansehen](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
+
 **Für wen eignet sich das?** · Für Eltern, die einen gemeinsamen Plan, Kostenanteile und Erstattungen im Blick behalten möchten.
 
 Für eine einzelne Rechnung reicht oft ein Rechner. Überweisen Sie separat und prüfen Sie das benötigte Berichtsformat.

@@ -15,7 +15,17 @@ How six products work, when to use them and where their limits are. This is a fi
 | [VoltyShare](products/voltyshare.md) | Find public charging points and request access to privately offered chargers or parking spaces. | Web and mobile. Check the operator or host for local coverage, pricing and current access. |
 | [Aveliva](products/aveliva.md) | Let clients book a barber or beauty appointment from a link and help providers manage their calendar and repeat visits. | Public Ukrainian-language booking site and directory. Check the active provider listing for local services and times. |
 | [Postcard Bay: Solitaire](products/postcard-bay.md) | Play short TriPeaks solitaire levels, deliver letters and collect stamps in a seaside story. | iPhone and Android. The opening 30 levels are free. A single optional purchase unlocks the full game. |
-| [MyDoktor.ai](products/mydoktor.md) | A limited iPhone beta for men preparing a focused summary for a conversation with a clinician. | Controlled TestFlight beta. Participation and device eligibility must be checked on the official site. |
+| [MyDoktor.ai](products/mydoktor.md) | Compare two fictional lab reports and prepare a short list of questions for a doctor visit. | Try the website example without an account. The iOS beta requires an available TestFlight invitation. |
+
+## Interactive tools
+
+- [Child expense split calculator](https://illia-sys.github.io/160418-product-guide/child-expense-calculator.html) · DuetNest
+- [Co-parenting calendar for two homes](https://illia-sys.github.io/160418-product-guide/co-parenting-calendar.html) · DuetNest
+- [Check a poker session ledger line by line](https://illia-sys.github.io/160418-product-guide/session-ledger-check.html) · Balnceo
+- [EV charging time calculator](https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html) · VoltyShare
+- [Salon appointment planner with a break](https://illia-sys.github.io/160418-product-guide/appointment-planner.html) · Aveliva
+- [TriPeaks Solitaire practice moves](https://illia-sys.github.io/160418-product-guide/tripeaks-practice.html) · Postcard Bay: Solitaire
+- [Doctor visit checklist for two lab reports](https://illia-sys.github.io/160418-product-guide/doctor-visit-checklist.html) · MyDoktor.ai
 
 ## Work through an example
 
@@ -24,7 +34,7 @@ How six products work, when to use them and where their limits are. This is a fi
 - [Plan a charging stop](products/voltyshare.md). Distinguish power from energy and a request from a confirmation.
 - [Check an appointment gap](products/aveliva.md). Account for preparation and cleanup between visits.
 - [Understand TriPeaks](products/postcard-bay.md). Follow the top card through a sequence of moves.
-- [Check beta eligibility](products/mydoktor.md). Understand the boundary between preparing a brief and clinical review.
+- [Prepare for a doctor visit](products/mydoktor.md). Compare fictional reports and check what the public demo covers.
 
 ## Questions by product
 
@@ -91,12 +101,12 @@ How six products work, when to use them and where their limits are. This is a fi
 - [What does a clinician-ready brief do?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#review)
 - [How do I organize a timeline before a doctor appointment?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#timeline)
 - [Do I need to enter health details on the public website?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#public-page)
-- [Does preparing a brief automatically send it to a clinician?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#handoff)
+- [Does a completed demo mean a clinician has seen my brief?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#handoff)
 - [Who reviews an AI-assisted visit summary?](https://illia-sys.github.io/160418-product-guide/mydoktor.html#ai-role)
 
 ## Localized guides
 
-Each edition has six product articles, the same 48 questions, six worked examples and five local calculators. The languages below refer to this guide. Check the linked product for actual app languages and availability.
+Each edition has six product articles, 48 questions, six worked examples, five inline calculators and seven standalone interactive tools. The languages below refer to this guide. Check the linked product for actual app languages and availability.
 
 - [English](https://illia-sys.github.io/160418-product-guide/) · [Examples](https://illia-sys.github.io/160418-product-guide/examples.html) · [JSON](https://illia-sys.github.io/160418-product-guide/catalog.json)
 - [Українська](https://illia-sys.github.io/160418-product-guide/uk-index.html) · [Examples](https://illia-sys.github.io/160418-product-guide/uk.html) · [JSON](https://illia-sys.github.io/160418-product-guide/catalog-uk.json)
@@ -108,6 +118,6 @@ Each edition has six product articles, the same 48 questions, six worked example
 
 [Download the catalog](docs/catalog.json) for 48 questions with answers, examples, limitations and evidence. Each question has a stable ID within its product. The evidence keys resolve to that product’s sources. The date is the editorial review date. Actual availability and prices can vary.
 
-To read the static website locally, open [docs/index.html](docs/index.html) from a downloaded copy. Five small calculators run entirely in the browser without transmitting inputs. These are original teaching examples. They make no changes to a real account and do not expose the internal implementation of the apps.
+To read the static website locally, open [docs/index.html](docs/index.html) from a downloaded copy. The tools run entirely in the browser without transmitting inputs. These are original teaching examples. They make no changes to a real account and do not expose the internal implementation of the apps.
 
 [How to maintain and verify the guide](MAINTAINING.md) · [Citation metadata](CITATION.cff)

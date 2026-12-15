@@ -8,6 +8,18 @@ Znajdź publiczną stację lub poproś o dostęp do prywatnej ładowarki albo mi
 
 Wersja internetowa i mobilna. Zasięg, ceny i dostęp potwierdza operator lub właściciel.
 
+## [Kalkulator czasu ładowania samochodu elektrycznego](https://illia-sys.github.io/160418-product-guide/pl-ev-charging-time-calculator.html)
+
+Oszacuj czas ładowania na podstawie pojemności akumulatora, poziomu naładowania i mocy. Sprawdź, czy wystarczy czasu na postoju.
+
+Podaj pojemność użytkową i limit auta dla tego złącza. Sprawność określa, jaka część energii trafia do akumulatora. W przykładzie to 90%.
+
+Zmiana z 20% do 80% przy 60 kWh wymaga 36 kWh w akumulatorze. Przy sprawności 90% trzeba pobrać 40 kWh. Niższy limit to 7 kW. Wynik 40 ÷ 7 × 60 zaokrąglamy w górę do 343 minut. Brakuje 43 minut postoju.
+
+Zmień limit auta na 3,5 kW. Teraz potrzeba 686 minut. Rzeczywista moc może spadać. Sprawdź zasady dostępu i czas postoju u operatora lub gospodarza.
+
+[Otwórz mapę VoltyShare](https://www.voltyshare.com/)
+
 **Dla kogo** · Dla kierowców sprawdzających złącza i godziny oraz właścicieli uzgadniających dostęp.
 
 Aktualny stan złącza najlepiej sprawdzić u operatora. Punkt na mapie nie gwarantuje miejsca.

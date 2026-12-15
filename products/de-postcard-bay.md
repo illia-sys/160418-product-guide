@@ -8,6 +8,18 @@ Spielen Sie kurze Runden, stellen Sie Briefe zu und sammeln Sie Briefmarken in e
 
 iPhone und Android. Die ersten 30 Level sind kostenlos. Ein einmaliger Kauf schaltet das gesamte Spiel frei.
 
+## [TriPeaks Solitär üben](https://illia-sys.github.io/160418-product-guide/de-tripeaks-practice.html)
+
+Welcher Zug ermöglicht die längere Folge? Testen Sie drei kurze Aufgaben mit offenen Karten und nehmen Sie Züge zurück.
+
+Beginnen Sie mit der angezeigten Zahl. Wählen Sie eine unbenutzte Zahl, die genau eins höher oder niedriger ist. Bilden Sie die längste Folge. Es gibt keine verdeckten Karten, Farben oder Nachziehkarten.
+
+Auf die 7 passen 6 und 8. Nach der 8 ist weder eine 7 noch eine 9 übrig. Nach der 6 folgen 5 und 4. Das ergibt drei Züge statt einem.
+
+Probieren Sie die nächste Aufgabe. Manchmal ist aufwärts besser. Im Spiel kann ein Zug eine Karte aufdecken und so den besten Weg ändern.
+
+[Postcard Bay entdecken](https://160418.com/postcard-bay)
+
 **Für wen eignet sich das?** · Für alle, die allein, in Ruhe und ohne Internet spielen möchten.
 
 Für Mehrspielerwettbewerbe oder ausschließlich kostenlose Level eignet sich ein anderes Spiel.

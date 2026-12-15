@@ -205,7 +205,52 @@
       ],
       "example_tool": "split",
       "topic": "Co-parenting app for shared expenses and calendars",
-      "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/duetnest.html",
+      "worksheets": [
+        {
+          "key": "duetnest",
+          "slug": "child-expense-calculator",
+          "title": "Child expense split calculator",
+          "url": "https://illia-sys.github.io/160418-product-guide/child-expense-calculator.html",
+          "description": "Split two child expenses between co-parents, use a different percentage for each and subtract money already reimbursed.",
+          "instructions": "Each adult paid one bill in the same currency. Enter A’s agreed share of each bill, even the one B paid. Enter repayments separately. Use up to two decimal places.",
+          "labels": [
+            "Bill paid by A",
+            "A’s share of it (%)",
+            "Bill paid by B",
+            "A’s share of it (%)",
+            "Already paid A → B",
+            "Already paid B → A"
+          ],
+          "example": "A paid 90 for a class and B paid 160 for equipment. A’s shares are 45 and 96. Of the 141 due, A covered 90 directly and later paid B another 15. That leaves 36 for A to reimburse B.",
+          "limit": "Applying 60% to both bills would leave 45 instead. Round A’s share on each line to the nearest cent, half up. B covers the remainder. This uses your agreement and cannot determine child support.",
+          "related": "https://illia-sys.github.io/160418-product-guide/duetnest.html#different-shares",
+          "action": "Try the DuetNest expense demo",
+          "source": "demo"
+        },
+        {
+          "key": "calendar",
+          "slug": "co-parenting-calendar",
+          "title": "Co-parenting calendar for two homes",
+          "url": "https://illia-sys.github.io/160418-product-guide/co-parenting-calendar.html",
+          "description": "Compare alternating weeks, 2-2-3 and 2-2-5-5 schedules over 14 nights. Change a single night to see which handovers move.",
+          "instructions": "Each cell shows where the child sleeps, starting on Monday. Choose a pattern, then select a night to switch homes. Choosing a pattern again clears changes.",
+          "labels": [
+            "Mon Tue Wed Thu Fri Sat Sun",
+            "Week",
+            "Nights",
+            "Changes",
+            "Swap A and B",
+            "Choose a schedule",
+            "Switch home"
+          ],
+          "example": "All three examples give each home seven nights. Across the 13 boundaries shown, alternating weeks have one change, 2-2-3 has five and 2-2-5-5 has four. In 2-2-5-5, A keeps Monday and Tuesday, B keeps Wednesday and Thursday, and weekends alternate.",
+          "limit": "On alternating weeks, switch the first Wednesday to B. The totals become six and eight, with three changes instead of one. The next Monday is outside the count. Agree on pickup times separately. This is a planning example, not a custody recommendation.",
+          "related": "https://illia-sys.github.io/160418-product-guide/duetnest.html#two-week-calendar",
+          "action": "See DuetNest for iPhone on the US App Store",
+          "source": "ios"
+        }
+      ]
     },
     {
       "slug": "balnceo",
@@ -347,7 +392,30 @@
       ],
       "example_tool": "ledger",
       "topic": "Poker bankroll tracker and home game records for adults",
-      "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/balnceo.html",
+      "worksheets": [
+        {
+          "key": "balnceo",
+          "slug": "session-ledger-check",
+          "title": "Check a poker session ledger line by line",
+          "url": "https://illia-sys.github.io/160418-product-guide/session-ledger-check.html",
+          "description": "Spot errors that cancel each other out in a group total. Compare three anonymous closing amounts with their original records.",
+          "instructions": "For adults. Use the same units throughout. Pair each original with its recorded amount. Enter zero in both fields for an unused row.",
+          "labels": [
+            "A · Original",
+            "A · Recorded",
+            "B · Original",
+            "B · Recorded",
+            "C · Original",
+            "C · Recorded"
+          ],
+          "example": "The originals show 80 and 120. The ledger shows 90 and 110. Both totals are 200. Line A is 10 too high and B is 10 too low. Compare the records before closing.",
+          "limit": "Correct A alone and the total is now 10 short. Check both lines independently. Matching amounts cannot verify identity, duplicates or payment. This checker moves no money.",
+          "related": "https://illia-sys.github.io/160418-product-guide/balnceo.html#check-lines",
+          "action": "Read the Balnceo room guide",
+          "source": "host"
+        }
+      ]
     },
     {
       "slug": "voltyshare",
@@ -479,7 +547,31 @@
       ],
       "example_tool": "energy",
       "topic": "Electric vehicle charging map and private parking",
-      "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/voltyshare.html",
+      "worksheets": [
+        {
+          "key": "voltyshare",
+          "slug": "ev-charging-time-calculator",
+          "title": "EV charging time calculator",
+          "url": "https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html",
+          "description": "Estimate how long a charging stop takes from battery capacity, charge levels and power. Compare it with your parking time.",
+          "instructions": "Use usable capacity and the vehicle limit for this connection. Enter the assumed share of input energy that reaches the battery. The example uses 90%.",
+          "labels": [
+            "Usable capacity (kWh)",
+            "Start (%)",
+            "Target (%)",
+            "Charger (kW)",
+            "Vehicle limit (kW)",
+            "Efficiency (%)",
+            "Parking time (min)"
+          ],
+          "example": "Going from 20% to 80% of 60 kWh needs 36 kWh in the battery. At 90% efficiency the input is 40 kWh. The slower limit is 7 kW. Round 40 ÷ 7 × 60 up to 343 minutes, 43 more than the parking window.",
+          "limit": "Try lowering the vehicle limit to 3.5 kW. The same stop now takes 686 minutes. Real power can fall during a session. Check access and time restrictions with the operator or host.",
+          "related": "https://illia-sys.github.io/160418-product-guide/voltyshare.html#charging-time",
+          "action": "Explore the VoltyShare map",
+          "source": "map"
+        }
+      ]
     },
     {
       "slug": "aveliva",
@@ -608,7 +700,30 @@
       ],
       "example_tool": "gap",
       "topic": "Online booking system for barbers and beauty salons",
-      "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/aveliva.html",
+      "worksheets": [
+        {
+          "key": "aveliva",
+          "slug": "appointment-planner",
+          "title": "Salon appointment planner with a break",
+          "url": "https://illia-sys.github.io/160418-product-guide/appointment-planner.html",
+          "description": "How many visits fit in one shift? Get start times that leave room for cleanup and a fixed break.",
+          "instructions": "Use one workspace and one day. Include setup in the service time. Reserve cleanup after every visit, including the last. Set break length to zero to skip it.",
+          "labels": [
+            "Start",
+            "End",
+            "Break starts",
+            "Break (min)",
+            "Service (min)",
+            "Cleanup (min)"
+          ],
+          "example": "From 09:00 to 13:00 with a break from 10:30 to 11:00, the two blocks last 90 and 120 minutes. A 35-minute service plus 10 minutes of cleanup fits twice in each block.",
+          "limit": "Move the break to 10:20. You still have 210 minutes, but only one visit fits before the break and two after it. Spare minutes on opposite sides cannot be combined. Confirm actual times with the provider.",
+          "related": "https://illia-sys.github.io/160418-product-guide/aveliva.html#service-length",
+          "action": "See online booking at Aveliva",
+          "source": "web"
+        }
+      ]
     },
     {
       "slug": "postcard-bay",
@@ -730,24 +845,45 @@
       ],
       "example_tool": null,
       "topic": "Offline TriPeaks solitaire without ads or a timer",
-      "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html"
+      "url": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html",
+      "worksheets": [
+        {
+          "key": "postcard-bay",
+          "slug": "tripeaks-practice",
+          "title": "TriPeaks Solitaire practice moves",
+          "url": "https://illia-sys.github.io/160418-product-guide/tripeaks-practice.html",
+          "description": "Which move leaves a longer chain? Test three short sequences of visible ranks and undo a choice to compare paths.",
+          "instructions": "Start at the number shown. Pick an unused number exactly one higher or lower. Try to make the longest chain. No hidden cards, suits or draws in this exercise.",
+          "labels": [
+            "Undo",
+            "Next set",
+            "Starting rank",
+            "Available ranks"
+          ],
+          "example": "From 7, both 6 and 8 are legal. After 8 there is no unused 7 or 9. After 6 you can take 5 and then 4. Three moves beat one.",
+          "limit": "Try the next set. Sometimes going up is better. In an actual level, a move can expose a new card, so the best path can change.",
+          "related": "https://illia-sys.github.io/160418-product-guide/postcard-bay.html#choice",
+          "action": "Discover Postcard Bay",
+          "source": "play"
+        }
+      ]
     },
     {
       "slug": "mydoktor",
       "name": "MyDoktor.ai",
-      "category": "Controlled beta",
-      "summary": "A limited iPhone beta for men preparing a focused summary for a conversation with a clinician.",
-      "access": "Controlled TestFlight beta. Participation and device eligibility must be checked on the official site.",
-      "good_fit": "A beta participant wants to organize information before a clinician reviews it.",
+      "category": "Public demo and iOS beta",
+      "summary": "Compare two fictional lab reports and prepare a short list of questions for a doctor visit.",
+      "access": "Try the website example without an account. The iOS beta requires an available TestFlight invitation.",
+      "good_fit": "You want to organize a few questions and check them against the original documents.",
       "alternative": "For diagnosis, treatment decisions, or urgent care, contact an appropriate clinical service. This beta cannot substitute for a clinician.",
       "steps": [
-        "Check the current beta conditions on the official website.",
-        "Use the private product flow to organize the information you intend to discuss.",
-        "Review the brief and decide whether to initiate a clinician handoff."
+        "Open the example with fictional reports on the official site.",
+        "Select an item and compare its units and dates in both reports.",
+        "Review the brief for missing context and choose a question to discuss."
       ],
       "sources": {
         "web": {
-          "title": "Official beta and limitations",
+          "title": "Public demo and beta access",
           "url": "https://mydoktor.ai/",
           "checked": "2026-12-15"
         },
@@ -773,8 +909,8 @@
         {
           "id": "review",
           "question": "What does a clinician-ready brief do?",
-          "answer": "It organizes the information a participant wants to discuss. The participant chooses whether to initiate a handoff. Clinical decisions remain with a clinician.",
-          "example": "A participant can review the summary for missing context before choosing whether to share it in the intended workflow.",
+          "answer": "It organizes the information a participant wants to discuss. Review the draft against the original records. Clinical decisions remain with a clinician.",
+          "example": "A participant can review the summary for missing context before the appointment.",
           "limit": "Keep health information out of public repositories and issue trackers. The brief does not provide a diagnosis or emergency care.",
           "evidence": [
             "web"
@@ -795,7 +931,7 @@
         {
           "id": "public-page",
           "question": "Do I need to enter health details on the public website?",
-          "answer": "No. The public site explains the beta and links to TestFlight. The product describes a separate private start inside the beta.",
+          "answer": "No. The demo uses two fictional reports. You can switch markers and inspect the sample brief without an account or an upload.",
           "example": "To check access, read the beta conditions. Leave personal history, photos and documents out of public comments and access requests.",
           "limit": "This guide has no medical intake. A public web page is unsuitable for discussing an individual case.",
           "evidence": [
@@ -805,9 +941,9 @@
         },
         {
           "id": "handoff",
-          "question": "Does preparing a brief automatically send it to a clinician?",
-          "answer": "The official beta page describes separate steps for preparation and sharing. The participant reviews the handoff and makes an explicit choice before sending it onward.",
-          "example": "Having a draft ready and requesting a review are different states. Check the intended handoff in the beta before acting.",
+          "question": "Does a completed demo mean a clinician has seen my brief?",
+          "answer": "No. The public example shows how a brief is organized. It does not request a consultation.",
+          "example": "If you want to discuss an actual report, check the private channel your clinician accepts.",
           "limit": "Do not assume that a clinician has received or reviewed a draft, or that a response will arrive within a particular time.",
           "evidence": [
             "web"
@@ -827,8 +963,30 @@
         }
       ],
       "example_tool": null,
-      "topic": "Preparing a private brief for a doctor visit on iPhone",
-      "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html"
+      "topic": "Compare two sample lab reports before a doctor visit",
+      "url": "https://illia-sys.github.io/160418-product-guide/mydoktor.html",
+      "worksheets": [
+        {
+          "key": "mydoktor",
+          "slug": "doctor-visit-checklist",
+          "title": "Doctor visit checklist for two lab reports",
+          "url": "https://illia-sys.github.io/160418-product-guide/doctor-visit-checklist.html",
+          "description": "Prepare a question for your appointment. Check dates, units and missing context without entering results or uploading files.",
+          "instructions": "Use these prompts with your own private notes. Tick a box when you have checked an item or marked it as unknown. You can also print a blank copy.",
+          "labels": [
+            "Match the test name on both originals.",
+            "Check collection dates separately from download dates.",
+            "Compare the units and reference intervals shown on each report.",
+            "Mark missing details or uncertain dates in your private notes.",
+            "Choose one question to discuss with your clinician."
+          ],
+          "example": "Two sample reports are called A and B. Neither shows a collection date. Keep the labels, flag the missing dates and ask which report came first. File order alone cannot establish a trend.",
+          "limit": "If units or reference intervals differ, flag the difference for discussion. A completed list only tracks preparation. It cannot interpret results or contact a clinician.",
+          "related": "https://illia-sys.github.io/160418-product-guide/mydoktor.html#public-page",
+          "action": "Explore two fictional reports on MyDoktor",
+          "source": "web"
+        }
+      ]
     }
   ]
 }

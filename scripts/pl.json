@@ -358,19 +358,19 @@
     }
   },
   "mydoktor": {
-    "category": "Zamknięta beta",
-    "topic": "Przygotowanie notatki na wizytę u lekarza na iPhonie",
-    "summary": "Mężczyźni uczestniczący w testach mogą przygotować zwięzły opis do rozmowy z lekarzem.",
-    "access": "Ograniczona beta w TestFlight. Sprawdź warunki udziału i zgodność urządzenia na stronie.",
+    "category": "Demo i beta na iOS",
+    "topic": "Jak porównać dwa przykładowe wyniki badań przed wizytą u lekarza",
+    "summary": "Porównaj dwa fikcyjne raporty i ułóż krótką listę pytań do lekarza.",
+    "access": "Demo na stronie działa bez konta. Wersja beta na iOS wymaga zaproszenia w TestFlight.",
     "good_fit": "Dla uczestników porządkujących informacje przed konsultacją.",
     "alternative": "W sprawach diagnozy, leczenia lub pilnej pomocy skorzystaj z właściwej opieki medycznej.",
     "steps": [
-      "Sprawdź zasady udziału.",
-      "Uporządkuj informacje w prywatnej części aplikacji.",
-      "Przejrzyj opis i zdecyduj, czy go przekazać lekarzowi."
+      "Otwórz przykład z fikcyjnymi wynikami.",
+      "Wybierz parametr i sprawdź jednostki oraz daty w obu raportach.",
+      "Przejrzyj podsumowanie i wybierz pytanie do omówienia."
     ],
     "sources": {
-      "web": "Zasady i ograniczenia",
+      "web": "Demo i dostęp do wersji beta",
       "studio": "Produkty studia"
     },
     "questions": {
@@ -394,14 +394,14 @@
       ],
       "public-page": [
         "Czy na publicznej stronie podaje się dane zdrowotne?",
-        "Nie. Strona opisuje testy i prowadzi do TestFlight. Prywatna część zaczyna się w aplikacji.",
+        "Nie. Możesz zmieniać parametry i przeglądać fikcyjne raporty bez konta i przesyłania plików.",
         "Sprawdź dostęp bez przekazywania zdjęć i dokumentów.",
         "Nie omawiaj osobistej sytuacji w publicznych komentarzach."
       ],
       "handoff": [
-        "Czy szkic trafia automatycznie do lekarza?",
-        "Po przejrzeniu treści trzeba osobno zdecydować o przekazaniu.",
-        "Gotowa notatka i wysłana prośba to różne etapy.",
+        "Czy po obejrzeniu przykładu lekarz dostanie moją notatkę?",
+        "Nie. Przykład pokazuje układ notatki. Nie jest to prośba o konsultację.",
+        "Aby omówić swój wynik, zapytaj lekarza o bezpieczny sposób przekazania go.",
         "Szkic nie potwierdza odbioru ani terminu odpowiedzi."
       ],
       "ai-role": [

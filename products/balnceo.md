@@ -8,6 +8,18 @@ Keep a personal poker session history or reconcile a private group’s records a
 
 Web, iPhone and Android for adults. Free rooms are available for up to six players. Host Pro supports up to twelve.
 
+## [Check a poker session ledger line by line](https://illia-sys.github.io/160418-product-guide/session-ledger-check.html)
+
+Spot errors that cancel each other out in a group total. Compare three anonymous closing amounts with their original records.
+
+For adults. Use the same units throughout. Pair each original with its recorded amount. Enter zero in both fields for an unused row.
+
+The originals show 80 and 120. The ledger shows 90 and 110. Both totals are 200. Line A is 10 too high and B is 10 too low. Compare the records before closing.
+
+Correct A alone and the total is now 10 short. Check both lines independently. Matching amounts cannot verify identity, duplicates or payment. This checker moves no money.
+
+[Read the Balnceo room guide](https://balnceo.com/home-game-tracker)
+
 **When it fits** · An adult organizer wants to reconcile recorded contributions, approved exits and final balances, or an individual wants their own session log.
 
 Use a different service for moving money. Balnceo does not run games, accept wagers or hold funds. Check the applicable age and location restrictions.
