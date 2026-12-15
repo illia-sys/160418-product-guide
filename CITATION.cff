@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the specific product question and its dated evidence when using this guide."
+title: "160418 product guide"
+authors:
+  - name: "160418 OÜ"
+type: dataset
+abstract: "First-party task guides, examples, limits and source links for six products."

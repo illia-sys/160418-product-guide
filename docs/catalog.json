@@ -1,0 +1,499 @@
+{
+  "format_version": 1,
+  "publisher": "160418 OÜ",
+  "publisher_url": "https://160418.com/",
+  "reviewed": "2026-12-15",
+  "scope": "First-party product information. Examples use fictional data.",
+  "products": [
+    {
+      "slug": "duetnest",
+      "name": "DuetNest",
+      "category": "Family coordination",
+      "summary": "Share a child’s schedule, expenses and decisions across two homes. Each adult keeps their own account.",
+      "access": "Web, iPhone and Android. A free family space covers the basics. Premium adds record exports, expense analysis and schedule conflict checks.",
+      "good_fit": "Two adults want to see the same plan, agree how to split costs and record reimbursements.",
+      "alternative": "For one occasional shared bill, a simple calculation may suffice. Use a separate payment method for transfers. If a specific record format is required, check it before choosing a tool.",
+      "steps": [
+        "Open the expense demo with fictional records. Compare each adult’s contribution with their agreed share.",
+        "Start a family space, enter one shared cost and invite the second adult when ready.",
+        "Review the receipt and split together. After a real reimbursement happens elsewhere, record it once.",
+        "If you need a portable record, check the available export and the current Premium offer."
+      ],
+      "sources": {
+        "demo": {
+          "title": "Try the expense demo",
+          "url": "https://duetnest.com/demo/expenses",
+          "checked": "2026-12-15"
+        },
+        "balance": {
+          "title": "Check the sample balance",
+          "url": "https://duetnest.com/demo/balance",
+          "checked": "2026-12-15"
+        },
+        "guide": {
+          "title": "Expense tracking and Premium",
+          "url": "https://duetnest.com/child-expense-tracker",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · US",
+          "url": "https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=app.duetnest.mobile",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Studio case study",
+          "url": "https://160418.com/work/duetnest",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "split-costs",
+          "question": "We spent $510 between two homes. Why is only $15 left to settle?",
+          "answer": "Each parent’s half is $255. Compare what each paid with their own share. The difference between the two contributions is twice the transfer needed to make them equal.",
+          "example": "Olena paid $85 for supplies, $65 for groceries and $90 for a jacket. Max paid $120 for a visit and $150 for lessons. Moving $15 from Olena to Max leaves both with a net cost of $255.",
+          "limit": "Use one currency and the agreed split for each item. This example assumes no prior reimbursements.",
+          "evidence": [
+            "demo",
+            "balance",
+            "guide"
+          ]
+        },
+        {
+          "id": "different-shares",
+          "question": "Can school and sports costs use different percentages?",
+          "answer": "DuetNest lets the adults choose a percentage for an individual expense. Calculate each person’s share on each line before adding the shares together.",
+          "example": "Alex owes 60% of an $80 class and half of a $40 kit. Alex’s total share is $68. If Alex already paid for the class and Jo bought the kit, Jo owes Alex $12.",
+          "limit": "A single percentage applied to the grand total can give the wrong answer when categories differ. The adults supply the agreement.",
+          "evidence": [
+            "guide"
+          ]
+        },
+        {
+          "id": "partial-repayment",
+          "question": "How do we record a partial reimbursement?",
+          "answer": "Record the original cost once. Record a reimbursement separately after the transfer takes place. That keeps the original expense total intact.",
+          "example": "One parent covered an $80 expense. At 50/50 the other parent owes $40. After a $25 reimbursement, $15 remains. The total expense is still $80.",
+          "limit": "DuetNest records a payment made elsewhere. Recording it does not move money or prove a bank transfer cleared.",
+          "evidence": [
+            "guide"
+          ]
+        },
+        {
+          "id": "one-subscription",
+          "question": "Do both parents need to buy Premium?",
+          "answer": "One Premium subscription covers adults in the same subscribed family space. Each person signs in separately. The shared calendar and basic expense tracking are available on the free plan.",
+          "example": "The first adult starts on the web and invites the second. If the family later needs exports, one adult checks the price in the mobile app using the same account.",
+          "limit": "This entitlement applies inside DuetNest. Two unrelated family spaces or shared store credentials are outside this example. Check local pricing and renewal terms in the store.",
+          "evidence": [
+            "guide",
+            "ios",
+            "android"
+          ]
+        },
+        {
+          "id": "private-entries",
+          "question": "Can I keep my own expenses separate from shared child costs?",
+          "answer": "The iPhone listing describes personal finance entries as private until shared. A person can choose which expense to copy into the shared family space.",
+          "example": "Leave a personal purchase in the personal ledger. Share just the joint school cost after reviewing the amount and the attachment.",
+          "limit": "A photo can carry unrelated details. Check it before sharing, and verify availability of personal finance features on your device.",
+          "evidence": [
+            "ios",
+            "guide"
+          ]
+        },
+        {
+          "id": "report",
+          "question": "How should we check an expense report before sharing it?",
+          "answer": "Premium offers exports. Compare the selected period, amounts, payment records and remaining balance with the entries the adults reviewed.",
+          "example": "For the $510 example, confirm five expenses and a $15 outstanding balance before reimbursement. After reimbursement the expense total stays $510 while the balance becomes zero.",
+          "limit": "Check what the recipient actually needs and remove unrelated information. A report alone cannot guarantee acceptance by a court, mediator or tax authority.",
+          "evidence": [
+            "guide",
+            "ios",
+            "balance"
+          ]
+        },
+        {
+          "id": "handover",
+          "question": "Can we change one pickup without rewriting the whole week?",
+          "answer": "Use the shared calendar for repeating events and check whether you are editing one event or the upcoming series. A handover proposal can be reviewed in My Week.",
+          "example": "The normal pickup is Friday at 17:00. This week only, practice finishes at 18:00. Change the relevant occurrence and check next Friday separately.",
+          "limit": "Confirm the other adult has seen and accepted a change. A calendar entry alone cannot establish agreement.",
+          "evidence": [
+            "ios",
+            "android"
+          ]
+        }
+      ],
+      "example_tool": "split"
+    },
+    {
+      "slug": "balnceo",
+      "name": "Balnceo",
+      "category": "Session records",
+      "summary": "Keep a personal poker session history or reconcile a private group’s records after a session.",
+      "access": "Web, iPhone and Android for adults. Free rooms are available for up to six players. Host Pro supports up to twelve.",
+      "good_fit": "An adult organizer wants to reconcile recorded contributions, approved exits and final balances, or an individual wants their own session log.",
+      "alternative": "Use a different service for moving money. Balnceo does not run games, accept wagers or hold funds. Check the applicable age and location restrictions.",
+      "steps": [
+        "Choose a personal entry or a shared room according to whose records need to agree.",
+        "Review approved entries and exits and check the final amount for every participant.",
+        "Resolve discrepancies before closing the room. Record any settlement separately from the accounting summary."
+      ],
+      "sources": {
+        "host": {
+          "title": "Room and settlement guide",
+          "url": "https://balnceo.com/home-game-tracker",
+          "checked": "2026-12-15"
+        },
+        "plans": {
+          "title": "Official plan comparison",
+          "url": "https://balnceo.com/pricing",
+          "checked": "2026-12-15"
+        },
+        "personal": {
+          "title": "Personal record guide",
+          "url": "https://balnceo.com/poker-bankroll-tracker",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · US",
+          "url": "https://apps.apple.com/us/app/balnceo-poker-bankroll-tracker/id6784598279",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.balnceo.app",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "close",
+          "question": "Why should a closed group ledger add up to zero?",
+          "answer": "In a closed example with no outside adjustments, every unit entered should appear in recorded exits or final amounts. Subtract the total entered from the total accounted for.",
+          "example": "The group recorded 300 units entering. Earlier exits total 75 and final remaining amounts total 225. The difference is zero. If the final count is 220, five units are missing.",
+          "limit": "Zero is an arithmetic check only. Two offsetting entry errors can still hide a mistake. An earlier exit must not appear again in the final count.",
+          "evidence": [
+            "host",
+            "android"
+          ]
+        },
+        {
+          "id": "room-size",
+          "question": "Does an individual upgrade cover a group of eight?",
+          "answer": "The pricing page lists up to six places for both Free and Individual Pro. Host Pro is the plan listed for larger rooms up to twelve, with additional host controls.",
+          "example": "Eight adults need a shared record. Check the organizer’s room limit and whether another person needs co-host access before anyone upgrades.",
+          "limit": "A larger room alone gives no reason for every participant to buy a personal analytics subscription. Check current regional plan availability.",
+          "evidence": [
+            "plans",
+            "android"
+          ]
+        },
+        {
+          "id": "personal-or-room",
+          "question": "When is a personal log enough?",
+          "answer": "A personal log records one person’s results over time. A shared room gives an organizer a common record of group entries and balances.",
+          "example": "For a personal history, record one session and its context. If several adults disagree about a shared total, inspect the room entries instead of comparing unrelated private histories.",
+          "limit": "A personal result cannot establish what everyone else recorded. Decide which record is authoritative before calculating totals.",
+          "evidence": [
+            "personal",
+            "host"
+          ]
+        },
+        {
+          "id": "money",
+          "question": "Does finalizing a room pay the participants?",
+          "answer": "No. Finalization records obligations. Any payment happens outside Balnceo.",
+          "example": "A completed summary and an outstanding balance can both be correct. Keep the external payment confirmation separate from the record of what was owed.",
+          "limit": "Do not treat a shared result screen as a payment receipt or a bank statement.",
+          "evidence": [
+            "host",
+            "android",
+            "ios"
+          ]
+        }
+      ],
+      "example_tool": "ledger"
+    },
+    {
+      "slug": "voltyshare",
+      "name": "VoltyShare",
+      "category": "EV charging & parking",
+      "summary": "Find public charging points and request access to privately offered chargers or parking spaces.",
+      "access": "Web and mobile. Check the operator or host for local coverage, pricing and current access.",
+      "good_fit": "Drivers need connector and access details, or a host wants to coordinate a particular time and place.",
+      "alternative": "A live network operator is the better source for real-time connector availability. A map result alone cannot guarantee access.",
+      "steps": [
+        "Search a city or map area. Check connector type, listed power, hours and cost.",
+        "For a public point, verify current conditions with the operator. For private access, submit a request to the host.",
+        "Confirm the time and access instructions before departure. Keep a backup if availability is uncertain."
+      ],
+      "sources": {
+        "map": {
+          "title": "Open VoltyShare",
+          "url": "https://www.voltyshare.com/",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · Ukraine",
+          "url": "https://apps.apple.com/ua/app/voltyshare-ev-charging-map/id6784975244",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Studio case study",
+          "url": "https://160418.com/work/voltyshare",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "directory",
+          "question": "A station is on the map. Is it available now?",
+          "answer": "A directory entry can help identify a location and its listed connector. A previously loaded point can remain visible when connectivity drops. Check the date and the current operator status.",
+          "example": "A listing saved yesterday shows two connectors. With no live status today, the number free right now is unknown.",
+          "limit": "Treat missing information as unknown. A cached listing is insufficient to promise current availability or pricing.",
+          "evidence": [
+            "ios",
+            "map"
+          ]
+        },
+        {
+          "id": "request",
+          "question": "When is a private charging request confirmed?",
+          "answer": "A driver sends a request. The host’s confirmation is a separate step. VoltyShare describes the exact private address as hidden until confirmation.",
+          "example": "A driver requests 14:00 to 16:00. If the host proposes 16:30, agree on the revised time and check the confirmed details before travelling.",
+          "limit": "A sent request or an approximate pin is insufficient. Do not publish a private host’s address.",
+          "evidence": [
+            "map",
+            "ios"
+          ]
+        },
+        {
+          "id": "power",
+          "question": "How much energy could a two-hour stop provide?",
+          "answer": "For a planning estimate, multiply constant input power in kW by time in hours. The result is energy in kWh. A listed maximum is only one input to the estimate.",
+          "example": "At a constant 7 kW for two hours, the ideal input is 14 kWh. At 3.5 kW for the same period, it is 7 kWh.",
+          "limit": "This independent arithmetic omits charging losses, interruptions and power changes. Confirm compatibility and actual conditions. It cannot predict range or guarantee the energy added to a battery.",
+          "evidence": [
+            "ios",
+            "map"
+          ]
+        },
+        {
+          "id": "host-listing",
+          "question": "What details should a private host prepare?",
+          "answer": "Describe the parking or charging offer, connector where relevant, price, access hours and the conditions a driver needs to understand before requesting time.",
+          "example": "For a parking-only listing, state clearly that charging is unavailable. For a charger, include its connector and when it can be accessed.",
+          "limit": "Share private access instructions only with the intended guest after the booking is confirmed. The service does not sell electricity.",
+          "evidence": [
+            "map",
+            "ios"
+          ]
+        }
+      ],
+      "example_tool": "energy"
+    },
+    {
+      "slug": "aveliva",
+      "name": "Aveliva",
+      "category": "Service appointments",
+      "summary": "Let clients book a barber or beauty appointment from a link and help providers manage their calendar and repeat visits.",
+      "access": "Public Ukrainian-language booking site and directory. Check the active provider listing for local services and times.",
+      "good_fit": "An independent professional or salon wants to publish bookable times and keep visit history in the same workspace.",
+      "alternative": "A general shared calendar may suffice when no client booking link or visit history is needed. A directory does not establish that a specific appointment is available.",
+      "steps": [
+        "The provider sets up services, availability and a booking link.",
+        "A client selects the service and time, enters contact information on the booking page and checks the booking result.",
+        "The provider checks the day’s appointments and uses visit history to plan appropriate follow-up."
+      ],
+      "sources": {
+        "web": {
+          "title": "Provider overview · Ukrainian",
+          "url": "https://aveliva.com/",
+          "checked": "2026-12-15"
+        },
+        "directory": {
+          "title": "Find a professional · Ukrainian",
+          "url": "https://aveliva.com/discover",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Studio case study · pilot context",
+          "url": "https://160418.com/work/aveliva",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "booking-link",
+          "question": "How can a client book without a long message exchange?",
+          "answer": "Share the provider’s booking link. The public flow asks the client to select a service, pick an available time and enter a phone number.",
+          "example": "A barber puts the same booking link on a profile and a QR card. A client uses the link to check the current openings instead of relying on an old screenshot.",
+          "limit": "A listing is a starting point. Check the result of the booking before treating a slot as reserved.",
+          "evidence": [
+            "web",
+            "directory"
+          ]
+        },
+        {
+          "id": "fit",
+          "question": "Will a 45-minute service fit before the next client?",
+          "answer": "Check the gap between the proposed start and the next appointment. Include any time needed for preparation or cleanup.",
+          "example": "From 14:10 to 15:00 there are 50 minutes. A 45-minute appointment fits with five minutes left. Adding ten minutes for cleanup puts the finish at 15:05.",
+          "limit": "This is a planning example. It does not query the provider’s calendar, add a buffer in Aveliva or reserve a slot.",
+          "evidence": [
+            "web"
+          ]
+        },
+        {
+          "id": "return",
+          "question": "Can a provider tell when a regular client might be due back?",
+          "answer": "Aveliva describes a follow-up list based on visit history and the client’s usual interval. The provider can review it alongside upcoming appointments.",
+          "example": "Before following up with a regular client, check whether they already have a future visit scheduled.",
+          "limit": "A suggested reminder is not permission to send marketing messages. Keep client notes out of public booking descriptions.",
+          "evidence": [
+            "web"
+          ]
+        },
+        {
+          "id": "availability",
+          "question": "Is the service available outside its original pilot?",
+          "answer": "The product site offers an open start and a public directory. The studio case study describes a closed Kyiv pilot. For a booking decision, use the current product site and the individual listing.",
+          "example": "Search the directory for the service and area you need, then inspect that provider’s times.",
+          "limit": "A public sign-up page does not prove that a particular city, professional or time slot is available.",
+          "evidence": [
+            "web",
+            "directory",
+            "studio"
+          ]
+        }
+      ],
+      "example_tool": "gap"
+    },
+    {
+      "slug": "postcard-bay",
+      "name": "Postcard Bay: Solitaire",
+      "category": "Offline card game",
+      "summary": "Play short TriPeaks solitaire levels, deliver letters and collect stamps in a seaside story.",
+      "access": "iPhone and Android. The opening 30 levels are free. A single optional purchase unlocks the full game.",
+      "good_fit": "Someone wants a single-player, untimed card game with a story, offline play and no ads.",
+      "alternative": "Choose a different game for competitive multiplayer or if every level must be free. Check the current store listing on your own platform.",
+      "steps": [
+        "Try the card example on the game page and open the first chapter on your device.",
+        "Pick a face-up card one rank above or below the top card, regardless of suit. The chosen card becomes the new reference.",
+        "Finish boards to advance the story. Prepare downloaded levels before going offline."
+      ],
+      "sources": {
+        "play": {
+          "title": "Try a move and read the rules",
+          "url": "https://160418.com/postcard-bay",
+          "checked": "2026-12-15"
+        },
+        "ios": {
+          "title": "App Store · US",
+          "url": "https://apps.apple.com/us/app/postcard-bay-solitaire/id6826411838",
+          "checked": "2026-12-15"
+        },
+        "android": {
+          "title": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.postcardbay.solitaire",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "move",
+          "question": "Which cards can I play on a seven?",
+          "answer": "A face-up six or eight is one rank away. Suit does not affect the match. After the move, compare against the new top card.",
+          "example": "Starting at seven, a visible eight can lead to nine. If you play six instead, the next possible ranks are five and seven.",
+          "limit": "Only use available face-up cards. The example describes rank adjacency and makes no promise about clearing a particular board.",
+          "evidence": [
+            "play",
+            "android"
+          ]
+        },
+        {
+          "id": "offline",
+          "question": "Can I play on a flight without Wi-Fi?",
+          "answer": "Downloaded levels work offline. The official guide says buying or restoring full access requires a connection.",
+          "example": "Before leaving, open the game, make sure the chapter you want is available and complete any needed restore while connected.",
+          "limit": "Being offline cannot unlock additional paid content. Check the device you will actually take.",
+          "evidence": [
+            "play",
+            "ios"
+          ]
+        },
+        {
+          "id": "purchase",
+          "question": "Is the whole game free or is there a subscription?",
+          "answer": "The first 30 levels are free. The listings describe one optional purchase for the full game and no ads.",
+          "example": "Play through the opening chapter before deciding whether to continue. Check the price displayed on your device before confirming.",
+          "limit": "The level count and offer can differ by platform. A purchase on one store does not establish entitlement in another store.",
+          "evidence": [
+            "play",
+            "ios",
+            "android"
+          ]
+        }
+      ],
+      "example_tool": null
+    },
+    {
+      "slug": "mydoktor",
+      "name": "MyDoktor.ai",
+      "category": "Controlled beta",
+      "summary": "A limited iPhone beta for men preparing a focused summary for a conversation with a clinician.",
+      "access": "Controlled TestFlight beta. Participation and device eligibility must be checked on the official site.",
+      "good_fit": "A beta participant wants to organize information before a clinician reviews it.",
+      "alternative": "For diagnosis, treatment decisions, or urgent care, contact an appropriate clinical service. This beta cannot substitute for a clinician.",
+      "steps": [
+        "Check the current beta conditions on the official website.",
+        "Use the private product flow to organize the information you intend to discuss.",
+        "Review the brief and decide whether to initiate a clinician handoff."
+      ],
+      "sources": {
+        "web": {
+          "title": "Official beta and limitations",
+          "url": "https://mydoktor.ai/",
+          "checked": "2026-12-15"
+        },
+        "studio": {
+          "title": "Studio portfolio",
+          "url": "https://160418.com/",
+          "checked": "2026-12-15"
+        }
+      },
+      "questions": [
+        {
+          "id": "beta",
+          "question": "Can anyone install MyDoktor.ai from a public store?",
+          "answer": "The official website describes a controlled beta for iPhone through Apple TestFlight. It does not establish general store availability.",
+          "example": "Check the official beta page on the intended device. If access is unavailable, do not assume an invitation has been issued.",
+          "limit": "Access conditions may change. Only the beta provider can confirm a place.",
+          "evidence": [
+            "web",
+            "studio"
+          ]
+        },
+        {
+          "id": "review",
+          "question": "What does a clinician-ready brief do?",
+          "answer": "It organizes the information a participant wants to discuss. The participant chooses whether to initiate a handoff. Clinical decisions remain with a clinician.",
+          "example": "A participant can review the summary for missing context before choosing whether to share it in the intended workflow.",
+          "limit": "Keep health information out of public repositories and issue trackers. The brief does not provide a diagnosis or emergency care.",
+          "evidence": [
+            "web"
+          ]
+        }
+      ],
+      "example_tool": null
+    }
+  ]
+}
