@@ -99,6 +99,9 @@ def page(lang, slug, title, description, main, tool=False):
     t = TEXT[lang]
     home = file_for(lang, "index")
     url = public(lang, slug)
+    # Public Google Search Console ownership proof for the guide prefix only.
+    verification = ('<meta name="google-site-verification" content="pYHb4ITpGF78ZpRORX76syOWsRnqSLCq0Oy_HapN4W4" />\n'
+                    if url == BASE else "")
     alternates = "".join(f'<link rel="alternate" hreflang="{code}" href="{public(code,slug)}">\n' for code in NAMES)
     langs = " ".join(f'<a lang="{code}" hreflang="{code}" href="{file_for(code,slug)}">{name}</a>'
                      if code != lang else f'<strong aria-current="page">{name}</strong>' for code,name in NAMES.items())
@@ -114,7 +117,7 @@ def page(lang, slug, title, description, main, tool=False):
 <meta name="description" content="{e(description)}">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
-<link rel="canonical" href="{url}">
+{verification}<link rel="canonical" href="{url}">
 {alternates}<link rel="alternate" type="application/json" href="{catalog(lang)}" title="{t['catalog']}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(title)}">

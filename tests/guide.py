@@ -62,6 +62,14 @@ class Page(HTMLParser):
 
 
 class GuideChecks(unittest.TestCase):
+    def test_google_ownership_proof_only_on_canonical_homepage(self):
+        for path in SITE.glob("*.html"):
+            html = path.read_text(encoding="utf-8")
+            self.assertEqual(html.count("google-site-verification"), int(path.name == "index.html"))
+            if path.name == "index.html":
+                head = html.split("<head>", 1)[1].split("</head>", 1)[0]
+                self.assertRegex(head, r'<meta name="google-site-verification" content="[A-Za-z0-9_-]{43}" />')
+
     def test_sources_and_answer_parity(self):
         self.assertEqual(len({p["slug"] for p in PRODUCTS}), 6)
         self.assertEqual(sum(len(p["questions"]) for p in PRODUCTS), 48)
