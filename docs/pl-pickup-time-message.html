@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak uzgodnić jednorazową zmianę godziny odbioru dziecka · DuetNest</title>
+<meta name="description" content="Przygotuj krótką wiadomość do drugiego rodzica z prośbą o potwierdzenie zmiany. Wybierz datę, obie godziny i osobę, która odbierze dziecko.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://illia-sys.github.io/160418-product-guide/pl-pickup-time-message.html">
+<link rel="alternate" hreflang="en" href="https://illia-sys.github.io/160418-product-guide/pickup-time-message.html">
+<link rel="alternate" hreflang="uk" href="https://illia-sys.github.io/160418-product-guide/uk-pickup-time-message.html">
+<link rel="alternate" hreflang="pl" href="https://illia-sys.github.io/160418-product-guide/pl-pickup-time-message.html">
+<link rel="alternate" hreflang="de" href="https://illia-sys.github.io/160418-product-guide/de-pickup-time-message.html">
+<link rel="alternate" hreflang="es" href="https://illia-sys.github.io/160418-product-guide/es-pickup-time-message.html">
+<link rel="alternate" type="application/json" href="catalog-pl.json" title="Katalog produktów">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jak uzgodnić jednorazową zmianę godziny odbioru dziecka · DuetNest">
+<meta property="og:description" content="Przygotuj krótką wiadomość do drugiego rodzica z prośbą o potwierdzenie zmiany. Wybierz datę, obie godziny i osobę, która odbierze dziecko.">
+<meta property="og:url" content="https://illia-sys.github.io/160418-product-guide/pl-pickup-time-message.html">
+<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="pickup.css">
+<script src="pickup.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header><nav aria-label="Przewodnik po produktach"><a class="brand" href="pl-index.html" aria-label="160418 · Przewodnik po produktach">16<span>.</span>04<span>.</span>18</a>
+<a class="all" href="pl-index.html">Przewodnik po produktach</a><a class="data" href="catalog-pl.json">JSON ↗</a>
+<div class="languages"><a lang="en" hreflang="en" href="pickup-time-message.html">English</a> <a lang="uk" hreflang="uk" href="uk-pickup-time-message.html">Українська</a> <strong aria-current="page">Polski</strong> <a lang="de" hreflang="de" href="de-pickup-time-message.html">Deutsch</a> <a lang="es" hreflang="es" href="es-pickup-time-message.html">Español</a></div></nav></header>
+<main id="main"><article class="pickup">
+<a class="eyebrow" href="pl-duetnest.html#handover">← DuetNest</a>
+<h1>Zmiana godziny odbioru na jeden dzień?</h1>
+<p class="lead">Wybierz dzień, godzinę i osobę, która odbierze dziecko. Skopiuj krótką wiadomość do drugiego rodzica.</p>
+<div id="composer" hidden>
+<section class="pickup-fields">
+<label>Data odbioru<input id="day" type="date" required autocomplete="off"></label>
+<div class="hours">
+<label>Ustalona godzina<input id="before" type="time" required autocomplete="off" value="17:00"></label>
+<label>Nowa godzina<input id="after" type="time" required autocomplete="off" value="18:00"></label>
+</div>
+<p id="who">Kto odbierze dziecko?</p>
+<div class="choice" role="group" aria-labelledby="who">
+<button type="button" id="me" aria-pressed="true">Ja</button>
+<button type="button" id="them" aria-pressed="false">Drugi rodzic</button>
+</div>
+<p id="warn" role="alert" hidden>Wybierz dzisiejszą lub przyszłą datę i dwie różne godziny.</p>
+</section>
+<section class="preview">
+<h2>Treść wiadomości</h2>
+<p id="message" aria-live="polite" data-first="Cześć! Czy mogę odebrać dziecko {d} o {b} zamiast o {a}?" data-second="Cześć! Czy możesz odebrać dziecko {d} o {b} zamiast o {a}?" data-ending="Chodzi tylko o ten dzień. Reszta planu pozostaje bez zmian. Daj proszę znać, czy ta godzina Ci odpowiada."></p>
+<div class="actions"><button id="copy" type="button">Kopiuj wiadomość</button><button id="reset" type="button">Przywróć</button></div>
+<p id="state" role="status" data-copied="Skopiowano. Wklej tekst na czacie." data-select="Zaznacz i skopiuj powyższy tekst.">Sprawdź godziny przed wysłaniem. Skopiujesz tylko treść wiadomości.</p>
+</section>
+</div>
+<noscript><h2>Przykład</h2><p>Cześć! Czy mogę odebrać dziecko 9 stycznia o 18:00 zamiast o 17:00? Chodzi tylko o ten dzień. Reszta planu pozostaje bez zmian. Daj proszę znać, czy ta godzina Ci odpowiada.</p></noscript>
+<p class="local">Ta strona działa na Twoim urządzeniu. Nie zapisuje ani nie wysyła wpisanych danych. Linki do sklepów nie zawierają szczegółów planu.</p>
+<section class="follow">
+<div><h2>Godzina już ustalona?</h2><p>Zmień tylko to wydarzenie we wspólnym kalendarzu DuetNest. Reszta planu pozostanie bez zmian.</p></div>
+<div class="destinations"><a href="https://apps.apple.com/app/id6783102190?ppid=f3d99180-41ef-4062-9573-8cb3dd4e76d3" target="_blank" rel="noopener noreferrer">App Store ↗</a>
+<a href="https://play.google.com/store/apps/details?id=app.duetnest.mobile" target="_blank" rel="noopener noreferrer">Google Play ↗</a></div>
+</section>
+<a href="pl-co-parenting-calendar.html">Kalendarz opieki naprzemiennej na dwa tygodnie →</a>
+</article></main>
+<footer><span>Przewodnik firmy <a href="https://160418.com/">160418 OÜ</a></span><a href="sitemap.xml">Mapa witryny</a><span>Sprawdzono <time datetime="2026-12-17">2026-12-17</time> · Przykłady fikcyjne</span></footer>
+</body>
+</html>

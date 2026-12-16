@@ -250,7 +250,12 @@
           "action": "Переглянути DuetNest для iPhone в App Store США",
           "source": "ios"
         }
-      ]
+      ],
+      "composer": {
+        "title": "Як узгодити разову зміну часу з іншим із батьків",
+        "description": "Підготуйте коротке повідомлення для іншого з батьків. Укажіть дату, попередній та новий час і хто забере дитину.",
+        "url": "https://illia-sys.github.io/160418-product-guide/uk-pickup-time-message.html"
+      }
     },
     {
       "slug": "balnceo",

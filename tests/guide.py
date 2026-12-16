@@ -110,6 +110,12 @@ class GuideChecks(unittest.TestCase):
         self.assertTrue(expected.isdisjoint(extra))
         variants.update(extra)
         expected.update(extra)
+        composers = {canonical(c,"pickup-time-message"): (c,"pickup-time-message") for c in CODES}
+        self.assertEqual(len(composers),5)
+        self.assertTrue(expected.isdisjoint(composers))
+        variants.update(composers)
+        expected.update(composers)
+        self.assertEqual(len(expected),80)
         urls = ET.parse(SITE / "sitemap.xml").findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
         self.assertCountEqual([x.text for x in urls], expected)
         titles, descriptions = set(), set()
@@ -309,6 +315,26 @@ class GuideChecks(unittest.TestCase):
                 self.assertLess(len(blob), 250_000)
         self.assertEqual(len(files), 35)
         self.assertEqual({p.relative_to(SITE).as_posix() for p in (SITE / "cards").glob("*")}, files)
+
+    def test_pickup_composer(self):
+        for code in CODES:
+            name = page_name(code, "pickup-time-message")
+            page = Page(SITE / name)
+            self.assertEqual(len(page.ids), len(set(page.ids)))
+            self.assertTrue({"composer","before","after","day","me","them","message","copy","reset","warn"} <= set(page.ids))
+            self.assertIn("noscript",page.tags)
+            self.assertIn("pickup.js",page.links)
+            self.assertEqual(page.tags.count("input"),3)
+            self.assertEqual({link for link in page.links if "apps.apple.com" in link or "play.google.com" in link}, {
+                "https://apps.apple.com/app/id6783102190?ppid=f3d99180-41ef-4062-9573-8cb3dd4e76d3",
+                "https://play.google.com/store/apps/details?id=app.duetnest.mobile"})
+            for slug in ["duetnest", "index", "co-parenting-calendar"]:
+                self.assertIn(name,Page(SITE / page_name(code,slug)).links)
+            self.assertIn(BASE + name,(ROOT / "products" / page_name(code,"duetnest").replace(".html",".md")).read_text())
+        js = (SITE / "pickup.js").read_text(encoding="utf-8")
+        self.assertNotRegex(js, r"fetch\(|sendBeacon|XMLHttpRequest|WebSocket|[sS]torage|document\.cookie|innerHTML|indexedDB|location\.|\.src\s*=|\.href|clipboard\.read")
+        self.assertEqual(js.count("clipboard.writeText(text)"),1)
+        self.assertIn("const text = message.textContent",js)
 
     def test_no_sending_or_tracking_in_examples(self):
         script = (SITE / "examples.js").read_text(encoding="utf-8")

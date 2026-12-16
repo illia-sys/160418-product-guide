@@ -250,7 +250,12 @@
           "action": "Ver DuetNest para iPhone en el App Store de EE. UU.",
           "source": "ios"
         }
-      ]
+      ],
+      "composer": {
+        "title": "Mensaje para cambiar la hora de recogida de un solo día",
+        "description": "Prepara un mensaje para acordar un cambio puntual de la hora de recogida. Elige la fecha, las dos horas y quién se encargará de recoger a tu hijo.",
+        "url": "https://illia-sys.github.io/160418-product-guide/es-pickup-time-message.html"
+      }
     },
     {
       "slug": "balnceo",

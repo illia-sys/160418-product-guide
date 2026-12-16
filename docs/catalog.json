@@ -250,7 +250,12 @@
           "action": "See DuetNest for iPhone on the US App Store",
           "source": "ios"
         }
-      ]
+      ],
+      "composer": {
+        "title": "Co-parenting message for a one-time pickup change",
+        "description": "Draft a short message asking your co-parent to confirm a different pickup time for one day. Choose the date, both times and who will pick up your child.",
+        "url": "https://illia-sys.github.io/160418-product-guide/pickup-time-message.html"
+      }
     },
     {
       "slug": "balnceo",

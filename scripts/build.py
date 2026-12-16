@@ -9,6 +9,7 @@ from examples import EN, UK, CASES
 from languages import NAMES, TEXT, TOOL_COPY, file_for, public, catalog, localized
 from practice import COPY, SPECS, worksheet
 from next_steps import LABELS, NEXT, destination
+import pickup
 
 ROOT = Path(__file__).resolve().parents[1]
 CARDS = json.loads((ROOT / "scripts/cards.json").read_text(encoding="utf-8"))
@@ -41,6 +42,7 @@ def markdown(p, t):
              *[line for w in p["worksheets"] for line in (
                  f'## [{w["title"]}]({w["url"]})', w["description"], w["instructions"],
                  w["example"], w["limit"], f'[{w["action"]}]({p["sources"][w["source"]]["url"]})')],
+             *([f'[{p["composer"]["title"]}]({p["composer"]["url"]})'] if "composer" in p else []),
              f'**{t["fit"]}** · {p["good_fit"]}', p["alternative"], links(p, p["sources"]), "## " + t["how"],
              "\n".join(f"{i}. {s}" for i, s in enumerate(p["steps"], 1))]
     for q in p["questions"]:
@@ -70,6 +72,9 @@ How six products work, when to use them and where their limits are. This is a fi
     for p in products:
         for w in exercises("en",p):
             more += f'- [{w["title"]}]({w["url"]}) · {p["name"]}\n'
+        if p["slug"] == "duetnest":
+            c = pickup.entry("en")
+            more += f'- [{c["title"]}]({c["url"]}) · DuetNest\n'
     more += """
 ## Work through an example
 
@@ -107,6 +112,7 @@ def page(lang, slug, title, description, main, tool=False):
     t = TEXT[lang]
     home = file_for(lang, "index")
     url = public(lang, slug)
+    reviewed = "2026-12-17" if tool == "pickup" else CHECKED
     # Public Google Search Console ownership proof for the guide prefix only.
     verification = ('<meta name="google-site-verification" content="pYHb4ITpGF78ZpRORX76syOWsRnqSLCq0Oy_HapN4W4" />\n'
                     if url == BASE else "")
@@ -115,6 +121,8 @@ def page(lang, slug, title, description, main, tool=False):
                      if code != lang else f'<strong aria-current="page">{name}</strong>' for code,name in NAMES.items())
     script = '<script src="examples.js" defer></script>' if tool else ''
     preview = ""
+    if tool == "pickup":
+        script = '<link rel="stylesheet" href="pickup.css">\n<script src="pickup.js" defer></script>'
     if tool == "worksheet":
         script = '<script src="practice.js" defer></script>'
         preview = f"""<meta property="og:image" content="{BASE}{card_path(lang,slug)}">
@@ -148,7 +156,7 @@ def page(lang, slug, title, description, main, tool=False):
 <a class="all" href="{home}">{t['home']}</a><a class="data" href="{catalog(lang)}">JSON ↗</a>
 <div class="languages">{langs}</div></nav></header>
 <main id="main">{main}</main>
-<footer><span>{t['studio']} <a href="{STUDIO}">{PUBLISHER}</a></span><a href="sitemap.xml">{t['sitemap']}</a><span>{t['date']} <time datetime="{CHECKED}">{CHECKED}</time> · {t['fiction']}</span></footer>
+<footer><span>{t['studio']} <a href="{STUDIO}">{PUBLISHER}</a></span><a href="sitemap.xml">{t['sitemap']}</a><span>{t['date']} <time datetime="{reviewed}">{reviewed}</time> · {t['fiction']}</span></footer>
 </body>
 </html>
 """
@@ -162,8 +170,11 @@ def exercises(lang,p):
 
 
 def worksheet_links(lang,p,style=""):
+    actions = list(p["worksheets"])
+    if "composer" in p:
+        actions.append(dict(slug=pickup.SLUG, title=p["composer"]["title"]))
     return " ".join(f'<a class="{style}" href="{file_for(lang,w["slug"])}">{e(w["title"])} →</a>'
-                    for w in p["worksheets"])
+                    for w in actions)
 
 
 def index(lang, items):
@@ -307,6 +318,8 @@ def practice_page(lang, p, w):
                     for k in [anchor, *related_ids[key]])
     links += "".join(f'<li><a href="{file_for(lang,other["slug"])}">{e(other["title"])}</a></li>'
                      for other in p["worksheets"] if other != w)
+    if key == "calendar":
+        links += f'<li><a href="{file_for(lang,pickup.SLUG)}">{e(p["composer"]["title"])}</a></li>'
     action = p["sources"][source]
     title, copy_label, success, manual, privacy, source_note = LABELS[lang].split("|")
     target = destination(action["url"])
@@ -352,6 +365,12 @@ def outputs():
         entries = localized(lang)
         for p in entries:
             p["worksheets"] = exercises(lang,p)
+            if p["slug"] == "duetnest":
+                c = p["composer"] = pickup.entry(lang)
+                urls.append(c["url"])
+                main = pickup.content(lang, p["worksheets"][1])
+                yield "docs/" + file_for(lang,pickup.SLUG), page(
+                    lang, pickup.SLUG, c["title"] + " · DuetNest", c["description"], main, tool="pickup")
             for w in p["worksheets"]:
                 urls.append(w["url"])
                 yield "docs/" + file_for(lang,w["slug"]), practice_page(lang,p,w)

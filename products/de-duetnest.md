@@ -32,6 +32,8 @@ Legen Sie im Wochenmodell den ersten Mittwoch zu B. Nun sind es sechs und acht N
 
 [DuetNest für iPhone im US-App Store ansehen](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
 
+[Eine neue Abholzeit für einen Tag vereinbaren](https://illia-sys.github.io/160418-product-guide/de-pickup-time-message.html)
+
 **Für wen eignet sich das?** · Für Eltern, die einen gemeinsamen Plan, Kostenanteile und Erstattungen im Blick behalten möchten.
 
 Für eine einzelne Rechnung reicht oft ein Rechner. Überweisen Sie separat und prüfen Sie das benötigte Berichtsformat.

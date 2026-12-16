@@ -32,6 +32,8 @@ En semanas alternas, cambia el primer miércoles a B. Quedan seis y ocho noches 
 
 [Ver DuetNest para iPhone en el App Store de EE. UU.](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
 
+[Mensaje para cambiar la hora de recogida de un solo día](https://illia-sys.github.io/160418-product-guide/es-pickup-time-message.html)
+
 **Para quién es útil** · Para quienes necesitan acordar porcentajes, consultar un calendario común y registrar reembolsos.
 
 Para un único gasto puede bastar una calculadora. Haz las transferencias por separado y comprueba el formato del informe.

@@ -32,6 +32,8 @@ W układzie tygodniowym zmień pierwszą środę na B. Wynik to sześć i osiem 
 
 [Zobacz DuetNest na iPhone’a w amerykańskim App Store](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
 
+[Jak uzgodnić jednorazową zmianę godziny odbioru dziecka](https://illia-sys.github.io/160418-product-guide/pl-pickup-time-message.html)
+
 **Dla kogo** · Dla rodziców, którzy chcą uzgadniać podział kosztów i śledzić zwroty.
 
 Przy pojedynczym rachunku wystarczy kalkulator. Przelewy wykonujcie osobno. Sprawdźcie wymagany format zestawienia.

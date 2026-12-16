@@ -250,7 +250,12 @@
           "action": "DuetNest für iPhone im US-App Store ansehen",
           "source": "ios"
         }
-      ]
+      ],
+      "composer": {
+        "title": "Eine neue Abholzeit für einen Tag vereinbaren",
+        "description": "Schlage für einen Tag eine neue Abholzeit vor. Wähle das Datum, die Uhrzeiten und den Elternteil aus, der euer Kind abholt.",
+        "url": "https://illia-sys.github.io/160418-product-guide/de-pickup-time-message.html"
+      }
     },
     {
       "slug": "balnceo",

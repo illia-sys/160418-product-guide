@@ -38,6 +38,10 @@ The static pages set a no-referrer policy and block script-initiated network req
 
 The copy button only copies the fixed public example link on request. It never includes changed values, existing URL parameters or fragments. Selected links to our sites in `scripts/next_steps.py` use the same static referral source and medium. Do not propagate inputs, search terms, or identifiers. Keep medical, store and source citations untagged. No event is sent by the guide. A referral label alone does not establish that a user activated or paid.
 
+## Pickup messages
+
+The separate DuetNest pickup composer uses `scripts/pickup.py`, `scripts/pickup.json` and the static `docs/pickup.js` and `docs/pickup.css` assets. Its copy button writes the displayed request only when clicked. Never include a marketing link or tracking parameters in the message. Keep the date and both times local, leave the store destinations fixed and test the manual copy fallback. The five localized pages use the shared canonical links and sitemap.
+
 ## Example cards
 
 Each exercise links to one static 1200 × 630 PNG with a fictional task and a QR code for that exercise in the same language. The download works without JavaScript. These files also serve as social preview images. The rendered cards are checked in. No third-party image service is used. For an optional rebuild after changing exercise data or `scripts/cards.json`, run the Python build first, then `node scripts/cards.cjs` in an environment with Playwright 1.62.1, Chromium and qrcode-terminal 0.12.0. Verify each rendered QR code with an independent reader against the corresponding canonical URL before publishing. Check all five languages and keep every card free of visitor input and tracking parameters.

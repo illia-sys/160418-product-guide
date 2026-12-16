@@ -21,6 +21,7 @@ How six products work, when to use them and where their limits are. This is a fi
 
 - [Child expense split calculator](https://illia-sys.github.io/160418-product-guide/child-expense-calculator.html) · DuetNest
 - [Co-parenting calendar for two homes](https://illia-sys.github.io/160418-product-guide/co-parenting-calendar.html) · DuetNest
+- [Co-parenting message for a one-time pickup change](https://illia-sys.github.io/160418-product-guide/pickup-time-message.html) · DuetNest
 - [Check a poker session ledger line by line](https://illia-sys.github.io/160418-product-guide/session-ledger-check.html) · Balnceo
 - [EV charging time calculator](https://illia-sys.github.io/160418-product-guide/ev-charging-time-calculator.html) · VoltyShare
 - [Salon appointment planner with a break](https://illia-sys.github.io/160418-product-guide/appointment-planner.html) · Aveliva

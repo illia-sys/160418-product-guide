@@ -250,7 +250,12 @@
           "action": "Zobacz DuetNest na iPhone’a w amerykańskim App Store",
           "source": "ios"
         }
-      ]
+      ],
+      "composer": {
+        "title": "Jak uzgodnić jednorazową zmianę godziny odbioru dziecka",
+        "description": "Przygotuj krótką wiadomość do drugiego rodzica z prośbą o potwierdzenie zmiany. Wybierz datę, obie godziny i osobę, która odbierze dziecko.",
+        "url": "https://illia-sys.github.io/160418-product-guide/pl-pickup-time-message.html"
+      }
     },
     {
       "slug": "balnceo",

@@ -32,6 +32,8 @@ On alternating weeks, switch the first Wednesday to B. The totals become six and
 
 [See DuetNest for iPhone on the US App Store](https://apps.apple.com/us/app/duetnest-co-parenting/id6783102190)
 
+[Co-parenting message for a one-time pickup change](https://illia-sys.github.io/160418-product-guide/pickup-time-message.html)
+
 **When it fits** · Two adults want to see the same plan, agree how to split costs and record reimbursements.
 
 For one occasional shared bill, a simple calculation may suffice. Use a separate payment method for transfers. If a specific record format is required, check it before choosing a tool.

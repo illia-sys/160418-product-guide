@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eine neue Abholzeit für einen Tag vereinbaren · DuetNest</title>
+<meta name="description" content="Schlage für einen Tag eine neue Abholzeit vor. Wähle das Datum, die Uhrzeiten und den Elternteil aus, der euer Kind abholt.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://illia-sys.github.io/160418-product-guide/de-pickup-time-message.html">
+<link rel="alternate" hreflang="en" href="https://illia-sys.github.io/160418-product-guide/pickup-time-message.html">
+<link rel="alternate" hreflang="uk" href="https://illia-sys.github.io/160418-product-guide/uk-pickup-time-message.html">
+<link rel="alternate" hreflang="pl" href="https://illia-sys.github.io/160418-product-guide/pl-pickup-time-message.html">
+<link rel="alternate" hreflang="de" href="https://illia-sys.github.io/160418-product-guide/de-pickup-time-message.html">
+<link rel="alternate" hreflang="es" href="https://illia-sys.github.io/160418-product-guide/es-pickup-time-message.html">
+<link rel="alternate" type="application/json" href="catalog-de.json" title="Produktkatalog">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eine neue Abholzeit für einen Tag vereinbaren · DuetNest">
+<meta property="og:description" content="Schlage für einen Tag eine neue Abholzeit vor. Wähle das Datum, die Uhrzeiten und den Elternteil aus, der euer Kind abholt.">
+<meta property="og:url" content="https://illia-sys.github.io/160418-product-guide/de-pickup-time-message.html">
+<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="pickup.css">
+<script src="pickup.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header><nav aria-label="Produktübersicht"><a class="brand" href="de-index.html" aria-label="160418 · Produktübersicht">16<span>.</span>04<span>.</span>18</a>
+<a class="all" href="de-index.html">Produktübersicht</a><a class="data" href="catalog-de.json">JSON ↗</a>
+<div class="languages"><a lang="en" hreflang="en" href="pickup-time-message.html">English</a> <a lang="uk" hreflang="uk" href="uk-pickup-time-message.html">Українська</a> <a lang="pl" hreflang="pl" href="pl-pickup-time-message.html">Polski</a> <strong aria-current="page">Deutsch</strong> <a lang="es" hreflang="es" href="es-pickup-time-message.html">Español</a></div></nav></header>
+<main id="main"><article class="pickup">
+<a class="eyebrow" href="de-duetnest.html#handover">← DuetNest</a>
+<h1>Einmal später oder früher abholen?</h1>
+<p class="lead">Wähle Datum, Uhrzeit und wer euer Kind abholt. Kopiere dann die kurze Nachricht für den anderen Elternteil.</p>
+<div id="composer" hidden>
+<section class="pickup-fields">
+<label>Datum<input id="day" type="date" required autocomplete="off"></label>
+<div class="hours">
+<label>Vereinbart<input id="before" type="time" required autocomplete="off" value="17:00"></label>
+<label>Vorschlag<input id="after" type="time" required autocomplete="off" value="18:00"></label>
+</div>
+<p id="who">Wer holt euer Kind ab?</p>
+<div class="choice" role="group" aria-labelledby="who">
+<button type="button" id="me" aria-pressed="true">Ich</button>
+<button type="button" id="them" aria-pressed="false">Der andere Elternteil</button>
+</div>
+<p id="warn" role="alert" hidden>Wähle heute oder einen späteren Tag und zwei verschiedene Uhrzeiten.</p>
+</section>
+<section class="preview">
+<h2>Deine Nachricht</h2>
+<p id="message" aria-live="polite" data-first="Hallo! Kann ich unser Kind am {d} um {b} Uhr statt um {a} Uhr abholen?" data-second="Hallo! Kannst du unser Kind am {d} um {b} Uhr statt um {a} Uhr abholen?" data-ending="Das gilt nur für diesen Tag. Alle anderen Termine bleiben gleich. Gib mir bitte Bescheid, ob das für dich passt."></p>
+<div class="actions"><button id="copy" type="button">Nachricht kopieren</button><button id="reset" type="button">Zurücksetzen</button></div>
+<p id="state" role="status" data-copied="Kopiert. Füge den Text in deinen Chat ein." data-select="Markiere und kopiere den Text oben.">Prüfe die Uhrzeiten vor dem Senden. Nur der Nachrichtentext wird kopiert.</p>
+</section>
+</div>
+<noscript><h2>Beispiel</h2><p>Hallo! Kann ich unser Kind am 9. Januar um 18:00 Uhr statt um 17:00 Uhr abholen? Das gilt nur für diesen Tag. Alle anderen Termine bleiben gleich. Gib mir bitte Bescheid, ob das für dich passt.</p></noscript>
+<p class="local">Diese Seite speichert und versendet keine Eingaben. Die Links zu den Stores enthalten keine Termindaten.</p>
+<section class="follow">
+<div><h2>Habt ihr euch geeinigt?</h2><p>Ändert nur diesen Termin im gemeinsamen DuetNest-Kalender. Alle weiteren Termine bleiben gleich.</p></div>
+<div class="destinations"><a href="https://apps.apple.com/app/id6783102190?ppid=f3d99180-41ef-4062-9573-8cb3dd4e76d3" target="_blank" rel="noopener noreferrer">App Store ↗</a>
+<a href="https://play.google.com/store/apps/details?id=app.duetnest.mobile" target="_blank" rel="noopener noreferrer">Google Play ↗</a></div>
+</section>
+<a href="de-co-parenting-calendar.html">Kalender für das Wechselmodell →</a>
+</article></main>
+<footer><span>Leitfaden von <a href="https://160418.com/">160418 OÜ</a></span><a href="sitemap.xml">Seitenübersicht</a><span>Geprüft <time datetime="2026-12-17">2026-12-17</time> · Fiktive Beispiele</span></footer>
+</body>
+</html>

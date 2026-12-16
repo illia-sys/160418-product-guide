@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Як узгодити разову зміну часу з іншим із батьків · DuetNest</title>
+<meta name="description" content="Підготуйте коротке повідомлення для іншого з батьків. Укажіть дату, попередній та новий час і хто забере дитину.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://illia-sys.github.io/160418-product-guide/uk-pickup-time-message.html">
+<link rel="alternate" hreflang="en" href="https://illia-sys.github.io/160418-product-guide/pickup-time-message.html">
+<link rel="alternate" hreflang="uk" href="https://illia-sys.github.io/160418-product-guide/uk-pickup-time-message.html">
+<link rel="alternate" hreflang="pl" href="https://illia-sys.github.io/160418-product-guide/pl-pickup-time-message.html">
+<link rel="alternate" hreflang="de" href="https://illia-sys.github.io/160418-product-guide/de-pickup-time-message.html">
+<link rel="alternate" hreflang="es" href="https://illia-sys.github.io/160418-product-guide/es-pickup-time-message.html">
+<link rel="alternate" type="application/json" href="catalog-uk.json" title="Каталог продуктів">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Як узгодити разову зміну часу з іншим із батьків · DuetNest">
+<meta property="og:description" content="Підготуйте коротке повідомлення для іншого з батьків. Укажіть дату, попередній та новий час і хто забере дитину.">
+<meta property="og:url" content="https://illia-sys.github.io/160418-product-guide/uk-pickup-time-message.html">
+<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="pickup.css">
+<script src="pickup.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header><nav aria-label="Довідник продуктів"><a class="brand" href="uk-index.html" aria-label="160418 · Довідник продуктів">16<span>.</span>04<span>.</span>18</a>
+<a class="all" href="uk-index.html">Довідник продуктів</a><a class="data" href="catalog-uk.json">JSON ↗</a>
+<div class="languages"><a lang="en" hreflang="en" href="pickup-time-message.html">English</a> <strong aria-current="page">Українська</strong> <a lang="pl" hreflang="pl" href="pl-pickup-time-message.html">Polski</a> <a lang="de" hreflang="de" href="de-pickup-time-message.html">Deutsch</a> <a lang="es" hreflang="es" href="es-pickup-time-message.html">Español</a></div></nav></header>
+<main id="main"><article class="pickup">
+<a class="eyebrow" href="uk-duetnest.html#handover">← DuetNest</a>
+<h1>Хто й коли забере дитину?</h1>
+<p class="lead">Виберіть дату, час і хто забере дитину. Скопіюйте готове прохання підтвердити зміну на один день.</p>
+<div id="composer" hidden>
+<section class="pickup-fields">
+<label>Дата<input id="day" type="date" required autocomplete="off"></label>
+<div class="hours">
+<label>Початковий час<input id="before" type="time" required autocomplete="off" value="17:00"></label>
+<label>Новий час<input id="after" type="time" required autocomplete="off" value="18:00"></label>
+</div>
+<p id="who">Хто забере дитину?</p>
+<div class="choice" role="group" aria-labelledby="who">
+<button type="button" id="me" aria-pressed="true">Я</button>
+<button type="button" id="them" aria-pressed="false">Інший з батьків</button>
+</div>
+<p id="warn" role="alert" hidden>Оберіть сьогоднішню або майбутню дату. Новий час має відрізнятися від початкового.</p>
+</section>
+<section class="preview">
+<h2>Текст повідомлення</h2>
+<p id="message" aria-live="polite" data-first="Привіт! Чи можу я {d} забрати дитину о {b} замість {a}?" data-second="Привіт! Чи зможеш ти {d} забрати дитину о {b} замість {a}?" data-ending="Це лише на один день. Решта графіка без змін. Підтверди, будь ласка, чи підходить тобі цей час."></p>
+<div class="actions"><button id="copy" type="button">Копіювати текст</button><button id="reset" type="button">Скинути</button></div>
+<p id="state" role="status" data-copied="Скопійовано. Вставте текст у свій чат." data-select="Виділіть і скопіюйте текст вище.">Перевірте час перед надсиланням. Скопіюється лише повідомлення.</p>
+</section>
+</div>
+<noscript><h2>Приклад</h2><p>Привіт! Чи можу я 9 січня забрати дитину о 18:00 замість 17:00? Це лише на один день. Решта графіка без змін. Підтверди, будь ласка, чи підходить тобі цей час.</p></noscript>
+<p class="local">Сторінка працює на вашому пристрої. Вона не зберігає й не надсилає введених даних. Посилання на магазини не містять деталей графіка.</p>
+<section class="follow">
+<div><h2>Узгодили зміну?</h2><p>Змініть тільки одну подію у спільному календарі DuetNest. Решта графіка залишиться без змін.</p></div>
+<div class="destinations"><a href="https://apps.apple.com/app/id6783102190?ppid=f3d99180-41ef-4062-9573-8cb3dd4e76d3" target="_blank" rel="noopener noreferrer">App Store ↗</a>
+<a href="https://play.google.com/store/apps/details?id=app.duetnest.mobile" target="_blank" rel="noopener noreferrer">Google Play ↗</a></div>
+</section>
+<a href="uk-co-parenting-calendar.html">Календар спільного батьківства на два тижні →</a>
+</article></main>
+<footer><span>Довідник від <a href="https://160418.com/">160418 OÜ</a></span><a href="sitemap.xml">Карта сайту</a><span>Перевірено <time datetime="2026-12-17">2026-12-17</time> · Вигадані приклади</span></footer>
+</body>
+</html>
