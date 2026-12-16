@@ -8,6 +8,7 @@ from content import BASE, CHECKED, PUBLISHER, STUDIO, products
 from examples import EN, UK, CASES
 from languages import NAMES, TEXT, TOOL_COPY, file_for, public, catalog, localized
 from practice import COPY, SPECS, worksheet
+from next_steps import LABELS, NEXT, destination
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = {
@@ -292,6 +293,10 @@ def practice_page(lang, p, w):
     links += "".join(f'<li><a href="{file_for(lang,other["slug"])}">{e(other["title"])}</a></li>'
                      for other in p["worksheets"] if other != w)
     action = p["sources"][source]
+    title, copy_label, success, manual, privacy, source_note = LABELS[lang].split("|")
+    target = destination(action["url"])
+    note = f'<small>{e(source_note)}</small>' if target != action["url"] else ""
+    public_link = e(w["url"])
     main = f"""<article class="practice"><div class="intro">
 <a class="eyebrow" href="{file_for(lang,'index')}#tools">← {tools}</a> / <a href="{file_for(lang,slug)}">{e(p['name'])}</a>
 <h1>{e(w["title"])}</h1><p class="lead">{e(w["description"])}</p></div>
@@ -303,11 +308,18 @@ def practice_page(lang, p, w):
 <output aria-label="{result}" aria-live="polite" aria-atomic="true"></output>
 <div class="buttons"><button type="button" data-reset>{t["reset"]}</button>
 <button type="button" data-print>{print_label}</button></div>
-<small>{local}</small></div></section>
+<small>{local}</small></div>
+<div class="share-example">
+<button type="button" data-copy data-success="{e(success)}" data-manual="{e(manual)}" hidden>{e(copy_label)}</button>
+<small hidden>{e(privacy)}</small>
+<span role="status" aria-live="polite"></span>
+<a href="{public_link}" hidden>{public_link}</a>
+</div></section>
 <section class="method" id="example"><h2>{worked}</h2><p>{e(w["example"])}</p>
 <h2>{change}</h2><p>{e(w["limit"])}</p>
-<a class="primary" href="{e(action['url'])}">{e(w["action"])} ↗</a>
-<small>{e(action["title"])} · {t["date"]} {action["checked"]}</small></section></div>
+<div class="next-step"><h2>{e(title)}</h2><p>{e(NEXT[key][lang])}</p>
+<a class="primary" href="{e(target)}">{e(w["action"])} ↗</a>{note}
+<small><a href="{e(action['url'])}">{e(action["title"])}</a> · {t["date"]} {action["checked"]}</small></div></section></div>
 <section class="related" id="questions"><h2>{related}</h2><ul>{links}</ul>
 <a href="{file_for(lang,slug)}">{back} · {e(p["name"])} →</a></section></article>"""
     return page(lang, w["slug"], w["title"] + " · " + p["name"].split(":")[0],

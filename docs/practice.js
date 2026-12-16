@@ -223,7 +223,28 @@ function setup(box, lang) {
   box.hidden = false;
 }
 
+function setupSharing(block) {
+  const button = block.querySelector("[data-copy]");
+  const status = block.querySelector("[role=status]");
+  const link = block.querySelector("a");
+  button.addEventListener("click", async () => {
+    // Only the generated permalink is eligible, regardless of input state or incoming query.
+    try {
+      await navigator.clipboard.writeText(link.href);
+      status.textContent = button.dataset.success;
+      link.hidden = true;
+    } catch {
+      status.textContent = button.dataset.manual;
+      link.hidden = false;
+      link.focus();
+    }
+  });
+  button.hidden = false;
+  block.querySelector("small").hidden = false;
+}
+
 if (typeof document !== "undefined") {
   for (const box of document.querySelectorAll("[data-practice]")) setup(box, document.documentElement.lang);
+  for (const block of document.querySelectorAll(".share-example")) setupSharing(block);
 }
 if (typeof module !== "undefined") module.exports = {calculate, result, sets, longest, patterns, totals};

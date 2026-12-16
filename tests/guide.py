@@ -266,10 +266,36 @@ class GuideChecks(unittest.TestCase):
                     self.assertEqual(calendar_html.count("data-night "),14)
                     self.assertEqual(calendar_html.count("data-pattern="),3)
 
+    def test_copy_is_canonical_and_outbound_labels_are_static(self):
+        checked = 0
+        for lang in CODES:
+            data = json.loads((SITE / DATA["catalogs"][lang].removeprefix(BASE)).read_text(encoding="utf-8"))
+            for product in data["products"]:
+                for w in product["worksheets"]:
+                    file = SITE / w["url"].removeprefix(BASE)
+                    raw = file.read_text(encoding="utf-8")
+                    share = raw.split('<div class="share-example">',1)[1].split("</div>",1)[0]
+                    self.assertEqual(re.findall(r'href="([^"]+)"',share),[w["url"]])
+                    self.assertNotIn("?",w["url"])
+                    self.assertNotIn("#",w["url"])
+                    self.assertEqual(share.count("data-copy"),1)
+                    url = product["sources"][w["source"]]["url"]
+                    with_label = w["key"] not in {"calendar","mydoktor"}
+                    expected = url + ("?utm_source=160418_guide&utm_medium=referral" if with_label else "")
+                    links = Page(file).links
+                    self.assertIn(expected, links)
+                    self.assertIn(url, links)
+                    self.assertEqual([v for v in links if "utm_" in v], [expected] if with_label else [])
+                    self.assertEqual(raw.count('class="next-step"'),1)
+                    checked += 1
+        self.assertEqual(checked,35)
+
     def test_no_sending_or_tracking_in_examples(self):
         script = (SITE / "examples.js").read_text(encoding="utf-8")
         self.assertNotRegex(script, r"fetch\(|sendBeacon|XMLHttpRequest|WebSocket|localStorage|document\.cookie|innerHTML")
         practice = (SITE / "practice.js").read_text(encoding="utf-8")
+        self.assertEqual(practice.count("clipboard.writeText(link.href)"),1)
+        self.assertNotRegex(practice, r"clipboard\.read|window\.open|navigator\.share|document\.URL")
         self.assertNotRegex(practice, r"fetch\(|sendBeacon|XMLHttpRequest|WebSocket|[sS]torage|document\.cookie|innerHTML|indexedDB|location\.|\.src\s*=")
         for path in SITE.glob("*.html"):
             self.assertFalse({"iframe","form","img"} & set(Page(path).tags))
