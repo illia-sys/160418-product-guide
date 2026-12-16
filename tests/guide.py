@@ -290,6 +290,26 @@ class GuideChecks(unittest.TestCase):
                     checked += 1
         self.assertEqual(checked,35)
 
+    def test_localized_card_links_and_assets(self):
+        files = set()
+        copy = json.loads((ROOT / "scripts/cards.json").read_text(encoding="utf-8"))
+        for lang in CODES:
+            for slug in TOOLS.values():
+                page = SITE / page_name(lang, slug)
+                markup = page.read_text(encoding="utf-8")
+                card = "cards/" + page.stem + ".png"
+                files.add(card)
+                self.assertEqual(markup.count('<meta property="og:image"'), 1)
+                self.assertIn(f'<meta property="og:image" content="{BASE}{card}">', markup)
+                self.assertIn(f'<a class="card-link" href="{card}" download>{copy[lang][0]}</a>', markup)
+                blob = (SITE / card).read_bytes()
+                self.assertEqual(blob[:8], b"\x89PNG\r\n\x1a\n")
+                self.assertEqual(int.from_bytes(blob[16:20], "big"), 1200)
+                self.assertEqual(int.from_bytes(blob[20:24], "big"), 630)
+                self.assertLess(len(blob), 250_000)
+        self.assertEqual(len(files), 35)
+        self.assertEqual({p.relative_to(SITE).as_posix() for p in (SITE / "cards").glob("*")}, files)
+
     def test_no_sending_or_tracking_in_examples(self):
         script = (SITE / "examples.js").read_text(encoding="utf-8")
         self.assertNotRegex(script, r"fetch\(|sendBeacon|XMLHttpRequest|WebSocket|localStorage|document\.cookie|innerHTML")

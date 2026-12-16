@@ -1,0 +1,167 @@
+{
+  "en": [
+    "Download the example card with QR code (PNG)",
+    "Scan to try it",
+    "Fictional example",
+    [
+      "Who still owes what?",
+      "A paid 90 for a class and B paid 160 for equipment. A covers 50% and 60% respectively and has already repaid B 15."
+    ],
+    [
+      "Same nights. How many handovers?",
+      "Split 14 nights equally between two homes. Compare alternating weeks with a 2-2-3 schedule."
+    ],
+    [
+      "Can two errors add up to zero?",
+      "The original entries show 80 and 120. The log shows 90 and 110. Check each line before closing. Adults only."
+    ],
+    [
+      "Is five hours enough to charge?",
+      "A 60 kWh battery starts at 20%. Aim for 80% with 7 kW of constant input power and 90% efficiency."
+    ],
+    [
+      "Can a break cost you a booking?",
+      "Work from 09:00 to 13:00. Each visit takes 35 minutes plus 10 for cleanup. Move a 30-minute break from 10:30 to 10:20."
+    ],
+    [
+      "Which card gives you three moves?",
+      "Start on 7. You can move up or down by one. Play each of the four cards at most once."
+    ],
+    [
+      "Which report came first?",
+      "Two fictional reports have no sample dates. Prepare one question for the appointment. No personal records needed."
+    ]
+  ],
+  "uk": [
+    "Завантажити картку із завданням та QR-кодом (PNG)",
+    "Скануйте для перевірки",
+    "Вигаданий приклад",
+    [
+      "Хто кому ще винен?",
+      "А сплатив 90 за заняття, Б — 160 за спорядження. Частка А становить відповідно 50% і 60%. А вже повернув Б 15."
+    ],
+    [
+      "Ночей порівну. А скільки переїздів?",
+      "Розподіліть 14 ночей порівну між двома домівками. Порівняйте тиждень через тиждень із графіком 2-2-3."
+    ],
+    [
+      "Чи можуть дві помилки дати нуль?",
+      "В оригіналі записано 80 і 120, у журналі — 90 і 110. Звірте кожен рядок перед закриттям. Для повнолітніх."
+    ],
+    [
+      "Чи вистачить п’яти годин на зарядку?",
+      "Батарея на 60 кВт·год заряджена на 20%. Ціль — 80%. Візьміть сталу вхідну потужність 7 кВт і ККД 90%."
+    ],
+    [
+      "Як перерва впливає на кількість записів?",
+      "Зміна з 09:00 до 13:00. На послугу потрібно 35 хвилин, на прибирання ще 10. Перенесіть півгодинну перерву з 10:30 на 10:20."
+    ],
+    [
+      "З якою картою зробите три ходи?",
+      "Почніть із сімки. Кожен хід змінює значення на одиницю вгору або вниз. Кожну з чотирьох карт можна взяти лише раз."
+    ],
+    [
+      "Який аналіз був першим?",
+      "У двох вигаданих звітах немає дат забору зразків. Підготуйте одне запитання до лікаря. Особисті документи не потрібні."
+    ]
+  ],
+  "pl": [
+    "Pobierz kartę z zadaniem i kodem QR (PNG)",
+    "Zeskanuj i sprawdź",
+    "Przykład fikcyjny",
+    [
+      "Kto komu jeszcze dopłaca?",
+      "A płaci 90 za zajęcia, B płaci 160 za sprzęt. Udział A wynosi odpowiednio 50% i 60%. B otrzymał już od A zwrot 15."
+    ],
+    [
+      "Po siedem nocy. Ile zmian domu?",
+      "Podziel 14 nocy po równo między dwa domy. Porównaj zmianę co tydzień z układem 2-2-3."
+    ],
+    [
+      "Czy dwa błędy mogą się znosić?",
+      "W oryginale jest 80 i 120, w rejestrze 90 i 110. Przed zamknięciem sprawdź oba wiersze. Tylko dla dorosłych."
+    ],
+    [
+      "Czy pięć godzin ładowania wystarczy?",
+      "Akumulator 60 kWh jest naładowany w 20%. Cel to 80%. Przyjmij stałą moc wejściową 7 kW i sprawność 90%."
+    ],
+    [
+      "Czy przez przerwę stracisz wizytę?",
+      "Zmiana od 09:00 do 13:00. Usługa trwa 35 minut, sprzątanie 10. Przesuń półgodzinną przerwę z 10:30 na 10:20."
+    ],
+    [
+      "Która karta da ci trzy ruchy?",
+      "Zacznij od siódemki. Zmień wartość o jeden w górę lub w dół. Każdą z czterech kart możesz zagrać tylko raz."
+    ],
+    [
+      "Które badanie było pierwsze?",
+      "W dwóch fikcyjnych wynikach brakuje dat pobrania próbek. Przygotuj jedno pytanie do lekarza. Nie potrzebujesz swoich dokumentów."
+    ]
+  ],
+  "de": [
+    "Übungskarte mit QR-Code herunterladen (PNG)",
+    "Scannen und testen",
+    "Fiktives Beispiel",
+    [
+      "Wer schuldet wem noch wie viel?",
+      "A zahlt 90 für den Kurs, B 160 für die Ausrüstung. A übernimmt 50 % der ersten und 60 % der zweiten Rechnung. A hat B schon 15 erstattet."
+    ],
+    [
+      "Gleich viele Nächte. Wie viele Wechsel?",
+      "Verteilen Sie 14 Nächte gleichmäßig auf zwei Haushalte. Vergleichen Sie den wöchentlichen Wechsel mit dem Modell 2-2-3."
+    ],
+    [
+      "Gleichen sich zwei Fehler aus?",
+      "Im Original stehen 80 und 120, im Protokoll 90 und 110. Prüfen Sie vor Abschluss jede Zeile. Nur für Erwachsene."
+    ],
+    [
+      "Reichen fünf Stunden zum Laden?",
+      "Ein Akku mit 60 kWh soll von 20 % auf 80 % geladen werden. Rechnen Sie mit konstant 7 kW Eingangsleistung und 90 % Wirkungsgrad."
+    ],
+    [
+      "Kostet eine Pause einen Termin?",
+      "Schicht von 09:00 bis 13:00 Uhr. Pro Termin 35 Minuten plus 10 Minuten zum Aufräumen. Legen Sie die halbe Stunde Pause von 10:30 auf 10:20 Uhr vor."
+    ],
+    [
+      "Mit welcher Karte gelingen drei Züge?",
+      "Beginnen Sie mit der 7. Gehen Sie pro Zug einen Wert nach oben oder unten. Jede der vier Karten darf nur einmal gespielt werden."
+    ],
+    [
+      "Welcher Befund kam zuerst?",
+      "Auf zwei fiktiven Befunden fehlt das Datum der Probenentnahme. Bereiten Sie eine Frage für den Arzttermin vor. Eigene Unterlagen sind nicht nötig."
+    ]
+  ],
+  "es": [
+    "Descargar la ficha con código QR (PNG)",
+    "Escanea y comprueba",
+    "Ejemplo ficticio",
+    [
+      "¿Quién debe dinero y cuánto?",
+      "A pagó 90 por una clase y B pagó 160 por el equipo. A cubre el 50 % y el 60 % respectivamente. A ya le devolvió 15 a B."
+    ],
+    [
+      "Las mismas noches. ¿Cuántos cambios?",
+      "Reparte 14 noches a partes iguales entre dos hogares. Compara las semanas alternas con el calendario 2-2-3."
+    ],
+    [
+      "¿Dos errores pueden compensarse?",
+      "Los originales indican 80 y 120. El registro muestra 90 y 110. Comprueba cada línea antes de cerrar. Solo para adultos."
+    ],
+    [
+      "¿Bastan cinco horas de carga?",
+      "La batería de 60 kWh está al 20 %. El objetivo es el 80 %. Supón una potencia de entrada constante de 7 kW y una eficiencia del 90 %."
+    ],
+    [
+      "¿Puedes perder una cita por la pausa?",
+      "Turno de 09:00 a 13:00. Cada cita dura 35 minutos y la limpieza otros 10. Adelanta la pausa de media hora de las 10:30 a las 10:20."
+    ],
+    [
+      "¿Qué carta te da tres movimientos?",
+      "Empieza con el 7. Sube o baja un número en cada jugada. Solo puedes usar una vez cada una de las cuatro cartas."
+    ],
+    [
+      "¿Qué informe es anterior?",
+      "Dos informes ficticios no tienen fecha de toma de muestras. Prepara una pregunta para la consulta. No necesitas documentos personales."
+    ]
+  ]
+}

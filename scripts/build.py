@@ -11,6 +11,13 @@ from practice import COPY, SPECS, worksheet
 from next_steps import LABELS, NEXT, destination
 
 ROOT = Path(__file__).resolve().parents[1]
+CARDS = json.loads((ROOT / "scripts/cards.json").read_text(encoding="utf-8"))
+
+
+def card_path(lang, slug):
+    return "cards/" + file_for(lang, slug).removesuffix(".html") + ".png"
+
+
 TOOLS = {
     "split": ("Check an equal split", "USD with up to two decimal places. No prior reimbursements.",
               [("First adult paid ($)", "240"), ("Second adult paid ($)", "270")]),
@@ -107,8 +114,16 @@ def page(lang, slug, title, description, main, tool=False):
     langs = " ".join(f'<a lang="{code}" hreflang="{code}" href="{file_for(code,slug)}">{name}</a>'
                      if code != lang else f'<strong aria-current="page">{name}</strong>' for code,name in NAMES.items())
     script = '<script src="examples.js" defer></script>' if tool else ''
+    preview = ""
     if tool == "worksheet":
         script = '<script src="practice.js" defer></script>'
+        preview = f"""<meta property="og:image" content="{BASE}{card_path(lang,slug)}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(title)}. {e(description)}">
+<meta name="twitter:card" content="summary_large_image">
+"""
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -124,7 +139,7 @@ def page(lang, slug, title, description, main, tool=False):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{url}">
-<link rel="stylesheet" href="guide.css">
+{preview}<link rel="stylesheet" href="guide.css">
 {script}
 </head>
 <body>
@@ -314,7 +329,9 @@ def practice_page(lang, p, w):
 <small hidden>{e(privacy)}</small>
 <span role="status" aria-live="polite"></span>
 <a href="{public_link}" hidden>{public_link}</a>
-</div></section>
+</div>
+<a class="card-link" href="{card_path(lang,w["slug"])}" download>{e(CARDS[lang][0])}</a>
+</section>
 <section class="method" id="example"><h2>{worked}</h2><p>{e(w["example"])}</p>
 <h2>{change}</h2><p>{e(w["limit"])}</p>
 <div class="next-step"><h2>{e(title)}</h2><p>{e(NEXT[key][lang])}</p>

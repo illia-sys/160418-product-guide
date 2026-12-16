@@ -148,8 +148,9 @@ button:disabled{opacity:.42;cursor:default}
 .share-example button:hover{background:var(--paper)}
 .share-example span{font-weight:600;display:block;font-size:.88rem}
 .share-example a{font-size:.88rem;user-select:all}
+.card-link{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;line-height:1.4;margin-top:.4rem}
 .next-step .primary{margin:1rem 0 .2rem}
-@media print{.share-example,.next-step{display:none}}
+@media print{.share-example,.next-step,.card-link{display:none}}
 @media(max-width:850px){.tasks>div{grid-template-columns:repeat(2,minmax(0,1fr))}.worksheet{display:block;margin:1.4rem 0}.method{margin-top:1.6rem}.practice .intro{padding-top:1.5rem}}
 @media(max-width:520px){.tasks>div{grid-template-columns:1fr}.controls{gap:.75rem}.work{padding:.9rem}.controls label{font-size:.87rem}.primary{font-size:.94rem}.practice .eyebrow{letter-spacing:.025em}}
 @media print{.buttons,.ranks,.postcard-bay>button,.primary,.related,.practice .eyebrow{display:none}.worksheet{display:block}.work{padding:0}.work output{max-height:none;overflow:visible;padding:.4rem 0}.method{margin-top:1rem}.practice{font-size:11pt}.practice h1{font-size:22pt}.practice h2{font-size:16pt}.practice .intro{padding:.5rem 0}.practice footer{margin-top:.4rem}}
