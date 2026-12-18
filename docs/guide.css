@@ -118,6 +118,12 @@ h1,h2,.feature,.row,label,footer{overflow-wrap:anywhere}
 .work output{background:var(--accent);padding:1rem 1.15rem;border-radius:.3rem;line-height:1.45;overflow-wrap:anywhere;max-height:19rem;overflow:auto;font-variant-numeric:tabular-nums}
 .work output strong{display:block;font:normal clamp(1.42rem,3vw,2.15rem)/1.15 Georgia,serif;margin-bottom:.35rem}
 .work output span{display:block;font-size:.91rem;font-weight:500}
+.store-choices{margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.store-choices p{font-weight:600}
+.store-choices>div{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.7rem}
+.store-choices a{display:flex;align-items:center;justify-content:center;min-height:46px;flex:1 1 9rem;padding:.55rem .65rem;border-radius:5px;background:var(--ink);color:white;font-size:.9rem;font-weight:600;text-decoration:none}
+.store-choices a:hover{background:var(--link)}
+@media print{.store-choices{display:none}}
 .buttons{display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0}
 [data-print],[data-undo]{background:transparent;color:var(--ink)}
 [data-print]:hover,[data-undo]:hover{color:white}

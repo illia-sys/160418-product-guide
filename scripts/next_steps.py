@@ -1,5 +1,6 @@
 """Localized transitions from a worked example to a real product."""
 from languages import NAMES
+import pickup
 
 # Never use page state, URL parameters, user identifiers or individual answers.
 REFERRAL_TARGETS = frozenset({
@@ -19,6 +20,67 @@ def destination(url):
 
 def versions(text):
     return dict(zip(NAMES, text.strip().splitlines(), strict=True))
+
+
+# Fixed public destinations only. No worksheet input, identifier or automatic redirect.
+STORE_TASK = {
+    "calendar": versions("""
+Plan the next two pickups together in DuetNest.
+Узгодьте в DuetNest, хто й коли забирає дитину наступні два рази.
+Ustalcie w DuetNest dwa najbliższe odbiory dziecka.
+Planen Sie die nächsten beiden Abholtermine gemeinsam in DuetNest.
+Acordad las dos próximas recogidas en DuetNest.
+"""),
+    "duetnest": versions("""
+Keep a shared record of the next expense in DuetNest.
+Запишіть наступну спільну витрату в DuetNest.
+Zapisz kolejny wspólny wydatek w DuetNest.
+Halten Sie die nächste gemeinsame Ausgabe in DuetNest fest.
+Registrad el próximo gasto compartido en DuetNest.
+"""),
+    "balnceo": versions("""
+Check the final balances with your group in Balnceo. 18+ only.
+Звірте підсумкові баланси разом у Balnceo. Лише для повнолітніх (18+).
+Sprawdźcie razem końcowe salda w Balnceo. Tylko dla dorosłych (18+).
+Prüfen Sie die Endsalden gemeinsam in Balnceo. Ab 18 Jahren.
+Revisad juntos los saldos finales en Balnceo. Solo para mayores de 18 años.
+"""),
+    "postcard-bay": versions("""
+Play the first 30 levels of Postcard Bay free, without ads or a timer.
+Зіграйте перші 30 рівнів Postcard Bay безплатно, без реклами й таймера.
+Zagraj w pierwsze 30 poziomów Postcard Bay za darmo, bez reklam i limitu czasu.
+Spielen Sie die ersten 30 Level von Postcard Bay kostenlos, ohne Werbung oder Zeitlimit.
+Juega gratis los primeros 30 niveles de Postcard Bay, sin anuncios ni límite de tiempo.
+"""),
+    "voltyshare": versions("""
+Check the connector and power on the VoltyShare map. Availability varies by country.
+Перевірте роз’єм і потужність на мапі VoltyShare. Доступність залежить від країни.
+Sprawdź złącze i moc na mapie VoltyShare. Dostępność zależy od kraju.
+Prüfen Sie Anschluss und Leistung auf der Karte von VoltyShare. Die Verfügbarkeit hängt vom Land ab.
+Comprueba el conector y la potencia en el mapa de VoltyShare. La disponibilidad depende del país.
+"""),
+}
+
+
+def store_pair(key, lang):
+    """Return an iOS destination, its storefront label and a Google Play destination."""
+    apple = "https://apps.apple.com/app/id"
+    play = "https://play.google.com/store/apps/details?id="
+    if key == "voltyshare":
+        # The regionless URL falls back to the US and returns 404 there.
+        country = {"en": "ua", "uk": "ua", "pl": "pl", "de": "de", "es": "es"}[lang]
+        return (f"https://apps.apple.com/{country}/app/id6784975244",
+                "App Store · " + country.upper(), play + "com.voltyshare.app")
+    if key == "calendar":
+        return pickup.APPLE, "App Store", pickup.PLAY
+    if key == "duetnest":
+        return apple + "6783102190", "App Store", pickup.PLAY
+    if key == "balnceo":
+        return apple + "6784598279", "App Store", play + "com.balnceo.app&listing=home-game-hosts"
+    if key == "postcard-bay":
+        variant = "?ppid=5a74961f-a9cd-41a3-b6ee-080104b8b09f" if lang == "en" else ""
+        return apple + "6826411838" + variant, "App Store", play + "com.postcardbay.solitaire&listing=one-move"
+    raise ValueError(key)
 
 
 LABELS = versions("""

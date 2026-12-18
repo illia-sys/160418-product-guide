@@ -8,7 +8,7 @@ from content import BASE, CHECKED, PUBLISHER, STUDIO, products
 from examples import EN, UK, CASES
 from languages import NAMES, TEXT, TOOL_COPY, file_for, public, catalog, localized
 from practice import COPY, SPECS, worksheet
-from next_steps import LABELS, NEXT, destination
+from next_steps import LABELS, NEXT, STORE_TASK, destination, store_pair
 import pickup
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -273,6 +273,18 @@ def article(lang, p):
                 p["example_tool"] is not None)
 
 
+def store_choices(key, lang):
+    if key not in STORE_TASK:
+        return ""
+    ios, label, android = store_pair(key, lang)
+    return f"""
+<div class="store-choices">
+<p>{e(STORE_TASK[key][lang])}</p>
+<div><a rel="noreferrer" href="{e(ios)}">{e(label)} ↗</a>
+<a rel="noreferrer" href="{e(android)}">Google Play ↗</a></div>
+</div>"""
+
+
 def practice_page(lang, p, w):
     key, slug, t = w["key"], p["slug"], TEXT[lang]
     (_, anchor, source, defaults) = SPECS[key]
@@ -324,6 +336,11 @@ def practice_page(lang, p, w):
     title, copy_label, success, manual, privacy, source_note = LABELS[lang].split("|")
     target = destination(action["url"])
     note = f'<small>{e(source_note)}</small>' if target != action["url"] else ""
+    if key == "calendar":
+        # Both stores are available by the result. Offer the next exercise here.
+        cta = f'<a class="primary" href="{file_for(lang, pickup.SLUG)}">{e(p["composer"]["title"])} →</a>'
+    else:
+        cta = f'<a class="primary" href="{e(target)}">{e(w["action"])} ↗</a>{note}'
     public_link = e(w["url"])
     main = f"""<article class="practice"><div class="intro">
 <a class="eyebrow" href="{file_for(lang,'index')}#tools">← {tools}</a> / <a href="{file_for(lang,slug)}">{e(p['name'])}</a>
@@ -336,7 +353,7 @@ def practice_page(lang, p, w):
 <output aria-label="{result}" aria-live="polite" aria-atomic="true"></output>
 <div class="buttons"><button type="button" data-reset>{t["reset"]}</button>
 <button type="button" data-print>{print_label}</button></div>
-<small>{local}</small></div>
+<small>{local}</small></div>{store_choices(key, lang)}
 <div class="share-example">
 <button type="button" data-copy data-success="{e(success)}" data-manual="{e(manual)}" hidden>{e(copy_label)}</button>
 <small hidden>{e(privacy)}</small>
@@ -348,7 +365,7 @@ def practice_page(lang, p, w):
 <section class="method" id="example"><h2>{worked}</h2><p>{e(w["example"])}</p>
 <h2>{change}</h2><p>{e(w["limit"])}</p>
 <div class="next-step"><h2>{e(title)}</h2><p>{e(NEXT[key][lang])}</p>
-<a class="primary" href="{e(target)}">{e(w["action"])} ↗</a>{note}
+{cta}
 <small><a href="{e(action['url'])}">{e(action["title"])}</a> · {t["date"]} {action["checked"]}</small></div></section></div>
 <section class="related" id="questions"><h2>{related}</h2><ul>{links}</ul>
 <a href="{file_for(lang,slug)}">{back} · {e(p["name"])} →</a></section></article>"""

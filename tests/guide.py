@@ -296,6 +296,42 @@ class GuideChecks(unittest.TestCase):
                     checked += 1
         self.assertEqual(checked,35)
 
+    def test_result_store_choices_are_static_and_match_the_exercise(self):
+        apple = "https://apps.apple.com/app/id"
+        play = "https://play.google.com/store/apps/details?id="
+        for lang, country in zip(CODES, ["ua", "ua", "pl", "de", "es"], strict=True):
+            expected = {
+                "duetnest": (apple + "6783102190", "app.duetnest.mobile"),
+                "calendar": (apple + "6783102190?ppid=f3d99180-41ef-4062-9573-8cb3dd4e76d3",
+                             "app.duetnest.mobile"),
+                "postcard-bay": (apple + "6826411838" + (
+                    "?ppid=5a74961f-a9cd-41a3-b6ee-080104b8b09f" if lang == "en" else ""),
+                    "com.postcardbay.solitaire&listing=one-move"),
+                "balnceo": (apple + "6784598279", "com.balnceo.app&listing=home-game-hosts"),
+                "voltyshare": (f"https://apps.apple.com/{country}/app/id6784975244", "com.voltyshare.app"),
+            }
+            for key, slug in TOOLS.items():
+                path = SITE / page_name(lang, slug)
+                raw = path.read_text(encoding="utf-8")
+                if key not in expected:
+                    self.assertNotIn("store-choices", raw)
+                    self.assertFalse(any(urlsplit(link).hostname in {"play.google.com", "apps.apple.com"}
+                                         for link in Page(path).links))
+                    continue
+                self.assertEqual(raw.count('class="store-choices"'), 1)
+                block = raw.split("</output>", 1)[1].split('<div class="share-example">', 1)[0]
+                self.assertIn('class="store-choices"', block)
+                ios, package = expected[key]
+                self.assertEqual(re.findall(r'<a rel="noreferrer" href="([^"]+)"', block),
+                                 [ios, play + package.replace("&", "&amp;")])
+                self.assertEqual(block.count("<a "), 2)
+                if key == "calendar":
+                    self.assertIn(f'class="primary" href="{page_name(lang, "pickup-time-message")}"', raw)
+                if key == "balnceo":
+                    self.assertRegex(block, r"18\+|18 Jahren|18 años")
+                if key == "voltyshare":
+                    self.assertIn("App Store · " + country.upper(), block)
+
     def test_localized_card_links_and_assets(self):
         files = set()
         copy = json.loads((ROOT / "scripts/cards.json").read_text(encoding="utf-8"))
